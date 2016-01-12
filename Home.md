@@ -7,4 +7,4 @@ Gwen is a [Gherkin DSL](https://github.com/cucumber/cucumber/wiki/Gherkin) inter
 
 Links
 -----
-* [The Gwen README](https://github.com/gwen-interpreter/gwen/blob/master/README.md)
+* [The Full Gwen README](https://github.com/gwen-interpreter/gwen/blob/master/README.md)

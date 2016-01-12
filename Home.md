@@ -1,4 +1,4 @@
-![Gwen logo](https://github.com/gwen-interpreter/gwen/blob/master/doc/img/gwen-attractor.png)
+[![Gwen logo](https://github.com/gwen-interpreter/gwen/blob/master/doc/img/gwen-attractor.png)](../The-Gwen-Logo)
 ## What is Gwen?
 Gwen is a [Gherkin DSL](https://github.com/cucumber/cucumber/wiki/Gherkin) interpreter that accepts [feature specifications](https://github.com/cucumber/cucumber/wiki/Feature-Introduction) as input and produces automation  instructions as output. It has an abstracted evaluation engine allowing any type of automation to be mixed in.
 

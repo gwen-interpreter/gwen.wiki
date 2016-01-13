@@ -5,10 +5,11 @@ Execution Modes
 The following execution modes are supported:
 
 - Interactive [REPL](https://github.com/gwen-interpreter/gwen/wiki/REPL-Console)
-- Batch 
-  - Serial or Parallel
-- Dry run
-  - Validation
+- Batch
+  - Serial 
+  - Parallel (`--parallel`)
+- Dry Run (`--dry-run` validation mode)
+- Data driven (csv data feeds)
 
 Feature Execution
 -----------------

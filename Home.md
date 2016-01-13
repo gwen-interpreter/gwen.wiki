@@ -5,6 +5,11 @@ Gwen is a [Gherkin DSL](https://github.com/cucumber/cucumber/wiki/Gherkin) inter
 
 > Gwen is a [G]iven [W]hen Th[en] automation platform
 
+### Available Engines
+
+- [Gwen-web](https://github.com/gwen-interpreter/gwen-web)
+  - An evaluation engine that maps Gherkin features to [Selenium WebDriver](http://www.seleniumhq.org/projects/webdriver) instructions to automate web pages and web application testing through specifications instead of code
+
 ### Automation by Interpretation
 
 ```gherkin    
@@ -25,16 +30,12 @@ and dispatches the processing of each step to a mixed in evaluation engine.
 The engine performs the automation work on the target system. Gwen then 
 captures and reports the results.
 
-Internally, Gwen uses the [Gherkin 3](https://github.com/cucumber/gherkin3) 
-parser to read in features.
-
-- See [Supported Grammar](https://github.com/gwen-interpreter/gwen/wiki/Supported-Grammar)
-
 Key Features
 ------------
 
-- [Gherkin feature parser](https://github.com/gwen-interpreter/gwen/wiki/Supported-Grammar)
-- [Abstracted evaluation engine](https://github.com/gwen-interpreter/gwen/wiki/Evaluation-Engines)
+- [Gherkin 3](https://github.com/cucumber/gherkin3) feature parser
+  - See [supported Grammar](https://github.com/gwen-interpreter/gwen/wiki/Supported-Grammar)
+- [Evaluation engines](https://github.com/gwen-interpreter/gwen/wiki/Evaluation-Engines)
 - [Evaluation reports](https://github.com/gwen-interpreter/gwen/wiki/Evaluation-Reports)
 - [Execution Modes](https://github.com/gwen-interpreter/gwen/wiki/Execution-Modes)
   - [REPL console](https://github.com/gwen-interpreter/gwen/wiki/REPL-Console)

@@ -7,7 +7,7 @@ Gwen is a [Gherkin DSL](https://github.com/cucumber/cucumber/wiki/Gherkin) inter
 
 ### Available Engines
 
-- [Gwen-web](https://github.com/gwen-interpreter/gwen-web)
+- [Gwen-web](https://github.com/gwen-interpreter/gwen-web/wiki)
   - An evaluation engine that maps Gherkin features to [Selenium WebDriver](http://www.seleniumhq.org/projects/webdriver) instructions to automate web pages and web application testing through specifications instead of code
 
 ### Automation by Interpretation

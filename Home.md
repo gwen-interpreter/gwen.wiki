@@ -25,6 +25,11 @@ and dispatches the processing of each step to a mixed in evaluation engine.
 The engine performs the automation work on the target system. Gwen then 
 captures and reports the results.
 
+Internally, Gwen uses the [Gherkin 3](https://github.com/cucumber/gherkin3) 
+parser to read in features.
+
+- See [Supported Grammar](https://github.com/gwen-interpreter/gwen/wiki/Supported-Grammar)
+
 Key Features
 ------------
 

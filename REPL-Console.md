@@ -1,4 +1,4 @@
-[![Gwen logo](https://github.com/gwen-interpreter/gwen/blob/master/doc/img/gwen-attractor.png)](https://github.com/gwen-interpreter/gwen/wiki/The-Gwen-Logo)
+[![Gwen logo](img/gwen-attractor.png)](https://github.com/gwen-interpreter/gwen/wiki/The-Gwen-Logo)
 The Gwen REPL Console
 ---------------------
 
@@ -6,4 +6,4 @@ Gwen also provides a REPL (Read-Eval-Print-Loop) console. This is a command line
 
 Note that you cannot launch the interpreter without mixing in an engine. The following shows the REPL console for the sample [Math Interpreter](https://github.com/gwen-interpreter/gwen/blob/master/src/test/scala/gwen/sample/math/MathInterpreter.scala) that is included in the test source of this project and is the focus of our [development guide](https://github.com/gwen-interpreter/gwen/wiki/Development-Guide).
 
-![Gwen REPL Console](https://github.com/gwen-interpreter/gwen/blob/master/doc/img/gwen-repl.png)
+![Gwen REPL Console](img/gwen-repl.png)

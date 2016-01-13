@@ -1,7 +1,7 @@
 About the Logo
 ==============
 
-![Gwen Logo](https://github.com/gwen-interpreter/gwen/blob/master/doc/img/gwen-attractor.png)
+![Gwen Logo](img/gwen-attractor.png)
 
 The Gwen logo is a [Lorenz attractor](http://en.m.wikipedia.org/wiki/Lorenz_attractor) / butterfly. 
     

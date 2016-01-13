@@ -1,4 +1,4 @@
-[![Gwen logo](https://github.com/gwen-interpreter/gwen/blob/master/doc/img/gwen-attractor.png)](https://github.com/gwen-interpreter/gwen/wiki/The-Gwen-Logo)
+[![Gwen logo](img/gwen-attractor.png)](https://github.com/gwen-interpreter/gwen/wiki/The-Gwen-Logo)
 Evaluation Reports
 ==================
 
@@ -7,4 +7,4 @@ reports containing detailed results, statistics, and summaries can also be
 generated and written to the file system. JUnit XML reports can also 
 be optionally generated for easy integration with most build servers.  
 
-![Gwen Evaluation Report](https://github.com/gwen-interpreter/gwen/blob/master/doc/img/gwen-report.png)  
+![Gwen Evaluation Report](img/gwen-report.png)  

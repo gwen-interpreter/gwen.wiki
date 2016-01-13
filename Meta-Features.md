@@ -20,3 +20,8 @@ callable name. StepDefs can be defined in both standard features and meta
 features and are cached in the interpreter when loaded. They must be declared 
 before any scenarios that use them, and are evaluated only when referenced by 
 name in those scenarios or other StepDefs at runtime.
+
+Examples
+--------
+
+- See [composing steps in meta](https://github.com/gwen-interpreter/gwen/wiki/Development-Guide#composing-steps-in-meta)

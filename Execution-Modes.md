@@ -7,6 +7,8 @@ The following execution modes are supported:
 - Interactive [REPL](https://github.com/gwen-interpreter/gwen/wiki/REPL-Console)
 - Batch 
   - Serial or Parallel
+- Dry run
+  - Validation
 
 Feature Execution
 -----------------

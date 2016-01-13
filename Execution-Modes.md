@@ -4,7 +4,7 @@ Execution Modes
 
 The following execution modes are supported:
 
-- Interactive [REPL](https://github.com/gwen-interpreter/gwen/wiki/REPL-Console)
+- [REPL console](https://github.com/gwen-interpreter/gwen/wiki/REPL-Console)
 - Batch
   - Serial 
   - Parallel (`--parallel`)

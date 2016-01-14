@@ -5,11 +5,6 @@ Gwen is a [Gherkin DSL](https://github.com/cucumber/cucumber/wiki/Gherkin) inter
 
 > Gwen is a [G]iven [W]hen Th[en] automation platform
 
-### Available Engines
-
-- [Gwen-web](https://github.com/gwen-interpreter/gwen-web/wiki)
-  - An evaluation engine that maps Gherkin features to [Selenium WebDriver](http://www.seleniumhq.org/projects/webdriver) instructions to automate online web activities and web application testing
-
 ### Automation by Interpretation
 
 ```gherkin    
@@ -30,27 +25,29 @@ and dispatches the processing of each step to a mixed in evaluation engine.
 The engine performs the automation work on the target system. Gwen then 
 captures and reports the results.
 
-Key Features
-------------
-
-- [Gherkin 3](https://github.com/cucumber/gherkin3) feature parser
-  - See [supported Grammar](https://github.com/gwen-interpreter/gwen/wiki/Supported-Grammar)
-- [Evaluation engines](https://github.com/gwen-interpreter/gwen/wiki/Evaluation-Engines)
-- [Evaluation reports](https://github.com/gwen-interpreter/gwen/wiki/Evaluation-Reports)
-- [Execution Modes](https://github.com/gwen-interpreter/gwen/wiki/Execution-Modes)
-  - [REPL console](https://github.com/gwen-interpreter/gwen/wiki/REPL-Console)
-  - Batch
-    - Serial 
-    - Parallel
-  - Dry run validation
-  - CSV data feeds
-- [Meta features](https://github.com/gwen-interpreter/gwen/wiki/Meta-Features)
-  - Composable step definitions (`@StepDef` declarations)
-- Tagged features and scenarios
-- See also: [CHANGELOG](https://github.com/gwen-interpreter/gwen/blob/master/CHANGELOG)
-
 Core Requirements
 -----------------
 
 - Java SDK 7+
 - Scala 2.11.x, 2.10.x (for dev environment only)
+
+Key Features
+------------
+
+- [Gherkin 3 feature parser](https://github.com/cucumber/gherkin3)
+  - [Supported grammar](https://github.com/gwen-interpreter/gwen/wiki/Supported-Grammar)
+- [Evaluation engines](https://github.com/gwen-interpreter/gwen/wiki/Evaluation-Engines)
+- [Evaluation reports](https://github.com/gwen-interpreter/gwen/wiki/Evaluation-Reports)
+- [Execution Modes](https://github.com/gwen-interpreter/gwen/wiki/Execution-Modes)
+  - [REPL console](https://github.com/gwen-interpreter/gwen/wiki/REPL-Console)
+  - Serial and parallel execution
+- Dry run validation
+- CSV data feeds
+- [Meta features](https://github.com/gwen-interpreter/gwen/wiki/Meta-Features)
+  - Composable step definitions (`@StepDef`s)
+- Tagged features and scenarios
+
+### Available Engines
+
+- [Gwen-web](https://github.com/gwen-interpreter/gwen-web/wiki)
+  - An evaluation engine that maps Gherkin features to [Selenium WebDriver](http://www.seleniumhq.org/projects/webdriver) instructions to automate online web activities and web application testing

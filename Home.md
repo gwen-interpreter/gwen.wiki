@@ -34,8 +34,7 @@ Core Requirements
 Features
 --------
 
-- [Gherkin 3 feature parser](https://github.com/cucumber/gherkin3)
-  - [Supported grammar](https://github.com/gwen-interpreter/gwen/wiki/Supported-Grammar)
+- [Gherkin grammar](https://github.com/gwen-interpreter/gwen/wiki/Supported-Grammar)
 - [Evaluation engines](https://github.com/gwen-interpreter/gwen/wiki/Evaluation-Engines)
 - [Evaluation reports](https://github.com/gwen-interpreter/gwen/wiki/Evaluation-Reports)
 - [Execution Modes](https://github.com/gwen-interpreter/gwen/wiki/Execution-Modes)

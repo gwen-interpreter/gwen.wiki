@@ -37,11 +37,10 @@ Features
 - [Gherkin grammar](https://github.com/gwen-interpreter/gwen/wiki/Supported-Grammar)
 - [Evaluation engines](https://github.com/gwen-interpreter/gwen/wiki/Evaluation-Engines)
 - [Evaluation reports](https://github.com/gwen-interpreter/gwen/wiki/Evaluation-Reports)
-- [Execution Modes](https://github.com/gwen-interpreter/gwen/wiki/Execution-Modes)
-  - [REPL console](https://github.com/gwen-interpreter/gwen/wiki/REPL-Console)
-  - Serial and parallel execution
+- [REPL console](https://github.com/gwen-interpreter/gwen/wiki/REPL-Console)
+- Serial and parallel execution
 - Dry run validation
 - CSV data feeds
 - [Meta features](https://github.com/gwen-interpreter/gwen/wiki/Meta-Features)
-  - Composable step definitions (`@StepDef`s)
+- Composable step definitions (`@StepDef`s)
 - Tagged features and scenarios

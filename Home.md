@@ -31,8 +31,8 @@ Core Requirements
 - Java SDK 7+
 - Scala 2.11.x, 2.10.x (for dev environment only)
 
-Key Features
-------------
+Features
+--------
 
 - [Gherkin 3 feature parser](https://github.com/cucumber/gherkin3)
   - [Supported grammar](https://github.com/gwen-interpreter/gwen/wiki/Supported-Grammar)
@@ -46,8 +46,3 @@ Key Features
 - [Meta features](https://github.com/gwen-interpreter/gwen/wiki/Meta-Features)
   - Composable step definitions (`@StepDef`s)
 - Tagged features and scenarios
-
-### Available Engines
-
-- [Gwen-web](https://github.com/gwen-interpreter/gwen-web/wiki)
-  - An evaluation engine that maps Gherkin features to [Selenium WebDriver](http://www.seleniumhq.org/projects/webdriver) instructions to automate online web activities and web application testing

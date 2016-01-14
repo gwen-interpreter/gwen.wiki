@@ -1,7 +1,7 @@
 [![Gwen logo](img/gwen-attractor.png)](https://github.com/gwen-interpreter/gwen/wiki/The-Gwen-Logo)
 
-Getting Started with Gwen Development
-=====================================
+How to Develop an Evaluation Engine
+===================================
 
 The aim of this guide is to show you how to:
 

@@ -712,9 +712,9 @@ INFO - [0.0622 secs] Passed Scenario: 1 plus 2 should yield 3
 INFO - [0.0622 secs] Passed Feature: Integer addition
 INFO - Feature file interpreted: features\sample\math\BasicMath.feature
 INFO - Generating meta detail report [Math functions]..
-INFO - Meta detail report generated: target\report\features-sample-math-BasicMath.feature.1.meta.html
+INFO - Meta detail report generated: target\report\html\features-sample-math-BasicMath.feature.1.meta.html
 INFO - Generating feature detail report [Integer addition]..
-INFO - Feature detail report generated: target\report\features-sample-math-BasicMath.feature.html
+INFO - Feature detail report generated: target\report\html\features-sample-math-BasicMath.feature.html
 INFO - Closing environment context
 INFO - Found FeatureUnit(features\sample\math\MetaMath.feature,List(features\sample\math\Math.meta))
 INFO - Initialising environment context
@@ -749,12 +749,12 @@ INFO - [0.0013 secs] Passed Scenario: Incrementing 0 should yield 1
 INFO - [0.0013 secs] Passed Feature: Increment integer
 INFO - Feature file interpreted: features\sample\math\MetaMath.feature
 INFO - Generating meta detail report [Math functions]..
-INFO - Meta detail report generated: target\report\features-sample-math-MetaMath.feature.1.meta.html
+INFO - Meta detail report generated: target\report\html\features-sample-math-MetaMath.feature.1.meta.html
 INFO - Generating feature detail report [Increment integer]..
-INFO - Feature detail report generated: target\report\features-sample-math-MetaMath.feature.html
+INFO - Feature detail report generated: target\report\html\features-sample-math-MetaMath.feature.html
 INFO - Closing environment context
 INFO - Generating feature summary report..
-INFO - Feature summary report generated: target\report\feature-summary.html
+INFO - Feature summary report generated: target\report\html\feature-summary.html
 
 2 features: Passed 2, Failed 0, Skipped 0, Pending 0, Loaded 0 
 2 scenarios: Passed 2, Failed 0, Skipped 0, Pending 0, Loaded 0
@@ -796,8 +796,7 @@ run -|b -r target/report features/sample/math/BasicMath.feature features/sample/
 
 Be sure to look at the HTML evaluation report that is generated in the 
 target/report directory specified with the -r option. Included in there will 
-be a summary report named feature-summary.html with links to both the 
-feature and meta detail reports.
+be an index.html page containing both the summary and detail reports.
   
 ### Command line options
 
@@ -847,5 +846,5 @@ Usage: scala gwen.sample.math.MathInterpreter [options] [<features>]
   -m <meta files> | --meta <meta files>
         Comma separated list of meta file paths
   <features>
-        Space separated list of feature file and/or directory paths     
+        Space separated list of feature files and/or directory paths     
 ```

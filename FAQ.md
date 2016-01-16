@@ -65,7 +65,7 @@ bin/gwen --parallel <feature-or-dir-1> <feature-or-dir-2> .. <feature-or-dir-N>
 ```
 ### How do I compose step definitions?
 
-By declaring a Scenario and annotating it with the `@StepDef` tag. See [StepDefs and Meta](#how-do-i-compose-step-definitions) for an example.
+By declaring a Scenario and annotating it with the `@StepDef` tag. See [StepDefs and Meta](Meta-Features#stepdefs-and-meta) for an example.
 
 ### Can I validate my features?
 

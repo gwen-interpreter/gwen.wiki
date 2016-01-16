@@ -41,9 +41,9 @@ Features
 - [Evaluation engines](wiki/Evaluation-Engines)
 - [Evaluation reports](wiki/Evaluation-Reports)
 - [REPL console](wiki/REPL-Console)
-- [Serial](Execution-Modes#serial-execution) and [parallel](Execution-Modes#parallel-execution) execution
+- [Serial](wiki/Execution-Modes#serial-execution) and [parallel](Execution-Modes#parallel-execution) execution
+- [Data driven execution](Execution-Modes#data-driven-execution)
 - Dry run validation
-- CSV data feeds
 - [Meta features](wiki/Meta-Features)
 - Composable `@StepDef`s
 - Tagged features and scenarios

@@ -5,9 +5,7 @@ Development
 Getting Started
 ---------------
 
-See our [DEV guide](https://github.com/gwen-interpreter/gwen/wiki/Development-Guide) 
-for a quick introduction to the development environment and a short tutorial 
-on how to build an evaluation engine and mix it into the interpreter.
+See our [DEV guide](Development-Guide) for a quick introduction to the development environment and a short tutorial on how to build an evaluation engine and mix it into the interpreter.
 
 Building from Source
 --------------------

@@ -1,4 +1,4 @@
-[![Gwen logo](img/gwen-attractor.png)](wiki/The-Gwen-Logo)
+[![Gwen logo](img/gwen-attractor.png)](The-Gwen-Logo)
 Development
 ===========
 

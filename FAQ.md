@@ -39,7 +39,7 @@ Currently, the [Gwen-web](https://github.com/gwen-interpreter/gwen-web/wiki) eng
 - [Meta features](Meta-Features) allow you to be as imperative or as declarative as you like
 - [Step definitions](Meta-Features#composable-step-definitions) can be composed in a purely declarative manner
 - It can make your existing features executable "as is"!
-- It has many useful [key features](https://github.com/gwen-interpreter/gwen/wiki/#features)
+- [Key features](https://github.com/gwen-interpreter/gwen/wiki/#features)
 
 ### What are the batch and REPL modes?
 

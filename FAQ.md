@@ -8,6 +8,7 @@ Gwen FAQ
 - [How do I run all features files in a directory?](#how-do-i-run-all-features-files-in-a-directory)
 - [How do I run multiple features in sequence?](#how-do-i-run-multiple-features-in-sequence)
 - [How do I run multiple features in parallel?](#how-do-i-run-multiple-features-in-parallel)
+- [How do I compose step definitions?](#how-do-i-compose-step-definitions)
 - [Can I validate my features?](#can-i-validate-my-features)
 - [Can I ignore (skip over) features and scenarios at execution time?](#can-i-ignore-skip-over-features-and-scenarios-at-execution-time)
 - [How do I generate evaluation reports?](#how-do-i-generate-evaluation-reports)
@@ -62,6 +63,9 @@ To run multiple feature files or directories (feature suites) in parallel, speci
 bin/gwen -| <feature-or-dir-1> <feature-or-dir-2> .. <feature-or-dir-N> 
 bin/gwen --parallel <feature-or-dir-1> <feature-or-dir-2> .. <feature-or-dir-N>
 ```
+### How do I compose step definitions?
+
+By declaring a Scenario and annotating it with the `@StepDef` tag. See [StepDefs and Meta](#how-do-i-compose-step-definitions) for an example.
 
 ### Can I validate my features?
 

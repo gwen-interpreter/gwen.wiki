@@ -16,7 +16,7 @@ Gwen on Github: [[https://github.com/gwen-interpreter/gwen]]
       Given a Gherkin feature
         And a target system
        When Gwen is launched
-       Then the feature is parsed
+       Then the feature is interpreted
         And the steps are executed
         And the system is evaluated
 ```

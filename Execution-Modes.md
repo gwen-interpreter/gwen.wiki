@@ -13,6 +13,14 @@ Gwen can interpret single feature files and suites of feature files in a directo
 
 For any given feature file, any existing [meta](wiki/Meta-Features) files in the feature file's path are discovered and loaded first before it is executed. This makes all the bindings and `@StepDef`s defined in the meta available to that feature.
 
+Execution modes include:
+- [Interactive execution (REPL mode)](#interactive-execution-repl-mode)
+- [Batch execution](#batch-execution)
+- [Serial execution](#serial-execution)
+- [Parallel execution](#parallel-execution)
+- [Dry run validation](#dry-run-validation)
+- [Data driven execution](#data-driven-execution)
+
 ### Interactive execution (REPL mode)
 
 By default, Gwen will run in interactive mode which means it will start the [REPL console](REPL-Console) as soon as it finishes executing features. This allows you to interactively enter commands to analyse the state of the  environment or to continue to enter additional steps in real time. This is useful for writing features and testing their execution or experimenting with different steps.

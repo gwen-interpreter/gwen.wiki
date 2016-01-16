@@ -2,85 +2,97 @@
 Gwen FAQ
 ========
 
-What are the batch and REPL modes?
-----------------------------------
+### What are the batch and REPL modes?
+
 Batch mode forces gwen to immediately exit after a given feature (or features) are executed. 
 You should always invoke gwen in batch mode in server environments (like build servers for example).
 To execute gwen in batch mode, simply specify the `-b` or `--batch` command line switch.
+
 ```
 bin/gwen -b features
-```
-or
-```
 bin/gwen --batch features
 ```
 
-REPL (Read-Eval-Print-Loop) mode leaves the interpreter session open after a given feature 
-(or features) are executed, allowing you to enter additional steps to execute and inspect the 
-currently bound data in memory interactively at the gwen prompt. You should use this mode when 
-you want to verify the execution of your features as you write them or when you want to 
-diagnose why a feature is failing. Gwen runs in this mode by default (in the absence of the 
-`-b` or `--batch` switch).
+REPL (Read-Eval-Print-Loop) mode leaves the interpreter session open after a given feature (or features) are executed, allowing you to enter additional steps to execute and inspect the currently bound data in memory interactively at the gwen prompt. You should use this mode when you want to verify the execution of your features as you write them or when you want to diagnose why a feature is failing. Gwen runs in this mode by default (in the absence of the `-b` or `--batch` switch).
 
-What version of Java do I need?
--------------------------------
+### What version of Java do I need?
 
 Java 7 or higher.
 
-How do I run a single feature file?
------------------------------------
-To run the `features/floodio/FloodIO.feature` file:
-```
-bin/gwen features/floodio/FloodIO.feature
-```
+### How do I run a single feature file?
 
-How do I run all features files in a directory?
------------------------------------------------
+To run the `features/floodio/FloodIO.feature` file:
+
+`bin/gwen features/floodio/FloodIO.feature`
+
+### How do I run all features files in a directory?
+
 To run all feature files in the `features` directory (including all feature files in all sub-directories):
-```
-bin/gwen features
-```
+
+`bin/gwen features`
 
 To run all feature files in the `features/floodio` directory (including all feature files in all sub-directories):
-```
-bin/gwen features/floodio
-```
 
-How do I run multiple features in sequence?
--------------------------------------------
+`bin/gwen features/floodio`
+
+### How do I run multiple features in sequence?
+
 To run multiple feature files or directories (feature suites) in sequence:
+
+`bin/gwen <feature-or-dir-1> <feature-or-dir-2> .. <feature-or-dir-N>`
+
+### How do I run multiple features in parallel?
+
+To run multiple feature files or directories (feature suites) in parallel, specify the `-|` or `--parallel` option:
+
 ```
-bin/gwen <feature-file-or-dir-1> <feature-file-or-dir-2> .. <feature-file-or-dir-N>
+bin/gwen -| <feature-or-dir-1> <feature-or-dir-2> .. <feature-or-dir-N> 
+bin/gwen --parallel <feature-or-dir-1> <feature-or-dir-2> .. <feature-or-dir-N>
 ```
 
-How do I run multiple features in parallel?
--------------------------------------------
-To run multiple feature files or directories (feature suites) in parallel:
+### Can I validate my features?
+
+Yes, simply specify the `-n` or `--dry-run` or option when you launch Gwen.
+
 ```
-bin/gwen -| <feature-file-or-dir-1> <feature-file-or-dir-2> .. <feature-file-or-dir-N>
-```
-or 
-```
-bin/gwen --parallel <feature-file-or-dir-1> <feature-file-or-dir-2> .. <feature-file-or-dir-N>
+bin/gwen features -n
+bin/gwen features --dry-run
 ```
 
-How do I generate evaluation reports?
--------------------------------------
+### Can I ignore (skip over) features and scenarios at execution time?
 
-Specify the `-r` or `--report` option followed by the directory where you 
-would like the reports to be generated.
+Yes, annotate them with the `@Ignore` tag.
+
+### How do I generate evaluation reports?
+
+Specify the `-r` or `--report` option followed by the directory where you would like the reports to be generated.
 
 For example, to generate the reports to a relative directory named `reports`:
+
 ```
 bin/gwen -r reports
-```
-or
-```
 bin/gwen --report reports
 ```
+The above will generate a HTML report at `reports/html/index.html`
 
-How can I feed CSV data to features?
-------------------------------------
+### Can I generate JUnit-XML reports?
+
+Yes, specify the `-f` or `--format` option in addition to the `-r` or `--report` option.
+
+To generate only JUnit-XML reports: 
+```
+bin/gwen -r reports -f junit
+bin/gwen --report reports -format junit
+```
+To generate both JUnit and HTML reports:
+```
+bin/gwen -r reports -f "junit,html"
+bin/gwen --report reports -format "junit,html"
+```
+
+The JUnit-XML reports will be written to: `reports/junit/TEST-*.xml`
+
+### How can I feed CSV data to features?
 
 Say you have the following `users.csv` file which contains user records.
 
@@ -121,8 +133,7 @@ Gwen will read in the CSV file, and for each record will:
 
 If you specify the `-r <report-dir>` option, a feature detail report will be generated for each data record. If you specify the `--parallel` option, the feature will execute all records in parallel.
 
-How do I configure logging?
----------------------------
+### How do I configure logging?
 
 Gwen uses log4j to perform all logging using the configuration shown below 
 (this default configuration is defined in the log4j.properties file bundled 

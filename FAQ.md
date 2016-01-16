@@ -1,4 +1,4 @@
-[![Gwen logo](img/gwen-attractor.png)](https://github.com/gwen-interpreter/gwen/wiki/The-Gwen-Logo)
+[![Gwen logo](img/gwen-attractor.png)](The-Gwen-Logo)
 Gwen FAQ
 ========
 

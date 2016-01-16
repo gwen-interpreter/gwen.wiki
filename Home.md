@@ -41,7 +41,7 @@ Features
 - [Evaluation engines](wiki/Evaluation-Engines)
 - [Evaluation reports](wiki/Evaluation-Reports)
 - [REPL console](wiki/REPL-Console)
-- Serial and parallel execution
+- [Serial](Execution-Modes#serial-execution) and [parallel](Execution-Modes#parallel-execution) execution
 - Dry run validation
 - CSV data feeds
 - [Meta features](wiki/Meta-Features)

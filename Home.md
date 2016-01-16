@@ -14,7 +14,7 @@ Gwen is a [Gherkin DSL](https://github.com/cucumber/cucumber/wiki/Gherkin) inter
       Given a Gherkin feature
         And a target system
        When Gwen is launched
-       Then the feature is translated
+       Then the feature is parsed
         And the steps are executed
         And the system is evaluated
 ```

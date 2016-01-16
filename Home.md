@@ -1,4 +1,4 @@
-[![Gwen logo](wiki/img/gwen-attractor.png)](https://github.com/gwen-interpreter/gwen/wiki/The-Gwen-Logo)
+[![Gwen logo](wiki/img/gwen-attractor.png)](wiki/The-Gwen-Logo)
 Gwen
 ====
 Gwen is a [Gherkin DSL](https://github.com/cucumber/cucumber/wiki/Gherkin) interpreter that accepts [features](https://github.com/cucumber/cucumber/wiki/Feature-Introduction) and [steps](https://github.com/cucumber/cucumber/wiki/Given-When-Then) as input and produces automation instructions as output. It has an abstracted engine allowing any type of automation to be mixed in.
@@ -37,13 +37,13 @@ Gwen is written in [Scala](http://www.scala-lang.org) and runs on
 Features
 --------
 
-- [Gherkin grammar](https://github.com/gwen-interpreter/gwen/wiki/Supported-Grammar)
-- [Evaluation engines](https://github.com/gwen-interpreter/gwen/wiki/Evaluation-Engines)
-- [Evaluation reports](https://github.com/gwen-interpreter/gwen/wiki/Evaluation-Reports)
-- [REPL console](https://github.com/gwen-interpreter/gwen/wiki/REPL-Console)
+- [Gherkin grammar](wiki/Supported-Grammar)
+- [Evaluation engines](wiki/Evaluation-Engines)
+- [Evaluation reports](wiki/Evaluation-Reports)
+- [REPL console](wiki/REPL-Console)
 - Serial and parallel execution
 - Dry run validation
 - CSV data feeds
-- [Meta features](https://github.com/gwen-interpreter/gwen/wiki/Meta-Features)
+- [Meta features](wiki/Meta-Features)
 - Composable `@StepDef`s
 - Tagged features and scenarios

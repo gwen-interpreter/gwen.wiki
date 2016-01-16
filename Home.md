@@ -44,7 +44,7 @@ Features
 - [Serial execution](wiki/Execution-Modes#serial-execution)
 - [Parallel execution](wiki/Execution-Modes#parallel-execution)
 - [Data driven execution](wiki/Execution-Modes#data-driven-execution)
-- Dry run validation
+- [Dry run validation](wiki/Execution-Modes#dry-run-validation)
 - [Meta features](wiki/Meta-Features)
 - Composable `@StepDef`s
 - Tagged features and scenarios

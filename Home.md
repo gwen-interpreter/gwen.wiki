@@ -46,4 +46,4 @@ Features
 - [Data driven execution](wiki/Execution-Modes#data-driven-execution)
 - [Dry run validation](wiki/Execution-Modes#dry-run-validation)
 - [Meta features](wiki/Meta-Features)
-- [Composable step definitions](wiki/Meta-Features#composable-step-definitions) (`@StepDef`s)
+- [Composable step definitions](wiki/Meta-Features#composable-step-definitions) ~ `@StepDef`s

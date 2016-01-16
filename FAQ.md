@@ -2,6 +2,19 @@
 Gwen FAQ
 ========
 
+- [What are the batch and REPL modes?](#what-are-the-batch-and-repl-modes)
+- [What version of Java do I need?](#what-version-of-java-do-i-need)
+- [How do I run a single feature file?](#how-do-i-run-a-single-feature-file)
+- [How do I run all features files in a directory?](#how-do-i-run-all-features-files-in-a-directory)
+- [How do I run multiple features in sequence?](#how-do-i-run-multiple-features-in-sequence)
+- [How do I run multiple features in parallel?](#how-do-i-run-multiple-features-in-parallel)
+- [Can I validate my features?](#can-i-validate-my-features)
+- [Can I ignore (skip over) features and scenarios at execution time?](#can-i-ignore-skip-over-features-and-scenarios-at-execution-time)
+- [How do I generate evaluation reports?](#how-do-i-generate-evaluation-reports)
+- [Can I generate JUnit-XML reports?](#can-i-generate-junit-xml-reports)
+- [How can I feed CSV data to features?](#how-can-i-feed-csv-data-to-features)
+- [How do I configure logging?](#how-do-i-configure-logging)
+
 ### What are the batch and REPL modes?
 
 Batch mode forces gwen to immediately exit after a given feature (or features) are executed. 

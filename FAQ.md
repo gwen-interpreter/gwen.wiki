@@ -2,6 +2,10 @@
 Gwen FAQ
 ========
 
+- [What is Gwen?](#what-is-gwen)
+- [What is a Gwen engine?](#what-is-a-gwen-engine)
+- [What Gwen engines are available?](#what-gwen-engines-are-available)
+- [Why would I use Gwen over other tools?](#why-would-i-use-gwen-over-other-tools)
 - [What are the batch and REPL modes?](#what-are-the-batch-and-repl-modes)
 - [What version of Java do I need?](#what-version-of-java-do-i-need)
 - [How do I run a single feature file?](#how-do-i-run-a-single-feature-file)
@@ -15,6 +19,27 @@ Gwen FAQ
 - [Can I generate JUnit-XML reports?](#can-i-generate-junit-xml-reports)
 - [How can I feed CSV data to features?](#how-can-i-feed-csv-data-to-features)
 - [How do I configure logging?](#how-do-i-configure-logging)
+
+### What is Gwen?
+
+Gwen is a [Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin) DSL interpreter and a Given-When-Then automation platform. It has an abstracted evaluation engine allowing any type of automation to be mixed in. See [Home Page](https://github.com/gwen-interpreter/gwen/wiki) page for more links and details.
+
+### What is a Gwen engine?
+
+Gwen is a platform that many engines can be built on. A Gwen engine is an implementation of an evaluation engine that runs inside the Gwen interpreter. Many engines can be built to perform many types of automation. Once implemented and mixed in, they can be readily downloaded and installed on any Java platform. See [evaluation engines](Evaluation-Engines) for more details.
+
+### What Gwen engines are available?
+
+Currently, the [Gwen-web](https://github.com/gwen-interpreter/gwen-web/wiki) engine is available. We aim to build and share more engines soon.
+
+### Why would I use Gwen over other tools?
+
+- Automation is driven by plain text Gherkin features only!
+- Gwen has a simple interface and a [REPL console](REPL-Console)
+- [Meta features](Meta-Features) allow you to be as imperative or as declarative as you like
+- [Step definitions](Meta-Features#composable-step-definitions) can be composed in a purely declarative manner
+- It can make your existing features executable "as is"!
+- It has many useful [key features](https://github.com/gwen-interpreter/gwen/wiki/#features)
 
 ### What are the batch and REPL modes?
 

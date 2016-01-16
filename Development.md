@@ -5,7 +5,10 @@ Development
 Getting Started
 ---------------
 
-See our [DEV guide](Development-Guide) for a quick introduction to the development environment and a short tutorial on how to build an evaluation engine and mix it into the interpreter.
+- If you are a developer
+  - See our [DEV guide](Development-Guide) for a quick introduction to the development environment and a short tutorial on how to build an evaluation engine and mix it into the interpreter. 
+- If you are a user (and have found yourself here)
+  - Download and install an [existing engine](Evaluation-Engines#Available-engines) and start using it.
 
 Building from Source
 --------------------

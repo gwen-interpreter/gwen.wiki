@@ -1,4 +1,4 @@
-[![Gwen logo](img/gwen-attractor.png)](https://github.com/gwen-interpreter/gwen/wiki/The-Gwen-Logo)
+[![Gwen logo](img/gwen-attractor.png)](The-Gwen-Logo)
 Meta Features
 =============
 
@@ -24,4 +24,4 @@ name in those scenarios or other StepDefs at runtime.
 Examples
 --------
 
-- See [composing steps in meta](https://github.com/gwen-interpreter/gwen/wiki/Development-Guide#composing-steps-in-meta)
+- See [composing steps in meta](Development-Guide#composing-steps-in-meta)

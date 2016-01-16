@@ -2,7 +2,6 @@
 Development
 ===========
 
-Gwen on Github: [[https://github.com/gwen-interpreter/gwen]]
 Getting Started
 ---------------
 

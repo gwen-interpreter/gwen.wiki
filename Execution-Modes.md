@@ -1,10 +1,10 @@
-[![Gwen logo](img/gwen-attractor.png)](https://github.com/gwen-interpreter/gwen/wiki/The-Gwen-Logo)
+[![Gwen logo](img/gwen-attractor.png)](The-Gwen-Logo)
 Execution Modes
 ===============
 
 The following execution modes are supported:
 
-- [REPL console](https://github.com/gwen-interpreter/gwen/wiki/REPL-Console)
+- [REPL console](REPL-Console)
 - Serial and parallel execution
 - Dry run validation
 - Data driven execution

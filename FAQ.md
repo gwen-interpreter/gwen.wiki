@@ -30,7 +30,7 @@ Gwen is a platform that many engines can be built on. A Gwen engine is an implem
 
 ### What Gwen engines are available?
 
-Currently, the [Gwen-web](https://github.com/gwen-interpreter/gwen-web/wiki) engine is available. We aim to build and share more engines soon.
+Currently, the [Gwen-web](https://github.com/gwen-interpreter/gwen-web/wiki) engine is available. We intend to build and share more engines.
 
 ### Why would I use Gwen over other tools?
 

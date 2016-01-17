@@ -39,7 +39,7 @@ Currently, the [Gwen-web](https://github.com/gwen-interpreter/gwen-web/wiki) eng
 - Gwen is simple to use and has a [REPL console](REPL-Console)
 - [Meta features](Meta-Features) allow you to be as imperative or as declarative as you like in your approach to writing executable features
 - [Step definitions](Meta-Features#composable-step-definitions) can be composed in a declarative manner
-- [Key features](https://github.com/gwen-interpreter/gwen/wiki/#features)
+- Many [execution modes](Execution-Modes) are supported
 
 ### What are the batch and REPL modes?
 

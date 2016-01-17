@@ -28,7 +28,7 @@ If your meta is located in a directory that is external to your features, you ca
 
 ### Interactive REPL execution
 
-By default, Gwen will run in interactive mode which means it will start the [REPL console](REPL-Console) as soon as it finishes executing features. This allows you to interactively enter commands to analyse the state of the  environment or to continue entering additional steps. This is useful for testing the execution of features and verifying additional steps that you want to add.
+By default, Gwen will run in interactive mode which means it will start the [REPL console](REPL-Console) as soon as it finishes executing features. This allows you to interactively enter commands to analyse the state of the  environment or to continue entering additional steps. This is useful for testing the execution of features and verifying additional steps you want to add.
 
 ### Batch execution
 

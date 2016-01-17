@@ -31,4 +31,4 @@ The following settings can be configured:
   - The default number of frames per second (speed) to select in the generated report slideshow
   - Default value is `1`
 
-Each [engine](Evaluation-Engines#available-engines) can also provide its own configuration settings in addition to the above.
+Each [engine](Evaluation-Engines#available-engines) can also provide its own additional settings.

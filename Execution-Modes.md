@@ -13,7 +13,7 @@ Execution modes include:
 
 #### Features and feature suites
 
-Gwen can interpret single feature files and suites of feature files in a directory. Any number of files or directories can be passed to Gwen in a single call. Tags can also be passed to include and exclude features and scenarios annotated with those tags.
+Gwen can execute single feature files and suites of feature files in a directory. Any number of files or directories can be passed to Gwen in a single call. Tags can also be passed to include and exclude features and scenarios annotated with those tags.
 
 - Executing a [single feature file](FAQ#how-do-i-run-a-single-feature-file)
   - When a single feature file is passed to Gwen, only that file is executed.

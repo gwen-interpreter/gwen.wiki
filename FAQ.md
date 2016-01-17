@@ -22,6 +22,7 @@ Gwen FAQ
 - [How do I generate evaluation reports?](#how-do-i-generate-evaluation-reports)
 - [Can I generate JUnit-XML reports?](#can-i-generate-junit-xml-reports)
 - [How can I feed CSV data to my features?](#how-can-i-feed-csv-data-to-my-features)
+- [Can I configure runtime settings?](#can-i-configure-runtime-settings)
 - [How do I configure logging?](#how-do-i-configure-logging)
 
 ### What is Gwen?
@@ -193,6 +194,10 @@ Gwen will read in the CSV file, and for each record will:
 * And execute the feature
 
 If you specify the `-r <report-dir>` option, a feature detail report will be generated for each data record. If you specify the `--parallel` option, the feature will execute all records in parallel.
+
+### Can I configure runtime settings?
+
+Yes, see [runtime settings](Runtime-Settings)
 
 ### How do I configure logging?
 

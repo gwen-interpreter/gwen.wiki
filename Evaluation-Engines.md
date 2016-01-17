@@ -8,6 +8,8 @@ Gwen delegates all processing to evaluation engines that map incoming [steps](ht
 - Performing actions (_Whens_)
 - Asserting expectations (_Thens_)
 
+Every engine implementation prescribes its own supported DSL.
+
 ### Available engines
 We have developed and shared the following web engine. You can download and install it, and [start using it](Command-Line-Interface) straight away?
 

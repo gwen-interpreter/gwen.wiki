@@ -7,8 +7,8 @@ Gwen FAQ
 - [What Gwen engines are available?](#what-gwen-engines-are-available)
 - [How do I develop a new engine?](#how-do-i-develop-a-new-engine)
 - [Why would I use Gwen over other tools?](#why-would-i-use-gwen-over-other-tools)
-- [Does Gwen have a GUI interface?](#does-gwen-have-a-gui-interface)
 - [What version of Java do I need?](#what-version-of-java-do-i-need)
+- [Does Gwen have a GUI interface?](#does-gwen-have-a-gui-interface)
 - [How do I launch Gwen?](#how-do-i-launch-gwen)
 - [What are the batch and REPL modes?](#what-are-the-batch-and-repl-modes)
 - [What are the available REPL commands?](#what-are-the-available-repl-commands)
@@ -45,18 +45,18 @@ See our [development guide](Development-Guide) for a quick introduction and tuto
 ### Why would I use Gwen over other tools?
 
 - Automation is purely driven by plain text Gherkin features and steps only!
-- [Engines](Evaluation-Engines) prescribe exeutable DSLs so that users don't have to develop and compile code
+- [Engines](Evaluation-Engines) prescribe executable DSLs so that users don't have to develop and compile code
 - Gwen is simple to use and has a [REPL console](REPL-Console). You only need a Java runtime, a text editor, and the command line to use it.
 - [Meta features](Meta-Features) allow you to be as imperative or as declarative as you like in your approach to writing executable features
 - [Step definitions](Meta-Features#composable-step-definitions) can be composed in a declarative manner
 - Many [execution modes](Execution-Modes) are supported
 
-### Does Gwen have a GUI interface?
-No. You can do everything with Gwen on the [command line](Command-Line-Interface).
-
 ### What version of Java do I need?
 
 Java 7 or higher.
+
+### Does Gwen have a GUI interface?
+No. You can do everything with Gwen on the [command line](Command-Line-Interface).
 
 ### How do I launch Gwen?
 
@@ -64,16 +64,16 @@ You launch Gwen using the [command line interface](Command-Line-Interface).
 
 ### What are the batch and REPL modes?
 
-Batch mode forces gwen to immediately exit after a given feature (or features) are executed. 
-You should always invoke gwen in batch mode in server environments (like build servers for example).
-To execute gwen in batch mode, simply specify the `-b` or `--batch` command line switch.
+Batch mode forces Gwen to immediately exit after a given feature (or features) are executed. 
+You should always invoke Gwen in batch mode in server environments (like build servers for example).
+To execute Gwen in batch mode, simply specify the `-b` or `--batch` command line switch.
 
 ```
 bin/gwen -b features
 bin/gwen --batch features
 ```
 
-REPL (Read-Eval-Print-Loop) mode leaves the interpreter session open after a given feature (or features) are executed, allowing you to enter additional steps to execute and inspect the currently bound data in memory interactively at the gwen prompt. You should use this mode when you want to verify the execution of your features as you write them or when you want to diagnose why a feature is failing. Gwen runs in this mode by default (in the absence of the `-b` or `--batch` switch).
+REPL (Read-Eval-Print-Loop) mode leaves the interpreter session open after a given feature or features have executed, allowing you to enter additional steps to execute and inspect the currently bound data in memory interactively at the `gwen>` prompt. You should use this mode when you want to verify the execution of your features as you write them or when you want to diagnose why a feature is failing. Gwen runs in this mode by default in the absence of the `-b` or `--batch` switch.
 
 ### What are the available REPL commands?
 
@@ -87,23 +87,23 @@ To run the `features/floodio/FloodIO.feature` file:
 
 ### How do I run all features files in a directory?
 
-To run all feature files in the `features` directory (including all feature files in all sub-directories):
+To run all feature files in the `features` directory, including all feature files in all sub-directories:
 
 `bin/gwen features`
 
-To run all feature files in the `features/floodio` directory (including all feature files in all sub-directories):
+To run all feature files in the `features/floodio` directory, including all feature files in all sub-directories:
 
 `bin/gwen features/floodio`
 
 ### How do I run multiple features in sequence?
 
-To run multiple feature files or directories (feature suites) in sequence:
+To run multiple feature files or directories of features in sequence:
 
 `bin/gwen <feature-or-dir-1> <feature-or-dir-2> .. <feature-or-dir-N>`
 
 ### How do I run multiple features in parallel?
 
-To run multiple feature files or directories (feature suites) in parallel, specify the `-|` or `--parallel` option:
+To run multiple feature files or directories in parallel, specify the `-|` or `--parallel` option:
 
 ```
 bin/gwen -| <feature-or-dir-1> <feature-or-dir-2> .. <feature-or-dir-N> 
@@ -127,11 +127,11 @@ bin/gwen features --dry-run
 Yes, you can either:
 
 - Annotate them with the `@Ignore` tag
-- Or annotate them with your your own tag (for example: @MyTag) and [launch Gwen](Command-Line-Interface#launch-options) with the `-t ~@MyTag` or `--tags ~@MyTag` option to exclude them from execution
+- Or annotate them with your your own tag like `@MyTag` and [launch Gwen](Command-Line-Interface#launch-options) with the `-t ~@MyTag` or `--tags ~@MyTag` option to exclude them from execution
 
 ### Can I execute certain tagged features and scenarios and exclude all others?
 
-Yes, to execute only those tagged with @MyTag, [launch](Command-Line-Interface#launch-options) Gwen with the `-t @MyTag` or `--tags @MyTag` option to include only those and exclude all others.
+Yes, to execute only those tagged with `@MyTag`, [launch](Command-Line-Interface#launch-options) Gwen with the `-t @MyTag` or `--tags @MyTag` option to include only those and exclude all others.
 
 ### How do I generate evaluation reports?
 
@@ -164,7 +164,7 @@ The JUnit-XML reports will be written to: `reports/junit/TEST-*.xml`
 
 ### How can I feed CSV data to my features?
 
-Say you have the following `users.csv` file which contains user records.
+Say you have a `users.csv` file containing following user records.
 
 ```
 my first name,my last name,my job
@@ -173,7 +173,7 @@ Gwyneth,Paltrow,Actress
 Gwen,Cooper,Torchwood Agent
 ```
 
-The first row in this file specifies a comma separated list of column names. The remaining rows specify the comma separated lists of values for each record. Now lets say you wanted to submit the details for each user to a web page using a single `submit-user.feature` file that accepts all the user data as input. You can do this in the feature by referencing CSV data values by their column names as follows:
+The first row in this file specifies a comma separated list of column names. The remaining rows specify the comma separated lists of values for each record. Now say you wanted to submit the details for each user to a web page through a single `submit-user.feature` file that accepts all the user data as input one at a time. You can do this in the feature by referencing CSV data values by their column names as follows:
 
 ```
  Feature: Submit user
@@ -187,7 +187,7 @@ Scenario: submit user details
      Then the alert msg should be "User ${my first name} saved"
 ```
 
-You can now execute this feature for all users in the CSV file by issuing the following Gwen command.  Gwen will auto discover the CSV file if it is in the same directory (or somewhere in the path) of the feature
+You can now execute this feature for all users in the CSV file by issuing the following Gwen command.  Gwen will auto discover the CSV file if it is in the same directory or somewhere in the path of the feature file.
 
 `gwen submit-user.feature`
 
@@ -209,9 +209,9 @@ Yes, see [runtime settings](Runtime-Settings)
 
 ### How do I configure logging?
 
-Gwen uses log4j to perform all logging using the configuration shown below 
-(this default configuration is defined in the log4j.properties file bundled 
-in the gwen binary). To override this and specify your own configuration, 
+Gwen uses log4j to perform all logging using the configuration shown below. 
+This default configuration is defined in a `log4j.properties` file bundled 
+in the Gwen binary. To override this and specify your own configuration, 
 add a `log4j.configuration=file:/path-to-log4j-config-file` entry to your 
 `gwen.properties` file in your user home directory. For more information 
 about log4j, see [the log4j FAQ](http://logging.apache.org/log4j/1.2/faq.html).

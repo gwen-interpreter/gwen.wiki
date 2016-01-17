@@ -48,7 +48,7 @@ See our [development guide](Development-Guide) for a quick introduction and tuto
 - Many [execution modes](Execution-Modes) are supported
 
 ### Does Gwen have a GUI interface?
-No. You can do everything with Gwen on the command line interface.
+No. You can do everything with Gwen on the [command line](Command-Line-Interface).
 
 ### What are the batch and REPL modes?
 

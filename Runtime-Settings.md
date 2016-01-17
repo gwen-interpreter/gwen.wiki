@@ -1,5 +1,5 @@
-Gwen Runtime Settings
-=====================
+Configurable Runtime Settings
+=============================
 
 Gwen provides several settings that you can set to control certain runtime aspects common to all [engines](Evaluation-Engines#available-engines). All settings are name value pairs. These settings can be configured in the following ways (in the order of precedence shown):
 
@@ -12,7 +12,7 @@ Gwen provides several settings that you can set to control certain runtime aspec
 
 Once a setting has been set by one of the above, it cannot be overridden.
 
-The following settings can be set:
+The following settings can be configured:
 
 - `gwen.feature.failfast`
   - Enables or disables fail fast mode at the feature level. If enabled, will fail a feature as soon as the first scenario in that feature fails before resuming with the next feature (if provided).

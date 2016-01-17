@@ -11,6 +11,7 @@ Gwen FAQ
 - [What version of Java do I need?](#what-version-of-java-do-i-need)
 - [How do I launch Gwen?](#how-do-i-launch-gwen)
 - [What are the batch and REPL modes?](#what-are-the-batch-and-repl-modes)
+- [What are the available REPL commands?](#what-are-the-available-repl-commands)
 - [How do I run a single feature file?](#how-do-i-run-a-single-feature-file)
 - [How do I run all features files in a directory?](#how-do-i-run-all-features-files-in-a-directory)
 - [How do I run multiple features in sequence?](#how-do-i-run-multiple-features-in-sequence)
@@ -71,6 +72,10 @@ bin/gwen --batch features
 ```
 
 REPL (Read-Eval-Print-Loop) mode leaves the interpreter session open after a given feature (or features) are executed, allowing you to enter additional steps to execute and inspect the currently bound data in memory interactively at the gwen prompt. You should use this mode when you want to verify the execution of your features as you write them or when you want to diagnose why a feature is failing. Gwen runs in this mode by default (in the absence of the `-b` or `--batch` switch).
+
+### What are the available REPL commands?
+
+See [REPL commands](REPL-Console#repl-commands).
 
 ### How do I run a single feature file?
 

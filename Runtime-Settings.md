@@ -1,3 +1,4 @@
+[![Gwen logo](img/gwen-attractor.png)](The-Gwen-Logo)
 Configurable Runtime Settings
 =============================
 

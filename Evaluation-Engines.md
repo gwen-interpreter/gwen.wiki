@@ -9,7 +9,7 @@ Gwen delegates all processing to evaluation engines that map incoming [steps](ht
 - Asserting expectations (_Thens_)
 
 ### Available engines
-We have developed and shared the following web engine. You can download and install it, and start using it straight away?
+We have developed and shared the following web engine. You can download and install it, and [start using it](Command-Line-Interface) straight away?
 
 - [Gwen-web](https://github.com/gwen-interpreter/gwen-web/wiki)
   - A web engine that maps Gherkin features to [Selenium WebDriver](http://www.seleniumhq.org/projects/webdriver) instructions to automate online activities and web application testing

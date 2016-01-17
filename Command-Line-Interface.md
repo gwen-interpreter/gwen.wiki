@@ -5,9 +5,9 @@ The Command Line Interface
 Gwen is designed to do everything on the command line. In this way:
 
 - You have direct access to all launch options
-- It is very simple to use
 - It is consistent everywhere
 - Convenience scripts can easily be created
+- It is very simple to use
 - A GUI is not necessary
 
 ### Launch Options

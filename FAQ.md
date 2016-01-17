@@ -34,11 +34,11 @@ Currently, the [Gwen-web](https://github.com/gwen-interpreter/gwen-web/wiki) eng
 
 ### Why would I use Gwen over other tools?
 
-- Automation is driven by plain text Gherkin features only!
-- Gwen has a simple interface and a [REPL console](REPL-Console)
-- [Meta features](Meta-Features) allow you to be as imperative or as declarative as you like
-- [Step definitions](Meta-Features#composable-step-definitions) can be composed in a purely declarative manner
-- It can make your existing features executable "as is"!
+- Automation is purely driven by plain text Gherkin features and steps only!
+- [Engines](Evaluation-Engines) prescribe exeutable DSLs so that users don't have to develop and compile code
+- Gwen is simple to and has a [REPL console](REPL-Console)
+- [Meta features](Meta-Features) allow you to be as imperative or as declarative as you like in your approach to writing executable features
+- [Step definitions](Meta-Features#composable-step-definitions) can be composed in a declarative manner
 - [Key features](https://github.com/gwen-interpreter/gwen/wiki/#features)
 
 ### What are the batch and REPL modes?

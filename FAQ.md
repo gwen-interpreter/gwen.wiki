@@ -36,7 +36,7 @@ Currently, the [Gwen-web](https://github.com/gwen-interpreter/gwen-web/wiki) eng
 
 - Automation is purely driven by plain text Gherkin features and steps only!
 - [Engines](Evaluation-Engines) prescribe exeutable DSLs so that users don't have to develop and compile code
-- Gwen is simple to use and has a [REPL console](REPL-Console)
+- Gwen is simple to use and has a [REPL console](REPL-Console). You only need a Java runtime, a text editor, and the command line to use it.
 - [Meta features](Meta-Features) allow you to be as imperative or as declarative as you like in your approach to writing executable features
 - [Step definitions](Meta-Features#composable-step-definitions) can be composed in a declarative manner
 - Many [execution modes](Execution-Modes) are supported

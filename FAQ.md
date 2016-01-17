@@ -5,7 +5,9 @@ Gwen FAQ
 - [What is Gwen?](#what-is-gwen)
 - [What is a Gwen engine?](#what-is-a-gwen-engine)
 - [What Gwen engines are available?](#what-gwen-engines-are-available)
+- [How do I develop a new engine?](#how-do-i-develop-a-new-engine)
 - [Why would I use Gwen over other tools?](#why-would-i-use-gwen-over-other-tools)
+- [Does gwen have a GUI interface?](#does-gwen-have-a-gui-inteface)
 - [What are the batch and REPL modes?](#what-are-the-batch-and-repl-modes)
 - [What version of Java do I need?](#what-version-of-java-do-i-need)
 - [How do I run a single feature file?](#how-do-i-run-a-single-feature-file)
@@ -32,6 +34,10 @@ The Gwen interpreter reads in Gherkin features and delegates the processing of a
 
 Currently, the [Gwen-web](https://github.com/gwen-interpreter/gwen-web/wiki) engine is available. We intend to build and share more engines.
 
+### How do I develop a new engine?
+
+See our [development guide](Development-Guilde) for a quick introduction and tutorial on building new engines.
+
 ### Why would I use Gwen over other tools?
 
 - Automation is purely driven by plain text Gherkin features and steps only!
@@ -40,6 +46,9 @@ Currently, the [Gwen-web](https://github.com/gwen-interpreter/gwen-web/wiki) eng
 - [Meta features](Meta-Features) allow you to be as imperative or as declarative as you like in your approach to writing executable features
 - [Step definitions](Meta-Features#composable-step-definitions) can be composed in a declarative manner
 - Many [execution modes](Execution-Modes) are supported
+
+### Does gwen have a GUI interface?
+No. You can do everything with Gwen on the command line interface.
 
 ### What are the batch and REPL modes?
 

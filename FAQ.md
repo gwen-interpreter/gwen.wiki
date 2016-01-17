@@ -19,6 +19,7 @@ Gwen FAQ
 - [How do I compose step definitions?](#how-do-i-compose-step-definitions)
 - [Can I validate my features?](#can-i-validate-my-features)
 - [Can I ignore (skip over) features and scenarios at execution time?](#can-i-ignore-skip-over-features-and-scenarios-at-execution-time)
+- [Can I execute certain tagged features and scenarios and exclude all others?](#can-i-execute-certain-tagged-features-and-scenarios-and-exclude-all-others)
 - [How do I generate evaluation reports?](#how-do-i-generate-evaluation-reports)
 - [Can I generate JUnit-XML reports?](#can-i-generate-junit-xml-reports)
 - [How can I feed CSV data to my features?](#how-can-i-feed-csv-data-to-my-features)
@@ -123,7 +124,14 @@ bin/gwen features --dry-run
 
 ### Can I ignore (skip over) features and scenarios at execution time?
 
-Yes, annotate them with the `@Ignore` tag.
+Yes, you can either:
+
+- Annotate them with the `@Ignore` tag
+- Annotate them with your your own tag (for example: @MyTag) and [launch Gwen](Command-Line-Interface#launch-options) with the `-t ~@MyTag` option to exclude it from execution
+
+### Can I execute certain tagged features and scenarios and exclude all others?
+
+Yes, to execute only those tagged with @MyTag, [launch](Command-Line-Interface#launch-options) Gwen with the `-t @MyTag` option to include only those and exclude all others.
 
 ### How do I generate evaluation reports?
 

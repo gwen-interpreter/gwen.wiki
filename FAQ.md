@@ -9,7 +9,7 @@ Gwen FAQ
 - [Why would I use Gwen over other tools?](#why-would-i-use-gwen-over-other-tools)
 - [Does Gwen have a GUI interface?](#does-gwen-have-a-gui-interface)
 - [What version of Java do I need?](#what-version-of-java-do-i-need)
-- [How do I launch Gwen?](how-do-i-launch-gwen)
+- [How do I launch Gwen?](#how-do-i-launch-gwen)
 - [What are the batch and REPL modes?](#what-are-the-batch-and-repl-modes)
 - [How do I run a single feature file?](#how-do-i-run-a-single-feature-file)
 - [How do I run all features files in a directory?](#how-do-i-run-all-features-files-in-a-directory)

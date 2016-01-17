@@ -1,7 +1,7 @@
 Configurable Runtime Settings
 =============================
 
-Gwen provides several settings that you can set to control certain runtime aspects common to all [engines](Evaluation-Engines#available-engines). All settings are name value pairs. These settings can be configured in the following ways (in the order of precedence shown):
+Gwen provides several settings that you can configure to control certain runtime aspects common to all [engines](Evaluation-Engines#available-engines). All settings are name value pairs. These settings can be configured in the following ways (in the order of precedence shown):
 
 - System properties
   - Java `-D` options passed directly to the Gwen launch script in addition to standard [launch options](#Command-Line-Interface#launch-options)

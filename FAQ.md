@@ -47,7 +47,7 @@ See our [development guide](Development-Guide) for a quick introduction and tuto
 - Automation is purely driven by plain text Gherkin features and steps only!
 - [Engines](Evaluation-Engines) prescribe executable DSLs so that users don't have to develop and compile code
 - Gwen is simple to use and has a [REPL console](REPL-Console). You only need a Java runtime, a text editor, and the command line to use it.
-- [Meta features](Meta-Features) allow you to be as imperative or as declarative as you like in your approach to writing executable features
+- [Meta features](Meta-Features) allow you to be as imperative or as declarative as you like in your approach to authoring features
 - [Step definitions](Meta-Features#composable-step-definitions) can be composed in a declarative manner
 - Many [execution modes](Execution-Modes) are supported
 
@@ -64,16 +64,14 @@ You launch Gwen using the [command line interface](Command-Line-Interface).
 
 ### What are the batch and REPL modes?
 
-Batch mode forces Gwen to immediately exit after a given feature (or features) are executed. 
-You should always invoke Gwen in batch mode in server environments (like build servers for example).
-To execute Gwen in batch mode, simply specify the `-b` or `--batch` command line switch.
+[Batch mode](Execution-Modes#batch-execution) forces Gwen to immediately exit after a given feature or features have executed. You should always invoke Gwen in batch mode in server environments such as build servers. To execute Gwen in batch mode, simply specify the `-b` or `--batch` command line switch.
 
 ```
 bin/gwen -b features
 bin/gwen --batch features
 ```
 
-REPL (Read-Eval-Print-Loop) mode leaves the interpreter session open after a given feature or features have executed, allowing you to enter additional steps to execute and inspect the currently bound data in memory interactively at the `gwen>` prompt. You should use this mode when you want to verify the execution of your features as you write them or when you want to diagnose why a feature is failing. Gwen runs in this mode by default in the absence of the `-b` or `--batch` switch.
+[REPL mode](Execution-Modes#interactive-repl-execution) leaves the interpreter session open after a given feature or features have executed, allowing you to interactively enter additional steps to execute or inspect bound data in memory. You should use this mode when you want to verify the execution of individual steps that you want to use in your features or when you want to diagnose a failing feature. Gwen runs in this mode by default (in the absence of the `-b` or `--batch` switch).
 
 ### What are the available REPL commands?
 

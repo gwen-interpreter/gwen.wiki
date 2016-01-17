@@ -16,13 +16,13 @@ Gwen is designed to do everything on the command line. In this way:
 
 ### Launch Options
 
-The easiest way to see what launch options are available is to open the command prompt and invoke Gwen with the `--help` option.
+The easiest way to see what launch options are available is to open a command prompt and launch Gwen with the `--help` option.
 
-If you do not have the bin directory of your installed Gwen distribution on your system path, open a command prompt and navigate the bin directory and run the following command:
+If you do not have the bin directory of your installed Gwen distribution on your system path, open a command prompt and navigate the bin directory and issue the following command:
 
 `bin/gwen --help`
 
-If you do have the bin directory on your system path, then you can invoke Gwen from any directory:
+If you do have the bin directory on your system path, then you can launch Gwen from any directory:
 
 `gwen --help`
 

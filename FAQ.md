@@ -8,8 +8,9 @@ Gwen FAQ
 - [How do I develop a new engine?](#how-do-i-develop-a-new-engine)
 - [Why would I use Gwen over other tools?](#why-would-i-use-gwen-over-other-tools)
 - [Does Gwen have a GUI interface?](#does-gwen-have-a-gui-interface)
-- [What are the batch and REPL modes?](#what-are-the-batch-and-repl-modes)
 - [What version of Java do I need?](#what-version-of-java-do-i-need)
+- [How do I launch Gwen?](how-do-i-launch-gwen)
+- [What are the batch and REPL modes?](#what-are-the-batch-and-repl-modes)
 - [How do I run a single feature file?](#how-do-i-run-a-single-feature-file)
 - [How do I run all features files in a directory?](#how-do-i-run-all-features-files-in-a-directory)
 - [How do I run multiple features in sequence?](#how-do-i-run-multiple-features-in-sequence)
@@ -50,6 +51,14 @@ See our [development guide](Development-Guide) for a quick introduction and tuto
 ### Does Gwen have a GUI interface?
 No. You can do everything with Gwen on the [command line](Command-Line-Interface).
 
+### What version of Java do I need?
+
+Java 7 or higher.
+
+### How do I launch Gwen?
+
+You launch Gwen using the [command line interface](Command-Line-Interface).
+
 ### What are the batch and REPL modes?
 
 Batch mode forces gwen to immediately exit after a given feature (or features) are executed. 
@@ -62,10 +71,6 @@ bin/gwen --batch features
 ```
 
 REPL (Read-Eval-Print-Loop) mode leaves the interpreter session open after a given feature (or features) are executed, allowing you to enter additional steps to execute and inspect the currently bound data in memory interactively at the gwen prompt. You should use this mode when you want to verify the execution of your features as you write them or when you want to diagnose why a feature is failing. Gwen runs in this mode by default (in the absence of the `-b` or `--batch` switch).
-
-### What version of Java do I need?
-
-Java 7 or higher.
 
 ### How do I run a single feature file?
 

@@ -5,15 +5,20 @@ Execution Modes
 Gwen can interpret single feature files and suites of feature files in a directory. Any number of files or directories can be passed to Gwen in a single call. Tags can also be passed to include and exclude features and scenarios annotated with those tags.
 
 - Executing a [single feature file](FAQ#how-do-i-run-a-single-feature-file)
-  - When a single feature file is passed to Gwen, only that file is interpreted.
+  - When a single feature file is passed to Gwen, only that file is executed.
 - Executing [suites of features files](FAQ#how-do-i-run-all-features-files-in-a-directory)
-  - When a directory is passed to Gwen, all feature files in the directory and its subdirectories are interpreted. 
+  - When a directory is passed to Gwen, all feature files in the directory and its subdirectories are executed. 
 
 #### Implicit meta discovery
 
 For any given feature file, any existing [meta](wiki/Meta-Features) files in the feature file's path are discovered and loaded first before it is executed. This makes all the bindings and `@StepDef`s defined in the meta available to that feature.
 
+#### Loading meta explicitly
+
+If your meta is located in a directory that is external to your features, you can load it explicitly using the `-m` or `--meta` [launch](Command-Line-Interface#launch-options) option.
+
 Execution modes include:
+
 - [Interactive execution (REPL mode)](#interactive-execution-repl-mode)
 - [Batch execution](#batch-execution)
 - [Serial execution](#serial-execution)

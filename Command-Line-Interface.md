@@ -26,7 +26,7 @@ When you're ready, launch the following command:
 The following output will be displayed:
 
 ```
-Usage: install-dir/bin/gwen.sh|gwen.bat [options] [<features>]
+Usage: gwen [options] [<features>]
 
   [options]
   --version

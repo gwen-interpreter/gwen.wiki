@@ -36,7 +36,7 @@ Currently, the [Gwen-web](https://github.com/gwen-interpreter/gwen-web/wiki) eng
 
 ### How do I develop a new engine?
 
-See our [development guide](Development-Guilde) for a quick introduction and tutorial on building new engines.
+See our [development guide](Development-Guide) for a quick introduction and tutorial on building new engines.
 
 ### Why would I use Gwen over other tools?
 

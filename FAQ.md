@@ -7,7 +7,7 @@ Gwen FAQ
 - [What Gwen engines are available?](#what-gwen-engines-are-available)
 - [How do I develop a new engine?](#how-do-i-develop-a-new-engine)
 - [Why would I use Gwen over other tools?](#why-would-i-use-gwen-over-other-tools)
-- [Does gwen have a GUI interface?](#does-gwen-have-a-gui-inteface)
+- [Does gwen have a GUI interface?](#does-gwen-have-a-gui-interface)
 - [What are the batch and REPL modes?](#what-are-the-batch-and-repl-modes)
 - [What version of Java do I need?](#what-version-of-java-do-i-need)
 - [How do I run a single feature file?](#how-do-i-run-a-single-feature-file)

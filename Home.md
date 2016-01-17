@@ -48,4 +48,4 @@ Features
 - [Dry run validation](wiki/Execution-Modes#dry-run-validation)
 - [Meta features](wiki/Meta-Features)
 - [Composable step definitions](wiki/Meta-Features#composable-step-definitions) ~ `@StepDef`s
-- [Configurable runtime settings](wiki/Runtime-Settings)
+- [Runtime settings](wiki/Runtime-Settings)

@@ -127,7 +127,7 @@ bin/gwen features --dry-run
 Yes, you can either:
 
 - Annotate them with the `@Ignore` tag
-- Annotate them with your your own tag (for example: @MyTag) and [launch Gwen](Command-Line-Interface#launch-options) with the `-t ~@MyTag` option to exclude it from execution
+- Or annotate them with your your own tag (for example: @MyTag) and [launch Gwen](Command-Line-Interface#launch-options) with the `-t ~@MyTag` option to exclude them from execution
 
 ### Can I execute certain tagged features and scenarios and exclude all others?
 

@@ -4,7 +4,7 @@ Execution Modes
 
 Execution modes include:
 
-- [Interactive REPL mode execution](#interactive-repl-mode-execution)
+- [Interactive REP execution](#interactive-repl-execution)
 - [Batch execution](#batch-execution)
 - [Serial execution](#serial-execution)
 - [Parallel execution](#parallel-execution)
@@ -26,7 +26,7 @@ For any given feature file, any existing [meta](wiki/Meta-Features) files in the
 
 If your meta is located in a directory that is external to your features, you can load it explicitly using the `-m` or `--meta` [launch](Command-Line-Interface#launch-options) option.
 
-### Interactive REPL mode execution
+### Interactive REPL execution
 
 By default, Gwen will run in interactive mode which means it will start the [REPL console](REPL-Console) as soon as it finishes executing features. This allows you to interactively enter commands to analyse the state of the  environment or to continue to enter additional steps in real time. This is useful for writing features and testing their execution or experimenting with different steps.
 

@@ -17,7 +17,7 @@ Gwen FAQ
 - [Can I ignore (skip over) features and scenarios at execution time?](#can-i-ignore-skip-over-features-and-scenarios-at-execution-time)
 - [How do I generate evaluation reports?](#how-do-i-generate-evaluation-reports)
 - [Can I generate JUnit-XML reports?](#can-i-generate-junit-xml-reports)
-- [How can I feed CSV data to features?](#how-can-i-feed-csv-data-to-features)
+- [How can I feed CSV data to my features?](#how-can-i-feed-csv-data-to-my-features)
 - [How do I configure logging?](#how-do-i-configure-logging)
 
 ### What is Gwen?
@@ -134,7 +134,7 @@ bin/gwen --report reports -format "junit,html"
 
 The JUnit-XML reports will be written to: `reports/junit/TEST-*.xml`
 
-### How can I feed CSV data to features?
+### How can I feed CSV data to my features?
 
 Say you have the following `users.csv` file which contains user records.
 

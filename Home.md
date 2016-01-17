@@ -41,10 +41,10 @@ Features
 - [Evaluation engines](wiki/Evaluation-Engines)
 - [Evaluation reports](wiki/Evaluation-Reports)
 - [REPL console](wiki/REPL-Console)
+- [Command line interface](Command-Line-Interface)
 - [Serial execution](wiki/Execution-Modes#serial-execution)
 - [Parallel execution](wiki/Execution-Modes#parallel-execution)
 - [Data driven execution](wiki/Execution-Modes#data-driven-execution)
 - [Dry run validation](wiki/Execution-Modes#dry-run-validation)
 - [Meta features](wiki/Meta-Features)
 - [Composable step definitions](wiki/Meta-Features#composable-step-definitions) ~ `@StepDef`s
-- [Command line interface](Command-Line-Interface)

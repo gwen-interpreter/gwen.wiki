@@ -60,4 +60,4 @@ Usage: install-dir/bin/gwen.sh|gwen.bat [options] [<features>]
        Space separated list of feature files and/or directory paths
 ```
 
-If you get stuck, there are several launch options examples on our [FAQ](FAQ).
+If you get stuck, there are several launch examples on our [FAQ](FAQ).

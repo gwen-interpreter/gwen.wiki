@@ -4,14 +4,11 @@ The Command Line Interface
 
 Gwen is designed to do everything on the command line. In this way:
 
-- You have direct control over exactly what you want to do
-- It is very simple to use
+- You have direct access to all [launch options](#launch-options)
+- It is very easy to use
+- It is consistent everywhere
+- Convenience wrapper scripts can easily be created
 - A GUI is not necessary
-  - We do not discourage anyone in the community to build one if they have time (and we can try to help if you do)
-- If you can use a tool on the command line, then you can use it consistently everywhere
-- The same commands that run on your local machine will run the same way on a server
-- The interface is the same on Windows and Unix platforms
-- Convenience wrapper scripts can easily be created if desired
 
 ### Launch Options
 

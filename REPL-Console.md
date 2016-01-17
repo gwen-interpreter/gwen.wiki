@@ -10,7 +10,7 @@ Note that you cannot launch the interpreter without mixing in an [engine](Evalua
 
 ### REPL Commands
 
-Once in the REPL, you can type `help` at anytime to list the available commands.
+Once in the REPL, you can type `help` at the `gwen>` prompt at anytime to list all the available commands.
 
 ```
 Gwen REPL commands:

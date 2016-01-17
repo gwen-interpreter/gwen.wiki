@@ -4,7 +4,7 @@ Execution Modes
 
 Execution modes include:
 
-- [Interactive REP execution](#interactive-repl-execution)
+- [Interactive REPL execution](#interactive-repl-execution)
 - [Batch execution](#batch-execution)
 - [Serial execution](#serial-execution)
 - [Parallel execution](#parallel-execution)

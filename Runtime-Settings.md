@@ -30,5 +30,7 @@ The following settings can be configured:
 - `gwen.report.slideshow.framespersecond`
   - The default number of frames per second (speed) to select in the generated report slideshow
   - Default value is `1`
+- `log4j.configuration`
+  - See: [How do I configure logging](FAQ#how-do-i-configure-logging)
 
 Each [engine](Evaluation-Engines#available-engines) can also provide its own additional settings.

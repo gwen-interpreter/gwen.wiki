@@ -1,7 +1,7 @@
 [![Gwen logo](wiki/img/gwen-attractor.png)](wiki/The-Gwen-Logo)
 Gwen
 ====
-Gwen is a [Gherkin DSL](https://github.com/cucumber/cucumber/wiki/Gherkin) interpreter that accepts plain text [feature](https://github.com/cucumber/cucumber/wiki/Feature-Introduction) specifications as input and produces automation instructions as output. It has an abstracted evaluation engine allowing any type of automation to be mixed in.
+Gwen is a [Gherkin DSL](https://github.com/cucumber/cucumber/wiki/Gherkin) interpreter that accepts plain text [feature](https://github.com/cucumber/cucumber/wiki/Feature-Introduction) specifications as input and produces automation instructions as output. It has an abstracted [evaluation engine]( https://github.com/gwen-interpreter/gwen/wiki/Evaluation-Engines) allowing any type of automation to be mixed in.
 
 > Gwen is a [G]iven [W]hen Th[en] automation platform
 
@@ -19,11 +19,7 @@ Gwen is a [Gherkin DSL](https://github.com/cucumber/cucumber/wiki/Gherkin) inter
         And the system is evaluated
 ```
 
-The Gwen interpreter reads Gherkin features and parses them into an abstract 
-syntax tree for validation and correctness. It then traverses all scenarios 
-and dispatches the processing of each step to a mixed in evaluation engine. 
-The engine performs the automation work on the target system. Gwen then 
-captures and reports the results.
+The Gwen interpreter reads Gherkin features and parses them into an abstract syntax tree for validation and correctness. It then traverses all scenarios and dispatches the processing of each step to a mixed in evaluation engine. The engine performs the automation work on the target system. Gwen then captures and reports the results.
 
 Core Requirements
 -----------------

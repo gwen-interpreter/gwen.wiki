@@ -2,6 +2,15 @@
 Execution Modes
 =================
 
+Execution modes include:
+
+- [Interactive execution (REPL mode)](#interactive-execution-repl-mode)
+- [Batch execution](#batch-execution)
+- [Serial execution](#serial-execution)
+- [Parallel execution](#parallel-execution)
+- [Dry run validation](#dry-run-validation)
+- [Data driven execution](#data-driven-execution)
+
 Gwen can interpret single feature files and suites of feature files in a directory. Any number of files or directories can be passed to Gwen in a single call. Tags can also be passed to include and exclude features and scenarios annotated with those tags.
 
 - Executing a [single feature file](FAQ#how-do-i-run-a-single-feature-file)
@@ -13,18 +22,9 @@ Gwen can interpret single feature files and suites of feature files in a directo
 
 For any given feature file, any existing [meta](wiki/Meta-Features) files in the feature file's path are discovered and loaded first before it is executed. This makes all the bindings and `@StepDef`s defined in the meta available to that feature.
 
-#### Loading meta explicitly
+#### Explicit meta loading
 
 If your meta is located in a directory that is external to your features, you can load it explicitly using the `-m` or `--meta` [launch](Command-Line-Interface#launch-options) option.
-
-Execution modes include:
-
-- [Interactive execution (REPL mode)](#interactive-execution-repl-mode)
-- [Batch execution](#batch-execution)
-- [Serial execution](#serial-execution)
-- [Parallel execution](#parallel-execution)
-- [Dry run validation](#dry-run-validation)
-- [Data driven execution](#data-driven-execution)
 
 ### Interactive execution (REPL mode)
 

@@ -11,6 +11,8 @@ Execution modes include:
 - [Dry run validation](#dry-run-validation)
 - [Data driven execution](#data-driven-execution)
 
+#### Features and feature suites
+
 Gwen can interpret single feature files and suites of feature files in a directory. Any number of files or directories can be passed to Gwen in a single call. Tags can also be passed to include and exclude features and scenarios annotated with those tags.
 
 - Executing a [single feature file](FAQ#how-do-i-run-a-single-feature-file)

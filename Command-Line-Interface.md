@@ -8,7 +8,7 @@ Gwen is designed to do everything on the command line. In this way:
 - It is consistent across platforms
 - It is very simple to use
 - A GUI is not necessary
-- Convenience scripts can easily be created
+- Convenience scripts can easily be written
 
 ### Launch Options
 

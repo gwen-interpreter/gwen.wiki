@@ -209,7 +209,8 @@ Yes, see [runtime settings](Runtime-Settings)
 
 ### Is string interpolation supported?
 
-Yes, see [string interpolation](String-Interpolation)
+Yes, there is support for string interpolation [by substitution](String-Interpolation#Substitution) 
+and [by concatenation](String-Interpolation#Concatenation).
 
 ### How do I configure logging?
 

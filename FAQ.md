@@ -24,6 +24,7 @@ Gwen FAQ
 - [Can I generate JUnit-XML reports?](#can-i-generate-junit-xml-reports)
 - [How can I feed CSV data to my features?](#how-can-i-feed-csv-data-to-my-features)
 - [Can I configure runtime settings?](#can-i-configure-runtime-settings)
+- [Can I define user settings?](#can-i-define-user-settings)
 - [Is string interpolation supported?](#is-string-interpolation-supported)
 - [How do I configure logging?](#how-do-i-configure-logging)
 
@@ -206,6 +207,9 @@ If you specify the `-r <report-dir>` option, a feature detail report will be gen
 ### Can I configure runtime settings?
 
 Yes, see [runtime settings](Runtime-Settings)
+
+### Can I define user settings?
+Yes, you can define arbitrary user properties and [runtime settings](Runtime-Settings) overrides in a local [user settings](User-Settings) file.
 
 ### Is string interpolation supported?
 

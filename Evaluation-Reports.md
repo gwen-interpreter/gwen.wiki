@@ -5,6 +5,9 @@ Evaluation Reports
 Gwen reports all evaluated results to the system output stream. Pretty HTML 
 reports containing detailed results, statistics, and summaries can also be 
 generated and written to the file system. JUnit XML reports can also 
-be optionally generated for easy integration with most build servers.  
+be optionally generated for easy integration with build servers.
+
+- [How do I generate evaluation reports?](#how-do-i-generate-evaluation-reports)
+- [How do I generate JUnit-XML reports?](#can-i-generate-junit-xml-reports)
 
 ![Gwen Evaluation Report](img/gwen-report.png)  

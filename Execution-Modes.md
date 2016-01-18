@@ -8,7 +8,7 @@ Execution modes include:
 - [Batch execution](#batch-execution)
 - [Serial execution](#serial-execution)
 - [Parallel execution](#parallel-execution)
-- [Dry run validation](#dry-run-validation)
+- [Dry run execution and validation](#dry-run-execution-and-validation)
 - [Data driven execution](#data-driven-execution)
 
 #### Features and feature suites
@@ -52,7 +52,7 @@ For example, if you launch Gwen on a quad core machine with the `--parallel` opt
 
 - [How do I run multiple features in parallel?](FAQ#how-do-i-run-multiple-features-in-parallel)
 
-#### Dry run validation
+#### Dry run execution and validation
 
 Dry runs can be performed on features to verify that they are syntactically correct and that their contained references are resolvable. This allows you to quickly validate features and catch potential errors before executing them. The `--dry-run` option is used to launch Gwen in this mode.
 

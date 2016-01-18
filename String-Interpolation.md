@@ -32,9 +32,9 @@ Substitution involves replacing named placeholders in strings with their named v
 Scenario: By Substitution
     
     Given my mechanism is "substitution"
-      And my property value is "${my.property}"
-     When my bound data is "By ${my mechanism} I get ${my property value}"
-     Then my bound data should be "By substitution I get ${my.property}"
+      And my value is "${my.property}"
+     When my proposition is "By ${my mechanism} my value is ${my value}"
+     Then my proposition should be "By substitution my value is ${my.property}"
 ```
 
 ### Interpolation by Concatenation
@@ -47,7 +47,7 @@ Concatenation involves joining strings and named values together in any combinat
 Scenario: By Concatenation
     
     Given my mechanism is "concatenation"
-      And my property value is "" + my.property
-     When my bound data is "By " + my mechanism + " I get " + my property value
-     Then my bound data should be "By concatenation I get " + my.property
+      And my value is "" + my.property
+     When my proposition is "By " + my mechanism + " my value is " + my value
+     Then my proposition should be "By concatenation my value is " + my.property
 ```

@@ -141,7 +141,7 @@ For example, to generate the reports to a relative directory named `reports`:
 bin/gwen -r reports
 bin/gwen --report reports
 ```
-The above will generate a HTML report in the `reports/html` directory and be accessible at `reports/index.html`
+The above will generate a HTML report in the `reports/html` directory and an index page at `reports/index.html`
 
 ### Can I generate JUnit-XML reports?
 
@@ -158,8 +158,8 @@ bin/gwen -r reports -f "junit,html"
 bin/gwen --report reports -format "junit,html"
 ```
 
-- The JUnit reports will be written to `reports/junit/TEST-*.xml`
-- The HTML report will be written to the `reports/html` directory and be accessible at `reports/index.html`
+- JUnit reports will be written to `reports/junit/TEST-*.xml`
+- HTML reports will be written to the `reports/html` directory with an index page at `reports/index.html`
 
 ### How can I feed CSV data to my features?
 

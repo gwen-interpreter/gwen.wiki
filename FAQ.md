@@ -113,7 +113,7 @@ By declaring a Scenario and annotating it with the `@StepDef` tag. See [StepDefs
 
 ### Can I validate my features?
 
-Yes, simply specify the `-n` or `--dry-run` or option when you launch Gwen.
+Yes, simply specify the `-n` or `--dry-run` option when you launch Gwen.
 
 ```
 bin/gwen features -n

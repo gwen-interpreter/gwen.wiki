@@ -45,4 +45,5 @@ Features
 - [Meta features](wiki/Meta-Features)
 - [Composable step definitions](wiki/Meta-Features#composable-step-definitions) ~ `@StepDef`s
 - [Runtime settings](wiki/Runtime-Settings)
+- [User settings](wiki/User-Settings)
 - [String interpolation](wiki/String-Interpolation)

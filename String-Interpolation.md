@@ -12,10 +12,12 @@ Sometimes it can be useful to reuse named values across steps. Gwen provides two
 For interpolation purposes, a named value can be any one of the following:
 
 - A system property
-- A runtime setting
-- A user property
-- A value in a passed in properties file
-- A bound data attribute
+  - Passed to Gwen as a `-D` JVM argument
+- A [runtime setting](Runtime-Settings)
+- A [user setting](User-Settings)
+- A launch property
+  - A property defined in a properties file passed to Gwen through the `p` or `--properties` [launch option](Command-Line-Interface#launch-options)
+- A [bound data](Evaluation-Engines#data-scopes) attribute
 
 ### Interpolation by Substitution
 

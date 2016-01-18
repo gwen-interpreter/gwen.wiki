@@ -61,7 +61,6 @@ For example, to validate all features in the `features` directory:
 ```
 gwen features -n
 gwen features --dry-run
-- [How can I validate my features?](FAQ#can-i-validate-my-features)
 ```
 
 #### Data driven execution

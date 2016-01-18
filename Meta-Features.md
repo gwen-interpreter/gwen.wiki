@@ -17,9 +17,9 @@ Composable step definitions and meta features are powerful capabilities that are
 - They are maintained in one place
 - They separate configuration from specification
 
-For example, you can define a step definition in a meta file as follows (to borrow a practical example from the [Gwen-web](https://github.com/gwen-interpreter/gwen-web/wiki/Why-Gwen-Web#why-gwen-web) engine): 
+For example, you can define a step definition in a meta file as follows (to borrow a [practical example](https://github.com/gwen-interpreter/gwen-web/tree/master/features/google) from the [Gwen-Web](https://github.com/gwen-interpreter/gwen-web/wiki) engine): 
 
-File: _google.meta_
+File: [features/Google.meta](https://github.com/gwen-interpreter/gwen-web/blob/master/features/google/Google.meta)
 ```gherkin
    Feature: Google meta
 
@@ -42,42 +42,49 @@ File: _google.meta_
 You can then use this step definition in any other feature to 
 perform a google search. 
 
-File: _google.feature_
+File: [features/GoogleSearch.feature](https://github.com/gwen-interpreter/gwen-web/blob/master/features/google/GoogleSearch.feature)
 ```gherkin
 
    Feature: Google feature
 
-  Scenario: Perform a google search for "gwen-web"
-
-            This scenario calls the above step definition to perform a google 
-            search for "gwen-web". It then clicks the first link in the 
-            returned results and checks the URL of the page that is loaded.
-
+  Scenario: Perform a google search
+            
+            This scenario calls the a step definition defined in the Goolge.meta
+            file to perform a google search for "gwen-web". It then clicks the 
+            first link in the returned results and checks the URL of the page 
+            that is loaded.
+            
       Given I do a google search for "gwen-web"
        When I click the first result
        Then the current URL should be "https://github.com/gwen-interpreter/gwen-web"
 ```
 
-If the _google.meta_ and _google.feature_ files are in the same directory, then Gwen will auto discover the meta. You can then launch the feature to perform the google search as follows (assuming you have [Gwen-web installed](https://github.com/gwen-interpreter/gwen-web/wiki/Installation) and the `bin` directory is in your system path):
+If the meta and features files are in the same directory, then Gwen will auto discover the meta. You can then launch the feature to perform the google search as follows (assuming you have [Gwen-web installed](https://github.com/gwen-interpreter/gwen-web/wiki/Installation) and the `bin` directory is in your system path):
 
-`gwen google.feature`
+```
+gwen features/GoogleSearch.feature`
+```
 
 If the meta resides in a different directory, then you can use the `-m` or `--meta` option to specify its location.
 
 ```
-gwen google.feature -m other-dir/google.meta
-gwen google.feature --meta other-dir/google.meta
+gwen features/GoogleSearch.feature -m other-dir/Google.meta
+gwen features/GoogleSearch --meta other-dir/Google.meta
 ```
 
 If you have the meta and feature files in a directory structure such as the following and invoke Gwen on the top level directory, then it will find and execute the feature and also auto-discover the meta (since it exists in the path to the feature file). In this case, you don't have to specify the `-m/--meta` option.
 
 ```
 top-dir
-top-dir/google.meta
-top-dir/features/google.feature
+top-dir/Google.meta
+top-dir/features/GoogleSearch.feature
 ```
 
-`gwen top-dir` _(will find the feature and auto discover the meta)_
+With the above file structure, Gwen will find the feature and auto discover the meta if you launch it on the top level directory.
+
+```
+gwen top-dir`
+```
 
 ### More Examples
 

@@ -27,12 +27,11 @@ Substitution involves replacing named placeholders in strings with their named v
 Scenario: By substitution
     
     Given my mechanism is "substitution"
-      And my system property is "${system.property.name}"
-      And my runtime setting is "${runtime-setting-name}"
-     When my bound data is "By ${my mechanism} I get ${my system property} and ${my runtime setting}"
-     Then my bound data should start with "By substitution"
-      and my bound data should contain "${system.property.name}"
-      And my bound data should end with "${runtime-setting-name}"
+      And my system property is "${system.property}"
+     When my bound data is "By ${my mechanism} I get ${my system property}"
+     Then my bound data should start with "By ${my mechanism}"
+      and my bound data should end with "I get ${system.property}"
+\
 ```
 
 ### Interpolation by Concatenation
@@ -45,10 +44,8 @@ Concatenation involves joining strings and named values together in any combinat
 Scenario: By Concatenation
     
     Given my mechanism is "concatenation"
-      And my system property is "" + system.property.name
-      And my runtime setting is "" + runtime-setting-name
-     When my bound data is "By " + my mechanism " + I get " + my system property + " and " + my runtime setting
-     Then my bound data should start with "By concatenation"
-      and my bound data should contain "" + system.property.name
-      And my bound data should end with "" + runtime-setting-name
+      And my system property is "" + system.property
+     When my bound data is "By " + my mechanism + " I get " + my system property
+     Then my bound data should start with "By " + my mechanism
+      and my bound data should end with "I get " + system.property
 ```

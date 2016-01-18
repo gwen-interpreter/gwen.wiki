@@ -1,0 +1,7 @@
+[![Gwen logo](img/gwen-attractor.png)](The-Gwen-Logo)
+User Settings
+=============
+
+User settings can be defined as properties in a local `gwen.properties` file in your user home directory. Gwen will automatically load all properties defined in this file (if it finds it) and make them available to your features at runtime. Properties defined in this file will override all other properties of the same name defined in other properties files that may be passed to Gwen through the `-p` or `--properties` [launch option](Command-Line-Interface#launch-options). They will not however, override system properties passed to Gwen as `-D` JVM arguments. Systems properties will always have precedence over other properties.
+
+You can define any properties you like in this file and referenced them in your features using one of the  [string interpolation](String-Interpolcation) mechanisms that Gwen supports. This includes arbitrary user properties and [runtime settings](Runtime-Settings).

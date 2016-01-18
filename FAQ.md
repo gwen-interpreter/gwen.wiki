@@ -116,7 +116,6 @@ By declaring a Scenario and annotating it with the `@StepDef` tag. See [StepDefs
 ### Can I validate my features?
 
 Yes, see [dry run execution and validation](Execution-Modes#dry-run-execution-and-validation)
-```
 
 ### Can I ignore (skip over) features and scenarios at execution time?
 

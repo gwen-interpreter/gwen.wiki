@@ -158,7 +158,7 @@ bin/gwen -r reports -f "junit,html"
 bin/gwen --report reports -format "junit,html"
 ```
 
-The JUnit-XML reports will be written to: `reports/junit/TEST-*.xml`
+The reports will be written to: `reports/junit/TEST-*.xml`
 
 ### How can I feed CSV data to my features?
 
@@ -191,9 +191,9 @@ You can now execute this feature for all users in the CSV file by issuing the fo
 
 If you want to be explicit, you can specify the location of the CSV file through the `-i` or `--input-data` option. Some examples follow:
 
-`gwen -i users.csv submit-user.feature`
-`gwen --input-data users.csv submit-user.feature`
-`gwen -i /some/other/path/users.csv submit-user.feature`
+- `gwen -i users.csv submit-user.feature`
+- `gwen --input-data users.csv submit-user.feature`
+- `gwen -i /some/other/path/users.csv submit-user.feature`
 
 Gwen will read in the CSV file, and for each record will:
 * Bind the data to the feature

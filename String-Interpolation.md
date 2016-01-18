@@ -13,8 +13,8 @@ For interpolation purposes, a named value can be any one of the following:
 
 - A system property
   - Passed to Gwen as a `-D` JVM argument
-- A [runtime setting](Runtime-Settings)
 - A [user setting](User-Settings)
+- A [runtime setting](Runtime-Settings)
 - A launch property
   - A property in a properties file passed to Gwen through the `-p` or `--properties` [launch option](Command-Line-Interface#launch-options)
 - A bound attribute

@@ -26,7 +26,7 @@ For interpolation purposes, a named value can be any one of the following:
 
 Substitution involves replacing named placeholders in strings with their named values.
 
-```
+```gherkin
  Feature: String Interpolation
 
 Scenario: By Substitution
@@ -41,7 +41,7 @@ Scenario: By Substitution
 
 Concatenation involves joining strings and named values together in any combination.
 
-```
+```gherkin
  Feature: String Interpolation
 
 Scenario: By Concatenation

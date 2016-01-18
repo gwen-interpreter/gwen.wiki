@@ -2,7 +2,7 @@
 Configurable Runtime Settings
 =============================
 
-Gwen provides several settings that you can configure to control certain runtime aspects common to all [engines](Evaluation-Engines#available-engines). All settings are name value pairs. These settings can be configured in the following ways (in the order of precedence shown):
+Gwen provides several settings that you can configure to control certain runtime aspects. All settings are name value pairs. These settings can be configured in the following ways (in the order of precedence shown):
 
 - System properties
   - Java `-D` options passed directly to the Gwen launch script in addition to standard [launch options](#Command-Line-Interface#launch-options)
@@ -13,7 +13,9 @@ Gwen provides several settings that you can configure to control certain runtime
 
 Once a setting has been set by one of the above, it cannot be overridden.
 
-The following settings can be configured:
+### Supported Settings
+
+The following settings are common to all [engines](Evaluation-Engines#available-engines):
 
 - `gwen.feature.failfast`
   - Enables or disables fail fast mode at the feature level. If enabled, will fail a feature as soon as the first scenario in that feature fails before resuming with the next feature (if provided).

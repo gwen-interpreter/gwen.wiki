@@ -158,7 +158,8 @@ bin/gwen -r reports -f "junit,html"
 bin/gwen --report reports -format "junit,html"
 ```
 
-The reports will be written to: `reports/junit/TEST-*.xml`
+- The JUnit reports will be written to `reports/junit/TEST-*.xml`
+- The HTML report will be written to the `reports/html` directory and accessible at `reports/index.html`
 
 ### How can I feed CSV data to my features?
 

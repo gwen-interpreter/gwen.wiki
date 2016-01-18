@@ -17,7 +17,7 @@ For interpolation purposes, a named value can be any one of the following:
 - A [user setting](User-Settings)
 - A launch property
   - A property defined in a properties file passed to Gwen through the `p` or `--properties` [launch option](Command-Line-Interface#launch-options)
-- A [bound data](Evaluation-Engines#data-scopes) attribute
+- A [bound data](Evaluation-Engines#data-scopes) attribute defined in the feature itself
 
 ### Interpolation by Substitution
 

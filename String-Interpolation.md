@@ -2,7 +2,7 @@
 String Interpolation
 ====================
 
-Sometimes it can be useful to reuse named values across feature steps. Gwen provides two interpolation mechanisms for doing this:
+Sometimes it can be useful to reuse named values across steps. Gwen provides two interpolation mechanisms for doing this:
 
 - [Substitution](#interpolation-by-substitution)
 - [Concatenation](#interpolation-by-concatenation)

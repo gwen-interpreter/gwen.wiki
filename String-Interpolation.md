@@ -22,7 +22,7 @@ For interpolation purposes, a named value can be any one of the following:
 Substitution involves replacing named placeholders in strings with their named values.
 
 ```
- Feature: String interpolation
+ Feature: String Interpolation
 
 Scenario: By substitution
     
@@ -40,7 +40,7 @@ Scenario: By substitution
 Concatenation involves joining strings and named values together in any combination.
 
 ```
- Feature: Interpolation
+ Feature: String Interpolation
 
 Scenario: By Concatenation
     

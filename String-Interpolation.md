@@ -7,6 +7,8 @@ It is often useful to reference named properties and reuse string literals in yo
 - [Substitution](#interpolation-by-substitution)
 - [Concatenation](#interpolation-by-concatenation)
 
+Interpolation occurs in the interpreter on every step before it is passed to the embedded [engine](Evaluation-Engines] for execution.
+
 #### Named Values
 
 For interpolation purposes, a named value can be any one of the following:

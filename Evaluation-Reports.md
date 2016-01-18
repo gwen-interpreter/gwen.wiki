@@ -7,7 +7,7 @@ reports containing detailed results, statistics, and summaries can also be
 generated and written to the file system. JUnit XML reports can also 
 be optionally generated for easy integration with build servers.
 
-- [How do I generate evaluation reports?](#how-do-i-generate-evaluation-reports)
-- [How do I generate JUnit-XML reports?](#can-i-generate-junit-xml-reports)
+- [How do I generate evaluation reports?](FAQ#how-do-i-generate-evaluation-reports)
+- [How do I generate JUnit-XML reports?](FAQ#can-i-generate-junit-xml-reports)
 
 ![Gwen Evaluation Report](img/gwen-report.png)  

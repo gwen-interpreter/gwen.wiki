@@ -46,7 +46,7 @@ See our [development guide](Development-Guide) for a quick introduction and tuto
 
 ### Why would I use Gwen over other tools?
 
-- Automation is purely driven by plain text Gherkin features and steps only!
+- Automation is driven by plain text Gherkin features!
 - [Engines](Evaluation-Engines) prescribe executable DSLs so that users don't have to develop and compile code
 - Gwen is simple to use and has a [REPL console](REPL-Console). You only need a Java runtime, a text editor, and the [command line](Command-Line-Interface) to use it.
 - [Meta features](Meta-Features) eliminate redundancies and allow you to be as imperative or as declarative as you like in your approach to writing features

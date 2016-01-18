@@ -17,7 +17,7 @@ Composable step definitions and meta features are powerful capabilities that are
 - They are maintained in one place
 - They separate configuration from specification
 
-For example, you can compose a reusable step definition in a meta file as follows:
+To take an example from the [Gwen-web](https://github.com/gwen-interpreter/gwen-web/wiki/Why-Gwen-Web#why-gwen-web) engine, you can compose a reusable step definition in meta as follows:
 
 File: _google.meta_
 ```gherkin

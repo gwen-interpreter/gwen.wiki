@@ -30,7 +30,7 @@ Gwen FAQ
 
 ### What is Gwen?
 
-Gwen is a [Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin) DSL interpreter and automation platform. See the [home page](https://github.com/gwen-interpreter/gwen/wiki) page for more links and details.
+Gwen is a [Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin) DSL interpreter and automation platform. See the [home page](https://github.com/gwen-interpreter/gwen/wiki) for more links and details.
 
 ### What is a Gwen engine?
 

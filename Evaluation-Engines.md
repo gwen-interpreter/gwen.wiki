@@ -14,7 +14,7 @@ Every engine implementation prescribes its own supported DSL.
 We have developed and shared the following web engine. You can download and install it, and [start using it](Command-Line-Interface) straight away?
 
 - [Gwen-web](https://github.com/gwen-interpreter/gwen-web/wiki)
-  - A web engine that maps Gherkin features to [Selenium WebDriver](http://www.seleniumhq.org/projects/webdriver) instructions to automate online activities and web application testing
+  - A Gwen engine that maps Gherkin features to [Selenium WebDriver](http://www.seleniumhq.org/projects/webdriver) instructions to automate web pages and web application testing
 
 ### Many other engines can be built
 Any custom or public engine implementation can run inside the interpreter. Once the interpreter has been loaded with an engine, it can readily execute both individual steps and complete feature files. If you would like to use Gherkin features to drive a different type of automation, then you can [develop a new engine](Development-Guide) for that and mix it in.

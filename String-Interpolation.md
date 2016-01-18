@@ -34,9 +34,7 @@ Scenario: By substitution
     Given my mechanism is "substitution"
       And my system property is "${system.property}"
      When my bound data is "By ${my mechanism} I get ${my system property}"
-     Then my bound data should start with "By ${my mechanism}"
-      And my bound data should end with "I get ${system.property}"
-      And my bound data should be "By substitution I get ${my system property}"
+     Then my bound data should be "By substitution I get ${system.property}"
 ```
 
 ### Interpolation by Concatenation
@@ -51,7 +49,5 @@ Scenario: By Concatenation
     Given my mechanism is "concatenation"
       And my system property is "" + system.property
      When my bound data is "By " + my mechanism + " I get " + my system property
-     Then my bound data should start with "By " + my mechanism
-      And my bound data should end with "I get " + system.property
-      And my bound data should be "By concatenation I get " + my system property
+     Then my bound data should be "By concatenation I get " + system.property
 ```

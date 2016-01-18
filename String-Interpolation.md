@@ -16,7 +16,7 @@ For interpolation purposes, a named value can be any one of the following:
 - A [runtime setting](Runtime-Settings)
 - A [user setting](User-Settings)
 - A launch property
-  - A property defined in a properties file passed to Gwen through the `-p` or `--properties` [launch option](Command-Line-Interface#launch-options)
+  - A property in a properties file passed to Gwen through the `-p` or `--properties` [launch option](Command-Line-Interface#launch-options)
 - A bound attribute
   - An attribute bound in the local, global, or current [data scope](Evaluation-Engines#data-scopes)
   - For example, the `my ???` attributes in the samples below are all bound attributes

@@ -24,6 +24,7 @@ Gwen FAQ
 - [Can I generate JUnit-XML reports?](#can-i-generate-junit-xml-reports)
 - [How can I feed CSV data to my features?](#how-can-i-feed-csv-data-to-my-features)
 - [Can I configure runtime settings?](#can-i-configure-runtime-settings)
+- [Is string interpolation supported?](#is-string-interpolation-supported)
 - [How do I configure logging?](#how-do-i-configure-logging)
 
 ### What is Gwen?
@@ -205,6 +206,10 @@ If you specify the `-r <report-dir>` option, a feature detail report will be gen
 ### Can I configure runtime settings?
 
 Yes, see [runtime settings](Runtime-Settings)
+
+### Is string interpolation supported?
+
+Yes, see [string interpolation](String-Interpolation)
 
 ### How do I configure logging?
 

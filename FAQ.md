@@ -115,11 +115,7 @@ By declaring a Scenario and annotating it with the `@StepDef` tag. See [StepDefs
 
 ### Can I validate my features?
 
-Yes, simply specify the `-n` or `--dry-run` option when you launch Gwen.
-
-```
-bin/gwen features -n
-bin/gwen features --dry-run
+Yes, see [dry run execution and validation](Execution-Modes#dry-run-execution-and-validation)
 ```
 
 ### Can I ignore (skip over) features and scenarios at execution time?

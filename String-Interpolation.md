@@ -29,7 +29,7 @@ Substitution involves replacing named placeholders in strings with their named v
 ```
  Feature: String Interpolation
 
-Scenario: By substitution
+Scenario: By Substitution
     
     Given my mechanism is "substitution"
       And my system property is "${system.property}"

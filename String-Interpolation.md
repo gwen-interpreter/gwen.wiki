@@ -4,8 +4,8 @@ String Interpolation
 
 Sometimes it can be useful to reuse named values across steps in features. Gwen provides two interpolation mechanisms for doing this:
 
-- [Substitution](#Substitution)
-- [Concatenation](#Concatenation)
+- [Substitution](#interpolation-by-substitution)
+- [Concatenation](#interpolation-by-concatenation)
 
 #### Named Values
 

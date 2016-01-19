@@ -30,13 +30,13 @@ Gwen FAQ
 
 ### What is Gwen?
 
-Gwen is a [Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin) DSL interpreter and automation platform. See the [home page](https://github.com/gwen-interpreter/gwen/wiki) for more links and details.
+Gwen is a [Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin) DSL interpreter with an abstracted automation engine. See the [home page](https://github.com/gwen-interpreter/gwen/wiki) for more links and details.
 
-### What is a Gwen engine?
+### What is an engine?
 
-The Gwen interpreter reads Gherkin features and delegates the processing of all steps to a mixed in evaluation engine. Engines map incoming steps to automation instructions and prescribe a DSL. See [evaluation engines](Evaluation-Engines) for more details.
+The Gwen interpreter reads Gherkin features and delegates the processing of all steps to a mixed in engine. Engines map incoming steps to automation instructions and prescribe a DSL. See [evaluation engines](Evaluation-Engines) for more details.
 
-### What Gwen engines are available?
+### What engines are available?
 
 Currently, the [Gwen-web](https://github.com/gwen-interpreter/gwen-web/wiki) engine is available. We intend to build and share more engines.
 

@@ -58,3 +58,17 @@ Usage: gwen [options] [<features>]
 ```
 
 If you get stuck, there are several launch examples on our [FAQ](FAQ).
+
+### Java Options
+
+In addition to the above launch options, you can also pass Java arguments to the [Java](FAQ#what-version-of-java-do-i-need) process that launches and runs Gwen itself. This is useful for setting system properties and tweaking JVM options.
+
+Supported Java arguments include:
+
+- `-D` 
+  - For setting system properties
+- `-J<OPTION>`
+  - For setting other Java options
+  - The `-J` prefix is stripped and `OPTION` is appended to the `JAVA_OPTS` [environment variable](Runtime-Settings#environment-variables) 
+
+

@@ -7,7 +7,7 @@ It is often useful to reference named properties and reuse string literals throu
 - [Substitution](#interpolation-by-substitution)
 - [Concatenation](#interpolation-by-concatenation)
 
-Interpolation occurs in the interpreter on every step before it is passed to the embedded [engine](Evaluation-Engines) for execution.
+Interpolation occurs in the interpreter on every step in a feature before it is passed to the embedded [engine](Evaluation-Engines) for execution.
 
 #### Named Values
 
@@ -26,7 +26,7 @@ For interpolation purposes, a named value can be any one of the following:
 
 ### Interpolation by Substitution
 
-Substitution involves replacing named placeholders in strings with their named values.
+Substitution involves replacing named value placeholders in strings with their resolved values.
 
 ```gherkin
  Feature: String Interpolation
@@ -41,7 +41,7 @@ Scenario: By Substitution
 
 ### Interpolation by Concatenation
 
-Concatenation involves joining strings and named values together in any combination.
+Concatenation involves joining string literals and resolved named values together to form one string.
 
 ```gherkin
  Feature: String Interpolation

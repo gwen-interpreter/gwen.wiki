@@ -58,7 +58,7 @@ See our [development guide](Development-Guide) for a quick introduction and tuto
 Java 7 or higher. If you have more than one version of Java installed on your system, you can nominate which one Gwen will run on by setting the `JAVA_HOME` [environment variable](Runtime-Settings#environment-variables).
 
 ### Does Gwen have a GUI interface?
-No. You can do everything with Gwen on the [command line](Command-Line-Interface).
+No. You can do everything on the [command line](Command-Line-Interface) with Gwen.
 
 ### How do I launch Gwen?
 

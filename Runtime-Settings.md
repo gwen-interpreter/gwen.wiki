@@ -36,4 +36,13 @@ The following settings are common to all [engines](Evaluation-Engines#available-
 - `log4j.configuration`
   - See: [How do I configure logging](FAQ#how-do-i-configure-logging)
 
-Each [engine](Evaluation-Engines#available-engines) can also provide its own additional settings.
+### Environment Variables
+
+In addition to the above settings, Gwen also supports the following environment variable:
+
+- `JAVA_HOME`
+  - By default, Gwen will run on the Java version that is set on the system `PATH` of your environment. If you want to leave that as the default on your system and run Gwen on a different version of Java, then you can set the `JAVA_HOME` environment variable to point to that version. Note that if you set this variable, it must point to the root Java installation directory and not the `bin` directory that resides in it. 
+
+---
+
+The settings and system variables described in this page are common to all Gwen [engine](Evaluation-Engines#available-engines) implementations.  Each engine can also provide its own additional settings and variables.

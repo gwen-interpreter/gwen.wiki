@@ -14,7 +14,7 @@ Interpolation occurs in the interpreter on every step before it is passed to the
 For interpolation purposes, a named value can be any one of the following:
 
 - A system property
-  - Passed to Gwen as a `-D` JVM argument
+  - Passed to Gwen through a `-D` JVM argument
 - A [user setting](User-Settings)
 - A [runtime setting](Runtime-Settings)
 - A launch property

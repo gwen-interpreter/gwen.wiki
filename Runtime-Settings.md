@@ -31,7 +31,7 @@ The following settings are common to all [engines](Evaluation-Engines#available-
   - `false` to create backup
   - Default value is `false`
 - `gwen.report.slideshow.framespersecond`
-  - The default number of frames per second (speed) to select in the generated report slideshow. This setting is only applicable to engines that can take screenshots (like the [Gwen-web](https://github.com/gwen-interpreter/gwen-web/wiki) engine for example). This is because slideshows cannot be generated without screenshots.
+  - The default number of frames per second (speed) to select in the generated report slideshow. This setting is only applicable to engines that can take screenshots (like the [Gwen-web](https://github.com/gwen-interpreter/gwen-web/wiki) engine for example) because slideshows cannot be generated without them.
   - Default value is `1`
 - `log4j.configuration`
   - See: [How do I configure logging](FAQ#how-do-i-configure-logging)

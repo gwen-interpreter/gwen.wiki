@@ -41,7 +41,7 @@ Scenario: By Substitution
 
 ### Interpolation by Concatenation
 
-Concatenation involves joining string literals and resolved named values together to form a step.
+Concatenation involves joining string literals and resolved named values together to form steps.
 
 ```gherkin
  Feature: String Interpolation

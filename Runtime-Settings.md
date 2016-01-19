@@ -38,10 +38,12 @@ The following settings are common to all [engines](Evaluation-Engines#available-
 
 ### Environment Variables
 
-In addition to the above settings, Gwen also supports the following environment variable:
+In addition to the above settings, Gwen also supports the following environment variables:
 
 - `JAVA_HOME`
-  - By default, Gwen will run on the Java version that is set on the system `PATH` of your environment. If you want to leave that as the default on your system and run Gwen on a different version of Java, then you can set the `JAVA_HOME` environment variable to point to that version. Note that if you set this variable, it must point to the root Java installation directory and not the `bin` directory that resides in it. 
+  - By default, Gwen will run on the [Java](FAQ#what-version-of-java-do-i-need) version that is set on the system `PATH` of your environment. If you want to leave that as the default on your system and run Gwen on a different version of Java, then you can set the `JAVA_HOME` environment variable to point to that version. Note that if you set this variable, it must point to the root Java installation directory and not the `bin` directory that resides in it. 
+- `JAVA_OPTS`
+  - Use this to set the default options you want applied to the Java process that runs every Gwen invocation.
 
 ---
 

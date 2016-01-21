@@ -9,7 +9,7 @@ Gwen provides several settings that you can configure to control certain runtime
 - User properties
   - Properties stored in a file called `gwen.properties` in your local user home directory
 - Other properties files
-  - Properties files passed into Gwen through the `-p` or `--properties` [launch option](#Command-Line-Interface#launch-options). If a list of properties files is passed in, they are loaded in the order specified with the the files closer to the start of the list having precedence over those closer to the end.
+  - Properties files passed into Gwen through the `-p` or `--properties` [launch option](Command-Line-Interface#launch-options). If a list of properties files is passed in, they are loaded in the order specified with the the files closer to the start of the list having precedence over those closer to the end.
 
 Once a setting has been set by one of the above, it cannot be overridden.
 

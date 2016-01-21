@@ -3,6 +3,7 @@ Gwen FAQ
 ========
 
 - [What is Gwen?](#what-is-gwen)
+- [What does Gwen do?](#what-does-gwen-do)
 - [What is a Gwen engine?](#what-is-a-gwen-engine)
 - [What Gwen engines are available?](#what-gwen-engines-are-available)
 - [How do I develop a new engine?](#how-do-i-develop-a-new-engine)
@@ -31,6 +32,10 @@ Gwen FAQ
 ### What is Gwen?
 
 Gwen is a [Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin) DSL interpreter with an abstracted evaluation engine. See the [home page](https://github.com/gwen-interpreter/gwen/wiki) for more links and details.
+
+### What does Gwen do?
+
+Gwen automates [things like this](https://github.com/gwen-interpreter/gwen-web/wiki/Why-Gwen-Web).
 
 ### What is a Gwen engine?
 

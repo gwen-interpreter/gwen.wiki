@@ -71,7 +71,7 @@ You launch Gwen using the [command line interface](Command-Line-Interface).
 
 ### What are the batch and REPL modes?
 
-[Batch mode](Execution-Modes#batch-execution) forces Gwen to immediately exit after a given feature or features have executed. You should always invoke Gwen in batch mode in server environments such as build servers. To execute Gwen in batch mode, simply specify the `-b` or `--batch` command line switch.
+[Batch mode](Execution-Modes#batch-execution) forces Gwen to immediately exit after a given feature or features have executed. You should always invoke Gwen in batch mode on server environments such as build servers. To execute Gwen in batch mode, simply specify the `-b` or `--batch` command line switch.
 
 ```
 bin/gwen -b features

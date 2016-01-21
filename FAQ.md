@@ -39,7 +39,7 @@ Gwen automates [things like this](https://github.com/gwen-interpreter/gwen-web/w
 
 ### What is a Gwen engine?
 
-The Gwen interpreter reads Gherkin features and delegates the processing of all steps to a mixed in engine. Engines map incoming steps to automation instructions and prescribe a DSL. See [evaluation engines](Evaluation-Engines) for more details.
+The Gwen interpreter reads [Gherkin features](https://github.com/cucumber/cucumber/wiki/Feature-Introduction) and delegates the processing of all steps to a mixed in engine. Engines map incoming steps to automation instructions and prescribe a DSL. See [evaluation engines](Evaluation-Engines) for more details.
 
 ### What Gwen engines are available?
 
@@ -51,7 +51,7 @@ See our [development guide](Development-Guide) for a quick introduction and tuto
 
 ### Why would I use Gwen over other tools?
 
-- Automation is driven by plain text Gherkin features!
+- Automation is driven by plain text [features](https://github.com/cucumber/cucumber/wiki/Feature-Introduction)
 - [Engines](Evaluation-Engines) prescribe executable DSLs so that users don't have to develop and compile code
 - Gwen is simple to use and has a [REPL console](REPL-Console). You only need a Java runtime, a text editor, and the [command line](Command-Line-Interface) to use it.
 - [Meta features](Meta-Features) eliminate redundancies and allow you to be as imperative or as declarative as you like in your approach to writing features

@@ -39,7 +39,7 @@ Gwen automates things like [the web](https://github.com/gwen-interpreter/gwen-we
 
 ### What is a Gwen engine?
 
-The Gwen interpreter reads [Gherkin features](https://github.com/cucumber/cucumber/wiki/Feature-Introduction) and delegates the processing of all steps to a mixed in engine. Engines map incoming steps to automation instructions and prescribe a DSL. See [evaluation engines](Evaluation-Engines) for more details.
+A Gwen [engine](Evaluation-Engines) maps [feature steps](https://github.com/cucumber/cucumber/wiki/Given-When-Then) to automation instructions.
 
 ### What Gwen engines are available?
 

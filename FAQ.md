@@ -221,8 +221,7 @@ and [by concatenation](String-Interpolation#interpolation-by-concatenation).
 Gwen uses log4j to perform all logging using the configuration shown below. 
 This default configuration is defined in a `log4j.properties` file bundled 
 in the Gwen binary. To override this and specify your own configuration, 
-add a `log4j.configuration=file:/path-to-log4j-config-file` entry to your 
-`gwen.properties` file in your user home directory. For more information 
+add a `log4j.configuration=file:/path-to-log4j-config-file` entry to your [user settings](User-Settings) (`gwen.properties`) file in your user home directory. For more information 
 about log4j, see [the log4j FAQ](http://logging.apache.org/log4j/1.2/faq.html).
 
 ```

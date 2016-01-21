@@ -26,7 +26,7 @@ For interpolation purposes, a named value can be any one of the following:
 
 ### Interpolation by Substitution
 
-Substitution involves replacing named value placeholders with their values.
+Substitution involves replacing named value placeholders with values.
 
 ```gherkin
  Feature: String Interpolation

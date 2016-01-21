@@ -4,7 +4,7 @@ Gwen FAQ
 
 - [What is Gwen?](#what-is-gwen)
 - [What does Gwen do?](#what-does-gwen-do)
-- [What is the Gwen Interpreter](#what-is-the-gwen-interpreter)
+- [What is the Gwen interpreter](#what-is-the-gwen-interpreter)
 - [What is a Gwen engine?](#what-is-a-gwen-engine)
 - [What Gwen engines are available?](#what-gwen-engines-are-available)
 - [How do I develop a new engine?](#how-do-i-develop-a-new-engine)

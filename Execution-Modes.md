@@ -22,7 +22,7 @@ Gwen can execute single feature files and suites of feature files in a directory
 
 #### Implicit meta discovery
 
-For any given feature file, any existing [meta](wiki/Meta-Features) files in the feature file's path are discovered and loaded first before it is executed. This makes all the bindings and `@StepDef`s defined in the meta available to that feature.
+For any given feature file, any existing [meta](Meta-Features) files in the feature file's path are discovered and loaded first before it is executed. This makes all the bindings and `@StepDef`s defined in the meta available to that feature.
 
 #### Explicit meta loading
 

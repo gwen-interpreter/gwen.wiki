@@ -84,7 +84,7 @@ class MathService {
 
 A realistic and practical interpreter would obviously target a much more 
 sophisticated service or API. But the purpose of this guide is to demonstrate 
-a short but complete example of how one service can be integrated. The same 
+a short but complete example of how a service can be integrated. The same 
 approach would still apply for any other service. It does not matter if that 
 service is simple or complex.
 

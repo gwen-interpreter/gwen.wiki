@@ -4,6 +4,7 @@ Gwen FAQ
 
 - [What is Gwen?](#what-is-gwen)
 - [What does Gwen do?](#what-does-gwen-do)
+- [What is the Gwen Interpreter](#what-is-the-gwen-interpreter)
 - [What is a Gwen engine?](#what-is-a-gwen-engine)
 - [What Gwen engines are available?](#what-gwen-engines-are-available)
 - [How do I develop a new engine?](#how-do-i-develop-a-new-engine)
@@ -36,6 +37,10 @@ Gwen FAQ
 ### What does Gwen do?
 
 Gwen automates things like [the web](https://github.com/gwen-interpreter/gwen-web/wiki/Why-Gwen-Web) and more.
+
+### What is the Gwen interpreter?
+
+The Gwen interpreter reads [Gherkin features](https://github.com/cucumber/cucumber/wiki/Feature-Introduction) and passes all steps to an automation engine for execution.
 
 ### What is a Gwen engine?
 

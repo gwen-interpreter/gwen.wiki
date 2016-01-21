@@ -44,7 +44,7 @@ The Gwen interpreter reads [Gherkin features](https://github.com/cucumber/cucumb
 
 ### What is a Gwen engine?
 
-A Gwen [engine](Evaluation-Engines) maps [feature steps](https://github.com/cucumber/cucumber/wiki/Given-When-Then) to automation instructions.
+A Gwen [engine](Evaluation-Engines) executes [feature steps](https://github.com/cucumber/cucumber/wiki/Given-When-Then) to achieve automation.
 
 ### What Gwen engines are available?
 

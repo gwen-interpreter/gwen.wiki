@@ -31,7 +31,7 @@ Gwen FAQ
 
 ### What is Gwen?
 
-[Gwen](https://github.com/gwen-interpreter/gwen/wiki) is an automation platform driven by plain text [Given-When-Then](https://github.com/cucumber/cucumber/wiki/Given-When-Then) steps.
+[Gwen](https://github.com/gwen-interpreter/gwen/wiki) is an automation platform driven by plain text [features](https://github.com/cucumber/cucumber/wiki/Feature-Introduction).
 
 ### What does Gwen do?
 

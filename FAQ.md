@@ -83,7 +83,7 @@ bin/gwen -b features
 bin/gwen --batch features
 ```
 
-[REPL mode](Execution-Modes#interactive-repl-execution) leaves the interpreter session open after a given feature or features have executed, allowing you to interactively enter additional steps to execute or inspect bound data in memory. You should use this mode when you want to verify the execution of individual steps that you want to use in your features or when you want to diagnose a failing feature. Gwen runs in this mode by default (in the absence of the `-b` or `--batch` switch).
+[REPL mode](Execution-Modes#interactive-repl-execution) leaves the interpreter session open after a given feature or features have executed, allowing you to interactively enter additional steps to execute or inspect bound data in memory. You should use this mode when you want to verify the execution of individual steps that you want to add to your features or when you want to diagnose a failing feature. Gwen runs in this mode by default (in the absence of the `-b` or `--batch` switch).
 
 ### What are the available REPL commands?
 

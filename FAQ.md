@@ -6,7 +6,7 @@ Gwen FAQ
 - [What does Gwen do?](#what-does-gwen-do)
 - [What is the Gwen interpreter?](#what-is-the-gwen-interpreter)
 - [What is a Gwen engine?](#what-is-a-gwen-engine)
-- [What Gwen engines are available?](#what-gwen-engines-are-available)
+- [What engines are available?](#what-engines-are-available)
 - [How do I develop a new engine?](#how-do-i-develop-a-new-engine)
 - [Why would I use Gwen over other tools?](#why-would-i-use-gwen-over-other-tools)
 - [What version of Java do I need?](#what-version-of-java-do-i-need)
@@ -46,7 +46,7 @@ The Gwen interpreter reads [Gherkin features](https://github.com/cucumber/cucumb
 
 A Gwen [engine](Evaluation-Engines) executes [feature steps](https://github.com/cucumber/cucumber/wiki/Given-When-Then) to achieve automation.
 
-### What Gwen engines are available?
+### What engines are available?
 
 Currently, the [Gwen-web](https://github.com/gwen-interpreter/gwen-web/wiki) engine is available. We intend to build and share more engines.
 

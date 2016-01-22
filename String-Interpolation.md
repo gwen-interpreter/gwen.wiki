@@ -35,7 +35,7 @@ Scenario: By Substitution
     
     Given my mechanism is "substitution"
       And my value is "${my.property}"
-     When my proposition is "By ${my mechanism} my value is ${my value}"
+      And my proposition is "By ${my mechanism} my value is ${my value}"
      Then my proposition should be "By substitution my value is ${my.property}"
 ```
 
@@ -50,6 +50,6 @@ Scenario: By Concatenation
     
     Given my mechanism is "concatenation"
       And my value is "" + my.property
-     When my proposition is "By " + my mechanism + " my value is " + my value
+      And my proposition is "By " + my mechanism + " my value is " + my value
      Then my proposition should be "By concatenation my value is " + my.property
 ```

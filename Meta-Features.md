@@ -83,7 +83,7 @@ top-dir/features/GoogleSearch.feature
 With the above file structure, Gwen will find the feature and auto discover the meta if you launch it on the top level directory.
 
 ```
-gwen top-dir`
+gwen top-dir
 ```
 
 ### More Examples

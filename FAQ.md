@@ -165,44 +165,7 @@ bin/gwen --report reports -format "junit,html"
 
 ### How can I feed CSV data to my features?
 
-Say you have a `users.csv` file containing following user records.
-
-```
-my first name,my last name,my job
-Gwen,Stefani,Pop Singer
-Gwyneth,Paltrow,Actress
-Gwen,Cooper,Torchwood Agent
-```
-
-The first row in this file specifies a comma separated list of column names. The remaining rows specify the comma separated lists of values for each record. Now say you wanted to submit the details for each user to a web page through a single `submit-user.feature` file that accepts all the user data as input one at a time. You can do this in the feature by referencing CSV data values by their column names as follows:
-
-```
- Feature: Submit user
-
-Scenario: submit user details
-    Given I navigate to the user details page
-     When I type my first name in the first name field
-      And I type my last name in the last name field
-      And I type my job in the job field
-      And I click the save button
-     Then the alert msg should be "User ${my first name} saved"
-```
-
-You can now execute this feature for all users in the CSV file by issuing the following Gwen command.  Gwen will auto discover the CSV file if it is in the same directory or somewhere in the path of the feature file.
-
-`gwen submit-user.feature`
-
-If you want to be explicit, you can specify the location of the CSV file through the `-i` or `--input-data` option. Some examples follow:
-
-- `gwen -i users.csv submit-user.feature`
-- `gwen --input-data users.csv submit-user.feature`
-- `gwen -i /some/other/path/users.csv submit-user.feature`
-
-Gwen will read in the CSV file, and for each record will:
-* Bind the data to the feature
-* And execute the feature
-
-If you specify the `-r <report-dir>` option, a feature detail report will be generated for each data record. If you specify the `--parallel` option, the feature will execute all records in parallel.
+See [CSV data feeds](Execution-Modes#csv-data-feeds).
 
 ### Can I configure runtime settings?
 

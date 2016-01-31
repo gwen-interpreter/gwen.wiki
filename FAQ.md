@@ -32,7 +32,7 @@ Gwen FAQ
 
 ### What is Gwen?
 
-[Gwen](https://github.com/gwen-interpreter/gwen/wiki) is an interpreter accepts plain text [features](https://github.com/cucumber/cucumber/wiki/Feature-Introduction) as input and produces automation instructions as output.
+[Gwen](https://github.com/gwen-interpreter/gwen/wiki) is an interpreter that accepts plain text [features](https://github.com/cucumber/cucumber/wiki/Feature-Introduction) as input and produces automation instructions as output.
 
 ### What does Gwen do?
 

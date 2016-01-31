@@ -35,7 +35,7 @@ Gwen FAQ
 
 ### What does Gwen do?
 
-Gwen automates things like [the web](https://github.com/gwen-interpreter/gwen-web/wiki/Why-Gwen-Web) and more.
+Gwen automates things like [the web](https://github.com/gwen-interpreter/gwen-web/wiki/Why-Gwen-Web) and [more](Evaluation-Engines#many-other-engines-can-be-built).
 
 ### What is an evaluation engine?
 

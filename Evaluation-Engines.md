@@ -17,7 +17,7 @@ We have developed and shared the following web engine. You can download and inst
   - A Gwen engine that maps Gherkin features to [Selenium WebDriver](http://www.seleniumhq.org/projects/webdriver) instructions to automate web pages and web application testing
 
 ### Many other engines can be built
-Gwen is not limited to just the engines above. Any custom or public engine implementation can run inside the interpreter. Once the interpreter has been loaded with an engine, it can readily execute both individual steps and complete feature files. If you would like to use Gherkin features to drive a different type of automation, then you can [develop a new engine](Development-Guide) for that and mix it in.
+Gwen is not limited to just the engines above. Any custom or public engine implementation can be mixed into the interpreter. Once the interpreter has been loaded with an engine, it can readily execute both individual steps and complete feature files. If you would like to use Gherkin features to drive a different type of automation, then you can [develop a new engine](Development-Guide) for that and mix it in.
 
 Data Scopes
 -----------

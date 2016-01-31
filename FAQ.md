@@ -5,7 +5,7 @@ Gwen FAQ
 - [What is Gwen?](#what-is-gwen)
 - [What does Gwen do?](#what-does-gwen-do)
 - [What is the Gwen interpreter?](#what-is-the-gwen-interpreter)
-- [What is a Gwen engine?](#what-is-a-gwen-engine)
+- [What is an evaluation engine?](#what-is-an-evaluation-engine)
 - [What engines are available?](#what-engines-are-available)
 - [How do I develop a new engine?](#how-do-i-develop-a-new-engine)
 - [Why would I use Gwen over other tools?](#why-would-i-use-gwen-over-other-tools)
@@ -40,11 +40,11 @@ Gwen automates things like [the web](https://github.com/gwen-interpreter/gwen-we
 
 ### What is the Gwen interpreter?
 
-The Gwen interpreter reads [Gherkin features](https://github.com/cucumber/cucumber/wiki/Feature-Introduction) and passes all steps to an automation engine for execution.
+The Gwen interpreter reads [Gherkin features](https://github.com/cucumber/cucumber/wiki/Feature-Introduction) and delegates the processing of all steps to an evaluation engine for execution.
 
-### What is a Gwen engine?
+### What is an evaluation engine?
 
-A Gwen [engine](Evaluation-Engines) executes [feature steps](https://github.com/cucumber/cucumber/wiki/Given-When-Then) to achieve automation.
+An [evaluation engine](Evaluation-Engines) executes [feature steps](https://github.com/cucumber/cucumber/wiki/Given-When-Then) to achieve automation.
 
 ### What engines are available?
 

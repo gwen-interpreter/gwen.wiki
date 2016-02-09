@@ -36,7 +36,6 @@ File: [features/Google.meta](https://github.com/gwen-interpreter/gwen-web/blob/m
        When I enter "$<query>" in the search field
        Then the page title should start with "$<query>"
         And the first result can be located by class name "r"
-        And the first result should contain "$<query>"
 ```
 
 You can then use this step definition in any other feature to 

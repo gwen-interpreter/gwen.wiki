@@ -34,7 +34,7 @@ File: [features/Google.meta](https://github.com/gwen-interpreter/gwen-web/blob/m
       Given I navigate to "http://www.google.com"
         And the search field can be located by name "q"
        When I enter "$<query>" in the search field
-       Then the page title should start with "$<query>"
+       Then the page title should contain "$<query>"
         And the first result can be located by class name "r"
 ```
 

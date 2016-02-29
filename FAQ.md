@@ -30,6 +30,8 @@ Gwen FAQ
 - [Is string interpolation supported?](#is-string-interpolation-supported)
 - [How do I configure logging?](#how-do-i-configure-logging)
 
+> See also: [Gwen-Web FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
+
 ### What is Gwen?
 
 [Gwen](https://github.com/gwen-interpreter/gwen/wiki) is an interpreter that accepts plain text [features](https://github.com/cucumber/cucumber/wiki/Feature-Introduction) as input and produces automation instructions as output.

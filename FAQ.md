@@ -42,7 +42,7 @@ Gwen automates things like [the web](https://github.com/gwen-interpreter/gwen-we
 
 ### What is an evaluation engine?
 
-An [evaluation engine](Evaluation-Engines) executes [feature specifications](https://github.com/cucumber/cucumber/wiki/Given-When-Then) to drive automation.
+An [evaluation engine](Evaluation-Engines) defines the DSL used to execute [features](https://github.com/cucumber/cucumber/wiki/Given-When-Then) and drive automation.
 
 ### What engines are available?
 

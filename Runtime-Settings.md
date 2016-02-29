@@ -35,7 +35,13 @@ The following settings are common to all [engines](Evaluation-Engines#available-
   - Default value is `1`
 - `log4j.configuration`
   - See: [How do I configure logging](FAQ#how-do-i-configure-logging)
-
+- `gwen.rampup.interval.seconds`
+  - Sets the ramp up interval (in seconds) for staggered parallel execution. This setting is only applicable for parallel execution mode. If it is not set or is set to zero, then no staggering will occur (as per default behavior).
+- `gwen.report.suppress.meta`
+  - Controls whether or not meta reports should be generated with HTML reports. If you have a lot of meta, suppressing the meta reports can save a lot of disk space. Enabling this setting does not suppress the hyperlinked stepdefs in feature reports (they will always be rendered).
+  - `true` to suppress meta reports
+  - `false` to enable meta reports
+  - Default value is `false`
 ### Environment Variables
 
 In addition to the above settings, Gwen also supports the following environment variables:

@@ -17,6 +17,7 @@ Gwen FAQ
 - [How do I run all features files in a directory?](#how-do-i-run-all-features-files-in-a-directory)
 - [How do I run multiple features in sequence?](#how-do-i-run-multiple-features-in-sequence)
 - [How do I run multiple features in parallel?](#how-do-i-run-multiple-features-in-parallel)
+- [Can I set a ramp up interval for staggered parallel execution?](#can-i-set-a-ramp-up-interval-for-staggered-parallel-execution)
 - [How do I compose step definitions?](#how-do-i-compose-step-definitions)
 - [Can I validate my features?](#can-i-validate-my-features)
 - [Can I ignore (skip over) features and scenarios at execution time?](#can-i-ignore-skip-over-features-and-scenarios-at-execution-time)
@@ -114,6 +115,16 @@ To run multiple feature files or directories in parallel, specify the `-|` or `-
 bin/gwen -| <feature-or-dir-1> <feature-or-dir-2> .. <feature-or-dir-N> 
 bin/gwen --parallel <feature-or-dir-1> <feature-or-dir-2> .. <feature-or-dir-N>
 ```
+
+### Can I set a ramp up interval for staggered parallel execution?
+Yes. Configure the `gwen.rampup.interval.seconds` [runtime setting](Runtime-Settings). If you set this value to 5, the staggered execution will look like this:
+```
+|< 0 secs >|<-- feature 1a -->|<-- feature 1b -->|..
+|<----- 5 secs >|<-- feature 2a -->|<-- feature 2b -->|..
+|<---------- 10 secs >|<-- feature 3a -->|<-- feature 3b -->|..
+|<--------------- 15 secs >|<-- feature 4a -->|<-- feature 4b -->|..
+```
+
 ### How do I compose step definitions?
 
 By declaring a Scenario and annotating it with the `@StepDef` tag. See [StepDefs and Meta](Meta-Features#stepdefs-and-meta) for an example.

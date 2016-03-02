@@ -30,7 +30,9 @@ Gwen FAQ
 - [Is string interpolation supported?](#is-string-interpolation-supported)
 - [How do I configure logging?](#how-do-i-configure-logging)
 
-> See also: [Gwen-Web FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
+> See also:
+- [Gwen-Web FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
+- The [Gwen blog](https://gweninterpreter.wordpress.com/)
 
 ### What is Gwen?
 

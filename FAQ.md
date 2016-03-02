@@ -31,7 +31,7 @@ Gwen FAQ
 - [How do I configure logging?](#how-do-i-configure-logging)
 
 > See also:
-- [Gwen-Web FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
+- The [Gwen-Web FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
 - The [Gwen blog](https://gweninterpreter.wordpress.com/)
 
 ### What is Gwen?

@@ -42,6 +42,7 @@ The following settings are common to all [engines](Evaluation-Engines#available-
   - `true` to suppress meta reports
   - `false` to enable meta reports
   - Default value is `false`
+
 ### Environment Variables
 
 In addition to the above settings, Gwen also supports the following environment variables:

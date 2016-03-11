@@ -5,9 +5,6 @@ Gwen is a [Gherkin DSL](https://github.com/cucumber/cucumber/wiki/Gherkin) inter
 
 > Gwen is a [G]iven [W]hen Th[en] automation platform
 
-See also:
-- The [Gwen Blog](https://gweninterpreter.wordpress.com)
-
 ### Automation by Interpretation
 
 ```gherkin    
@@ -50,3 +47,8 @@ Key Features
 - [Runtime settings](wiki/Runtime-Settings)
 - [User settings](wiki/User-Settings)
 - [String interpolation](wiki/String-Interpolation)
+
+Links and Resources
+-------------------
+- [Gwen web engine](https://github.com/gwen-interpreter/gwen-web/wiki)
+- [Gwen blog](https://gweninterpreter.wordpress.com)

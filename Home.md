@@ -48,7 +48,7 @@ Key Features
 - [User settings](wiki/User-Settings)
 - [String interpolation](wiki/String-Interpolation)
 
-Links and Resources
--------------------
+Resources
+---------
 - [Gwen web engine](https://github.com/gwen-interpreter/gwen-web/wiki)
 - [Gwen blog](https://gweninterpreter.wordpress.com)

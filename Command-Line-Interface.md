@@ -51,10 +51,10 @@ Usage: gwen [options] [<features>]
   -i <input data file> | --input-data <input data file>
         Input data (CSV file with column headers)
   -m <meta files> | --meta <meta files>
-        Comma separated list of meta file paths
+        Comma separated list of meta files and directories
 
   [<features>]
-       Space separated list of feature files and/or directory paths
+       Space separated list of feature files and/or directories
 ```
 
 If you get stuck, there are several launch examples on our [FAQ](FAQ).

@@ -548,8 +548,7 @@ Scenario: Incrementing 0 should yield 1
 We can now evaluate this feature by passing it to the interpreter. Gwen will 
 automatically discover and load the Math.meta file if it finds it in the same 
 directory as the feature file (which in this case it will). In fact it will 
-load any file with a meta extension that it finds in the same directory. But 
-if it finds more than one meta file in the directory then it will error.
+load any file with a meta extension that it finds in the same directory.
 
 We now evaluate our MetaMath.feature. Enter the following command in the sbt 
 console:

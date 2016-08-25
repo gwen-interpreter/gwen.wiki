@@ -35,7 +35,8 @@ File: [features/Google.meta](https://github.com/gwen-interpreter/gwen-web/blob/m
         And the search field can be located by name "q"
        When I enter "$<query>" in the search field
        Then the page title should start with "$<query>"
-        And the first result can be located by class name "r"
+        And the first match can be located by class name "r"
+        And the first result can be located by tag name "a" in the first match
 ```
 
 You can then use this step definition in any other feature to 

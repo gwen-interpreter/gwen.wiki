@@ -87,6 +87,96 @@ With the above file structure, Gwen will find the feature and auto discover the 
 gwen top-dir
 ```
 
+### Meta Imports
+
+You can also explicitly import meta files into your feature files.  This is useful for cases where you have many meta files and it is not practical to load all of them for every feature file. It is also useful for cases where the auto-meta-discovery and `-m` command line mechanisms are insufficient for controlling exactly what meta you want to load. 
+
+You can manage and control exactly what meta will be loaded by your features without ever having to specify it on the command line. This can help avoid redundant meta loads and also greatly improve performance and usability when you have a lot of meta spread across many files.
+
+For example, say you have 10 meta files in a directory and you only want to load one of them when executing a feature. Previously, you could do this through the `-m` command line switch as follows:
+
+```
+gwen -m metadir/module1.meta test.feature
+```
+
+You could also load all 10 meta files as follows:
+
+```
+gwen -m metadir test.feature
+```
+
+Remembering exactly which meta to load for which features is impractical, and blindly loading all meta files to execute a feature that only uses one or some of them is wasteful.
+
+With meta imports, we can do away with having to use the `-m` option altogether by adding the following annotation to the `Feature` declaration in each feature file. For example, we can declare what meta the `test.feature` file should load by specifying an import annotation in the feature file itself as follows:
+
+_test.feature file_:
+```
+ @Import("metadir/module1.meta")
+ Feature: test feature
+
+Scenario: scenario 1
+    Given I want ..
+    ..
+```
+
+Now we can simply just specify the feature on the command line as follows:
+
+```
+gwen test.feature
+```
+
+Gwen will then load the meta file specified in the import before executing the steps in the feature.
+
+You can add any number of meta imports to a feature. The following imports two meta files.
+
+_test.feature file_:
+```
+ @Import("metadir/module1.meta")
+ @Import("metadir/module2.meta")
+ Feature: test feature
+
+Scenario: scenario 1
+    Given I want ..
+    ..
+```
+
+You can also chain (or string together) meta imports across meta files. For example, if the `module2.meta` always requires `module1.meta`, then you can import the latter into the former:
+
+ _metadir/module2.meta file_:
+```
+ @Import("metadir/module1.meta")
+ Feature: module 2 meta
+
+@StepDef
+Scenario: ..
+    Given I want ..
+    ..
+```
+
+Now any feature that imports `module2.meta` will also implicitly import `module1.meta`. For example, if we declare `test.feature` to import `module2.meta` as follows:
+
+_test.feature file_:
+```
+ @Import("metadir/module2.meta")
+ Feature: test feature
+
+Scenario: scenario 1
+    Given I want ..
+    ..
+```
+
+ ..Then both `module1.meta` and `module2.meta` will be loaded (in that order) when the feature is executed without you having to specify any meta on the command line:
+
+```
+gwen test.feature
+```
+
+The path to the meta file in all import annotations is relative to the working directory where Gwen is invoked.
+
+If a recursive (or cyclic) import is detected in an import chain, Gwen will report it by throwing an exception with a message specifying which import annotation was the culprit and the file it was declared in.
+
+Meta imports are always loaded before any auto discovered meta files or `-m` command line meta files are loaded, and therefore have the least precedence so their contents can be shadowed.
+
 ### More Examples
 
 - See [composing steps in meta](Development-Guide#composing-steps-in-meta)

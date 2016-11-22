@@ -167,12 +167,12 @@ Yes, specify the `-f` or `--format` option in addition to the `-r` or `--report`
 To generate only JUnit-XML reports: 
 ```
 bin/gwen -r reports -f junit
-bin/gwen --report reports -format junit
+bin/gwen --report reports --format junit
 ```
 To generate both JUnit and HTML reports:
 ```
 bin/gwen -r reports -f "junit,html"
-bin/gwen --report reports -format "junit,html"
+bin/gwen --report reports --format "junit,html"
 ```
 
 - JUnit reports will be written to `reports/junit/TEST-*.xml`

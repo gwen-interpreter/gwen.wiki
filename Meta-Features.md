@@ -176,7 +176,3 @@ The path to the meta file in all import annotations is relative to the working d
 If a recursive (or cyclic) import is detected in an import chain, Gwen will report it by throwing an exception with a message specifying which import annotation was the culprit and the file it was declared in.
 
 Meta imports are always loaded before any auto discovered meta files or `-m` command line meta files are loaded, and therefore have the least precedence so their contents can be shadowed.
-
-### More Examples
-
-- See [composing steps in meta](Development-Guide#composing-steps-in-meta)

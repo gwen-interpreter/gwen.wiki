@@ -16,7 +16,7 @@ This DSL will bind the result of an SQL select query to a named attribute in Gwe
 
 ## Database Configuration
 
-Before you can bind to any data in a database, you need to first configure the database connection and link it to a name (<dbName>).
+Before you can bind to any data in a database, you need to first configure the database connection and link it to a name (`<dbName>`).
 
 - A `gwen.db.<dbName>.driver`[setting](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings) must be set to the name of the JDBC driver implementation class
 - A `gwen.db.<dbName>.url` [setting](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings) must be set to the JDBC URL of the database

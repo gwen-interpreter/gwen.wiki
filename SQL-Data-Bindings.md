@@ -28,7 +28,7 @@ The following example configures a MySQL database connection, adds the MySQL JDB
 2. Set your `GWEN_CLASSPATH` [environment variable](Runtime-Settings#environment-variables) to include the JDBC driver JAR for your database. Multiple JAR entries can be added to this variable if required using the standard classpath delimiter for your platform.
   - Unix: export GWEN_CLASSPATH=/path-to-driver/mysql-connector-java-5.1.40-bin.jar
   - Windows: set GWEN_CLASSPATH c:/path-to-driver/mysql-connector-java-5.1.40-bin.jar
-3. Bind a database field and use it in your feature. The example below binds an email address in a database to a attribute named `my email` in Gwen.  The first step defines the SQL binding (ideally, this binding should be defined in [Meta](Meta-Features)) and the second step executes the query and compares the returned value with an expected value.
+3. Bind a database field and use it in your feature. The example below binds an email address in a database to an attribute named `my email` in Gwen.  The first step defines the SQL binding (ideally, this binding should be defined in [Meta](Meta-Features)) and the second step executes the query and compares the returned value with an expected value.
   - `Given my email is defined by sql "select email from subscribers where name='gweninterpreter'" in the feedback database`
   - `Then my email should be "gweninterpreter@gmail.com"`
 

@@ -16,7 +16,7 @@ This DSL will bind the result of an SQL select query to a named attribute in Gwe
 
 ## Database Configuration
 
-- A `gwen.db.<dbName>.driver`[setting](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings) be set to the name of the JDBC driver implementation class
+- A `gwen.db.<dbName>.driver`[setting](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings) muzt be set to the name of the JDBC driver implementation class
 - A `gwen.db.<dbName>.url` [setting](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings) must be set to the JDBC URL of the database
 - The `GWEN_CLASSPATH` [environment variable](Runtime-Settings#environment-variables) must be set to include a path to the JDBC driver JAR
 

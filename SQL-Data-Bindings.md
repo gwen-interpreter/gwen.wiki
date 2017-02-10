@@ -19,7 +19,7 @@ This DSL will bind the result of an SQL select query to a named attribute in Gwe
 Before you can bind to any data in a database, you need to first configure the database connection and link it to a name (`<dbName>`).
 
 - A `gwen.db.<dbName>.driver`[setting](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings) must be set to the name of the JDBC driver implementation class
-- A `gwen.db.<dbName>.url` [setting](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings) must be set to the JDBC URL of the database
+- A `gwen.db.<dbName>.url` [setting](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings) must be set to the JDBC URL of the database. This vendor dependant URL should include all required connection properties including credentials. 
 - The `GWEN_CLASSPATH` [environment variable](Runtime-Settings#environment-variables) must be set to include a path to the JDBC driver JAR
 
 ## A MySQL Database Example:

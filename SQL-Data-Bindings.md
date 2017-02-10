@@ -2,7 +2,7 @@
 Accessing Database Data
 =======================
 
-As of version [2.1.0](https://github.com/gwen-interpreter/gwen/releases/tag/v2.1.0), Gwen supports accessing binding database data to attributes with SQL. The following DSL has been provided for this purpose:
+As of version [2.1.0](https://github.com/gwen-interpreter/gwen/releases/tag/v2.1.0), Gwen supports accessing database data to attributes with SQL. The following DSL has been provided for this purpose:
 
 `<attribute> <is|will be> defined by sql "<selectStmt>" in the <dbName> database`
 

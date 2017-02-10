@@ -9,8 +9,8 @@ As of version [2.1.0](https://github.com/gwen-interpreter/gwen/releases/tag/v2.1
 Where:
 
 - `<attribute>` = the name of the attribute to bind the SQL result to
-- `<selectStmt>` = the SQL select statement to use to fetch the data
-- `<dbName>` = the name of database to execute the query on. This name is also used to configure the database connection (as described below)
+- `<selectStmt>` = the SQL select statement that will fetch the data
+- `<dbName>` = the name of the database to execute the query on. This name is also used to configure the database connection (as described below)
 
 This DSL will bind the result of an SQL select query to a named attribute in Gwen. The query must return a result in one field only. If more than one record is returned, then the result in the first record will be returned and the others discarded. For best results, you should narrow the query using a where clause to ensure that only one record is returned. If no records are returned, then an error stating that no records were found will be reported. The query will be executed and the result will be bound to the attribute when it is referenced at evaluation time.
 

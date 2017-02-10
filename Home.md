@@ -46,6 +46,7 @@ Key Features
 - [Runtime settings](wiki/Runtime-Settings)
 - [User settings](wiki/User-Settings)
 - [String interpolation](wiki/String-Interpolation)
+- [SQL data bindings](wiki/SQL-Data-Bindings)
 
 Links and Resources
 -------------------

@@ -1,5 +1,6 @@
+[![Gwen logo](img/gwen-attractor.png)](The-Gwen-Logo)
 Accessing Database Data
------------------------
+=======================
 
 As of version [2.1.0](https://github.com/gwen-interpreter/gwen/releases/tag/v2.1.0), Gwen supports accessing binding database data to attributes with SQL. The following DSL has been provided for this purpose:
 

@@ -52,7 +52,7 @@ In addition to the above settings, Gwen also supports the following environment 
 - `JAVA_OPTS`
   - Use this to set the default Java options for every Gwen invocation.
 - `GWEN_CLASSPATH`
-  - Use this to add external Java libraries (JARs) to the Gwen classpath.  For example, if you are doing SQL data binding, then you will need to include the JDBC driver JAR for your database in this variable. Multiple entires can be separated using the standard classpath delimiter for your platform (`;` for Windows, `:` for Unix).
+  - Use this to add external Java libraries (JARs) to the Gwen classpath.  For example, if you are using [SQL data bindings](wiki/SQL-Data-Bindings), then you will need to include the JDBC driver JAR for your database in this variable. Multiple entires can be separated using the standard classpath delimiter for your platform (`;` for Windows, `:` for Unix).
 
 ---
 

@@ -51,6 +51,8 @@ In addition to the above settings, Gwen also supports the following environment 
   - By default, Gwen will run on the [Java](FAQ#what-version-of-java-do-i-need) version that is set on the system `PATH` of your environment. If you want to leave that as the default on your system and run Gwen on a different version of Java, then you can set the `JAVA_HOME` environment variable to point to that version. Note that if you set this variable, it must point to the root Java installation directory and not the `bin` directory that resides in it. 
 - `JAVA_OPTS`
   - Use this to set the default Java options for every Gwen invocation.
+- `GWEN_CLASSPATH`
+  - Use this to add external Java libraries (JARs) to the Gwen classpath.  For example, if you are doing SQL data binding, then you will need to include the JDBC driver JAR for your database in this variable. Multiple entires can be separated using the standard classpath delimiter for your platform (`;` for Windows, `:` for Unix).
 
 ---
 

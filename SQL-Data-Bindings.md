@@ -20,13 +20,15 @@ A `gwen.db.<dbName>.url` setting must be set to the JDBC URL of the database
 
 ## A MySQL Database Example:
 
-- Configure the database connection in your [Gwen settings](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings). In this example, `<dbName>=feedback`
+The following example configures a MySQL database connection, adds the MySQL JDBC driver to the Gwen classpath, and binds the result of an SQL query to an attribute in Gwen and then uses that value. Step 1 and 2 only need be performed once per database. 
+
+1. Configure the database connection in your [Gwen settings](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings). In this example, we name our database 'feedback' and use that name in the settings to configure the connection (`<dbName>=feedback`).
   - `gwen.db.feedback.driver = com.mysql.jdbc.Driver`
   - `gwen.db.feedback.url = jdbc:mysql://localhost/feedback?user=myUser&password=myPassword&serverTimezone=UTC&useSSL=false`
-- Set your `GWEN_CLASSPATH` [environment variable](Runtime-Settings#environment-variables) to include the JDBC driver JAR for your database. Multiple JAR entries can be added to this variable if required using the standard classpath delimiter for your platform.
+2. Set your `GWEN_CLASSPATH` [environment variable](Runtime-Settings#environment-variables) to include the JDBC driver JAR for your database. Multiple JAR entries can be added to this variable if required using the standard classpath delimiter for your platform.
   - Unix: export GWEN_CLASSPATH=/path-to-driver/mysql-connector-java-5.1.40-bin.jar
   - Windows: set GWEN_CLASSPATH c:/path-to-driver/mysql-connector-java-5.1.40-bin.jar
-- Bind a database field and use it in your feature. The example below binds an email address stored in a database to a attribute named `my email` in Gwen.  The first step defines the SQL binding (ideally, this binding should be defined in [Meta](Meta-Features)) and the second step executes the query and compares the returned value with an expected value.
+3. Bind a database field and use it in your feature. The example below binds an email address in a database to a attribute named `my email` in Gwen.  The first step defines the SQL binding (ideally, this binding should be defined in [Meta](Meta-Features)) and the second step executes the query and compares the returned value with an expected value.
   - `Given my email is defined by sql "select email from subscribers where name='gweninterpreter'" in the feedback database`
   - `Then my email should be "gweninterpreter@gmail.com"`
 

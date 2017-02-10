@@ -14,9 +14,11 @@ Where:
 
 This DSL will bind the result of an SQL select query to a named attribute in Gwen. The query must return a result in one field only. If more than one record is returned, then the result in the first record will be returned and the others discarded. For best results, you should narrow the query using a where clause to ensure that only one record is returned. If no records are returned, then an error stating that no records were found will be reported. The query will be executed and the result will be bound to the attribute when it is referenced at evaluation time.
 
-The `GWEN_CLASSPATH` environment variable must be set to include a path to the JDBC driver JAR
-A `gwen.db.<dbName>.driver` setting must be set to the name of the JDBC driver implementation class
-A `gwen.db.<dbName>.url` setting must be set to the JDBC URL of the database
+## Database Configuration
+
+- A `gwen.db.<dbName>.driver`[setting](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings) be set to the name of the JDBC driver implementation class
+- A `gwen.db.<dbName>.url` [setting](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings) must be set to the JDBC URL of the database
+- The `GWEN_CLASSPATH` [environment variable](Runtime-Settings#environment-variables) must be set to include a path to the JDBC driver JAR
 
 ## A MySQL Database Example:
 

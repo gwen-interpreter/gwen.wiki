@@ -1,0 +1,32 @@
+Accessing Database Data
+-----------------------
+
+As of version [2.1.0](https://github.com/gwen-interpreter/gwen/releases/tag/v2.1.0), Gwen supports accessing binding database data to attributes with SQL. The following DSL has been provided for this purpose:
+
+`<attribute> <is|will be> defined by sql "<selectStmt>" in the <dbName> database`
+
+Where:
+
+- `<attribute>` = the name of the attribute to bind the SQL result to
+- `<selectStmt>` = the SQL select query statement
+- `<dbName>` = the name of database to execute the query on. This name is also used to configure the database connection (see example below)
+
+This DSL will bind the result of an SQL select query to a named attribute in Gwen. The query must return a result in one field only. If more than one record is returned, then the result in the first record will be returned and the others discarded. For best results, you should narrow the query using a where clause to ensure that only one record is returned. If no records are returned, then an error stating that no records were found will be reported. The query will be executed and the result will be bound to the attribute when it is referenced at evaluation time.
+
+The `GWEN_CLASSPATH` environment variable must be set to include a path to the JDBC driver JAR
+A `gwen.db.<dbName>.driver` setting must be set to the name of the JDBC driver implementation class
+A `gwen.db.<dbName>.url` setting must be set to the JDBC URL of the database
+
+## A MySQL Database Example:
+
+- Configure the database connection in your [Gwen settings](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings). In this example, `<dbName>=feedback`
+  - `gwen.db.feedback.driver = com.mysql.jdbc.Driver`
+  - `gwen.db.feedback.url = jdbc:mysql://localhost/feedback?user=myUser&password=myPassword&serverTimezone=UTC&useSSL=false`
+- Set the `GWEN_CLASSPATH` [variable](Runtime-Settings#environment-variables) in the environment to include the JDBC driver JAR for your database. Multiple JAR entries can be added to this variable if required using the standard classpath delimiter for your platform.
+  - Unix: export GWEN_CLASSPATH=/path-to-driver/mysql-connector-java-5.1.40-bin.jar
+  - Windows: set GWEN_CLASSPATH c:/path-to-driver/mysql-connector-java-5.1.40-bin.jar
+- Bind a database field and use it in your feature. The example below binds an email address stored in a database to a attribute named `my email` in Gwen.  The first step defines the SQL binding (ideally, this binding should be defined in [Meta](Meta-Features)) and the second step executes the query and compares the returned value with an expected value.
+  - `Given my email is defined by sql "select email from subscribers where name='gweninterpreter'" in the feedback database`
+  - `Then my email should be "gweninterpreter@gmail.com"`
+
+

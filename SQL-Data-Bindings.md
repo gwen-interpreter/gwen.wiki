@@ -26,7 +26,7 @@ Before you can bind to any data in a database, you need to first configure the d
 
 The following example configures a MySQL database connection, adds the MySQL JDBC driver to the Gwen classpath, and binds the result of an SQL query to an attribute in Gwen and then uses that value. Step 1 and 2 only need be performed once per database. 
 
-1. Configure the database connection in your [Gwen settings](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings). In this example, we name our database 'feedback' and use that name in the settings to configure the connection (`<dbName>=feedback`).
+1. Configure the database connection in your [Gwen settings](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings). In this example, we name our database 'feedback' and use that name in two settings to configure the connection (`<dbName>=feedback`).
   - `gwen.db.feedback.driver = com.mysql.jdbc.Driver`
   - `gwen.db.feedback.url = jdbc:mysql://localhost/feedback?user=myUser&password=myPassword&serverTimezone=UTC&useSSL=false`
 2. Set your `GWEN_CLASSPATH` [environment variable](Runtime-Settings#environment-variables) to include the JDBC driver JAR for your database. Multiple JAR entries can be added to this variable if required using the standard classpath delimiter for your platform.

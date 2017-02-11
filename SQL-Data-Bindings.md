@@ -12,9 +12,9 @@ Where:
 - `<selectStmt>` = the SQL select statement that will fetch the data
 - `<dbName>` = the name of the database to execute the query on. This name is also used to configure the database connection (as described below)
 
-This DSL will bind the result of an SQL select query to a named attribute in Gwen. The query must return a result in one field only. If more than one record is returned, then the result in the first record will be returned and the others discarded. For best results, you should narrow the query using a where clause to ensure that only one record is returned. If no records are returned, then an error stating that no records were found will be reported. The query will be executed and the result will be bound to the attribute when it is referenced at evaluation time.
+This DSL will bind the result of an SQL select query to a named attribute in Gwen. The query should return a result in one field only. If more than one record is returned, then the result in the first record will be returned and the others discarded. If more than one column is returned, then the value in the first column will be returned and all trailing columns will be discarded. For best results, you should narrow the query using a where clause to ensure that only one record is returned. If no records are returned, then an error stating that no records were found will be reported. The query will be executed and the result will be bound to the attribute when it is referenced at evaluation time.
 
-## Database Configuration
+## DB Connection Configuration
 
 Before you can bind to any data in a database, you need to first configure the database connection and link it to a name (`<dbName>`).
 

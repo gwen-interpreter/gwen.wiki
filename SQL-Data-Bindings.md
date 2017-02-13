@@ -36,4 +36,5 @@ The following example configures a MySQL database connection, adds the MySQL JDB
   - `Given my email is defined by sql "select email from subscribers where name='gweninterpreter'" in the feedback database`
   - `Then my email should be "gweninterpreter@gmail.com"`
 
+See also: Associated [blog entry](https://gweninterpreter.wordpress.com/2017/02/13/sql-data-bindings-for-gwen/)
 

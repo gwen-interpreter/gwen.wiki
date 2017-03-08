@@ -17,6 +17,9 @@ Composable step definitions and meta features are powerful capabilities that are
 - They are maintained in one place
 - They separate configuration from specification
 
+### StepDefs with Parameters
+Parameters can be declared in StepDefs using the `<name>` syntax and dereferenced with `$<name>`.
+
 For example, you can define a step definition in a meta file as follows (here we borrow a [practical example](https://github.com/gwen-interpreter/gwen-web/tree/master/features/google) from the [Gwen-Web](https://github.com/gwen-interpreter/gwen-web/wiki) engine): 
 
 File: [features/Google.meta](https://github.com/gwen-interpreter/gwen-web/blob/master/features/google/Google.meta)

@@ -27,7 +27,7 @@ Internally, Gwen uses the [Gherkin](https://github.com/cucumber/gherkin) parser 
   examples     = "Examples:", name
                  [description]
                  {table}
-  table        = {datarow}
+  table        = {tablerow}
   tablerow     = {tablecol}
   tablecol     = [colseparator],data,colseparator
   colseparator = "|"

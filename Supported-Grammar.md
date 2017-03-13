@@ -6,25 +6,38 @@ Internally, Gwen uses the [Gherkin](https://github.com/cucumber/gherkin) parser 
 
 ```
       
-  spec        = feature, 
-                [background], 
-                {scenario}
-  feature     = {tag}, 
-                "Feature:", name
-                [description]
-  background  = "Background:", name
-                [description]
-                {step}
-  scenario    = {tag}, 
-                "Scenario:", name
-                [description]
-                {step}
-  tag         = "@", name
-  step        = keyword, expression
-  keyword     = "Given" | "When" | "Then" | "And" | "But"
-  name        = expression
-  description   {expression}
-  comment     = "#", expression
-  expression  = character, {character}
+  spec         = feature, 
+                 [background], 
+                 {scenario}
+                 {outline}
+  feature      = {tag}, 
+                 "Feature:", name
+                 [description]
+  background   = "Background:", name
+                 [description]
+                 {step}
+  scenario     = {tag}, 
+                 "Scenario:", name
+                 [description]
+                 {step}
+  outline       = {tag}, 
+                 "Scenario Outline:", name
+                 [description]
+                 {examples}
+  examples     = "Examples:", name
+                 [description]
+                 {table}
+  table        = {datarow}
+  tablerow     = {tablecol}
+  tablecol     = [colseparator],data,colseparator
+  colseparator = "|"
+  data         = expression
+  tag          = "@", name
+  step         = keyword, expression
+  keyword      = "Given" | "When" | "Then" | "And" | "But"
+  name         = expression
+  description  = {expression}
+  comment      = "#", expression
+  expression   = character, {character}
  
 ```

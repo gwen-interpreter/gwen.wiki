@@ -24,7 +24,7 @@ The Gwen interpreter reads Gherkin features and parses them into an abstract syn
 Core Requirements
 -----------------
 
-- Java 7+
+- Java 8+
 
 Gwen is written in [Scala](http://www.scala-lang.org) and runs on 
 [Java](https://www.oracle.com/java).

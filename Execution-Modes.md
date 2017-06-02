@@ -56,7 +56,7 @@ For example, if you launch Gwen on a quad core machine with the `--parallel` opt
 
 #### Dry run execution and validation
 
-Dry runs can be performed on features to verify that they are syntactically correct and that their contained references are resolvable. This allows you to quickly validate features and catch potential errors before executing them. The `-n` or `--dry-run` option is used to launch Gwen in this mode.
+Dry runs can be performed on features to verify that they are syntactically correct and that all bindings and references hang together and will resolve. This allows you to quickly validate features and catch potential errors before executing them. It runs fast and is especially useful for refactoring. The `-n` or `--dry-run` option is used to launch Gwen in this mode.
 
 For example, to validate all features in the `features` directory:
 

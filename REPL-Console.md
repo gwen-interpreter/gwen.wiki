@@ -24,7 +24,9 @@ Enter steps to evaluate or type exit to quit..
 gwen>
 ```
 
-> [See it in Action](https://gweninterpreter.wordpress.com/2016/03/13/the-gwen-repl-in-action/)
+> See it in Action:
+- https://www.youtube.com/watch?v=-5PlOYmB6pU
+- https://gweninterpreter.wordpress.com/2016/03/13/the-gwen-repl-in-action
 
 ### REPL Commands
 

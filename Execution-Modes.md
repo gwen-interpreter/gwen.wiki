@@ -51,6 +51,7 @@ To execute features in parallel, simply specify the `--parallel` option when lau
 
 For example, if you launch Gwen on a quad core machine with the `--parallel` option passing in four feature files (or a single directory containing 4 features file), then each feature will run in parallel on each core. If you instead provide five features, then four of them will execute in parallel and the remaining one will wait until one of them completes and then run on that available core.
 
+- [See it in action](https://www.youtube.com/edit?o=U&video_id=1-CygWcuhC4)
 - [How do I run multiple features in parallel?](FAQ#how-do-i-run-multiple-features-in-parallel)
 - [Can I stagger parallel executions?](FAQ#can-i-set-a-ramp-up-interval-for-staggered-parallel-execution)
 

@@ -4,11 +4,27 @@ The Gwen REPL Console
 
 Gwen comes with a REPL (Read-Eval-Print-Loop) console. This is a command line shell that prompts you for steps, evaluates them, and then prints their results. You can use it to evaluate individual steps or complete feature files. This gives you the ability to experiment and observe the execution of steps and features as you work on writing them. The [scoped data](Evaluation-Engines#data-scopes) in memory can also be printed to the console at any time for debugging and analysis. The REPL also saves every step and command you type to a local history file. So you can use the up and down arrows to recall previous inputs. [Help](#repl-commands) is also available by typing `help` (which lists all available commands and what they do). [Tab completion](#tab-completion) support is provided too. All of this makes the REPL a very powerful tool for authoring features and verifying their execution before committing them to an automation cycle.
 
+```
+   __ ___      _____ _ __     _    
+  / _` \ \ /\ / / _ \ '_ \   { \," 
+ | (_| |\ V  V /  __/ | | | {_`/   
+  \__, | \_/\_/ \___|_| |_|   `    
+  |___/                            
+                                   
+Welcome to gwen-web v2.6.0
+
+INFO - Initialising environment context
+INFO - WebEnvContext initialised
+INFO - gwen-web.sh 
+
+REPL Console
+
+Enter steps to evaluate or type exit to quit..
+
+gwen>
+```
+
 > [See it in Action](https://gweninterpreter.wordpress.com/2016/03/13/the-gwen-repl-in-action/)
-
-Note that you cannot launch the interpreter without mixing in an [engine](Evaluation-Engines). The following shows the REPL console for the sample [Math Interpreter](https://github.com/gwen-interpreter/gwen/blob/master/src/test/scala/gwen/sample/math/MathInterpreter.scala) that is included in the test source of this project and is the focus of our [development guide](Development-Guide).
-
-![Gwen REPL Console](img/gwen-repl.png)
 
 ### REPL Commands
 

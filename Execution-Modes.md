@@ -49,7 +49,7 @@ If you launch Gwen with a list of features or a directory (suite of features), t
 
 To execute features in parallel, simply specify the `--parallel` option when launching Gwen. All features passed to Gwen will then execute in parallel, one on each core.
 
-For example, if you launch Gwen on a quad core machine with the `--parallel` option passing in four feature files (or a single directory containing 4 features file), then each feature will run in parallel on each core. If you instead provide five features, then four of them will execute in parallel and the remaining one will wait until one of them completes and then run on that available core.
+For example, if you launch Gwen on a quad core machine with the `--parallel` option passing in four feature files (or a single directory containing 4 feature files), then the four features will run in parallel across the four cores. If you instead provide five features, then four of them will execute in parallel and the remaining one will wait until one of them completes and then run on that available core.
 
 - [See it in action](https://www.youtube.com/edit?o=U&video_id=1-CygWcuhC4)
 - [How do I run multiple features in parallel?](FAQ#how-do-i-run-multiple-features-in-parallel)

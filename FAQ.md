@@ -164,6 +164,7 @@ bin/gwen --report reports
 The above will generate a HTML report in the `reports/html` directory and an index page at `reports/index.html`
 
 ### Can I generate JUnit-XML reports?
+### Can I generate JSON reports?
 
 Yes, specify the `-f` or `--format` option in addition to the `-r` or `--report` option.
 
@@ -172,23 +173,21 @@ To generate only JUnit-XML reports:
 bin/gwen -r reports -f junit
 bin/gwen --report reports --format junit
 ```
-To generate both JUnit and HTML reports:
-```
-bin/gwen -r reports -f "junit,html"
-bin/gwen --report reports --format "junit,html"
-```
 
-- JUnit reports will be written to `reports/junit/TEST-*.xml`
-- HTML reports will be written to the `reports/html` directory with an index page at `reports/index.html`
-
-### Can I generate JSON reports?
-
-Yes, to generate cucumber compliant JSON reports, specify the `-f` or `--format` option in addition to the `-r` or `--report` option.
-
+To generate cucumber compliant JSON reports:
 ```
 bin/gwen -r reports -f json
 bin/gwen --report reports --format json
 ```
+
+To generate JUnit, JSON, and HTML reports:
+```
+bin/gwen -r reports -f "junit,json,html"
+bin/gwen --report reports --format "junit,json,html"
+```
+
+- JUnit reports will be written to `reports/junit/TEST-*.xml`
+- HTML reports will be written to the `reports/html` directory with an index page at `reports/index.html`
 - JSON reports will be written to `reports/json/*.json`
 
 ### How can I feed CSV data to my features?

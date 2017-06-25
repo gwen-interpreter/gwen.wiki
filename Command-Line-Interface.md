@@ -43,7 +43,7 @@ Usage: gwen [options] [<features>]
         Evaluation report output directory
   -f <formats> | --formats <formats>
         Comma separated list of report formats to produce
-         - Supported formats include: html,junit (default is html)
+         - Supported formats include: html,junit,json (default is html)
   -t <tags> | --tags <tags>
         Comma separated list of @include or ~@exclude tags
   -n | --dry-run

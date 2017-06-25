@@ -10,5 +10,6 @@ be optionally generated for easy integration with build servers.
 - How do I generate reports?
   - [HTML reports](FAQ#how-do-i-generate-evaluation-reports)
   - [JUnit reports](FAQ#can-i-generate-junit-xml-reports)
+  - [JSON reports](FAQ#can-i-generate-json-reports)
 
 ![Gwen Evaluation Report](img/gwen-report.png)  

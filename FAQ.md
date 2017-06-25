@@ -24,6 +24,7 @@ Gwen FAQ
 - [Can I execute certain tagged features and scenarios and exclude all others?](#can-i-execute-certain-tagged-features-and-scenarios-and-exclude-all-others)
 - [How do I generate evaluation reports?](#how-do-i-generate-evaluation-reports)
 - [Can I generate JUnit-XML reports?](#can-i-generate-junit-xml-reports)
+- [Can I generate JSON reports?](#can-i-generate-json-reports)
 - [How can I feed CSV data to my features?](#how-can-i-feed-csv-data-to-my-features)
 - [Can I configure runtime settings?](#can-i-configure-runtime-settings)
 - [Can I define user settings?](#can-i-define-user-settings)
@@ -179,6 +180,16 @@ bin/gwen --report reports --format "junit,html"
 
 - JUnit reports will be written to `reports/junit/TEST-*.xml`
 - HTML reports will be written to the `reports/html` directory with an index page at `reports/index.html`
+
+### Can I generate JSON reports?
+
+Yes, to generate cucumber compliant JSON reports, specify the `-f` or `--format` option in addition to the `-r` or `--report` option.
+
+```
+bin/gwen -r reports -f json
+bin/gwen --report reports --format json
+```
+- JSON reports will be written to `reports/json/*.json`
 
 ### How can I feed CSV data to my features?
 

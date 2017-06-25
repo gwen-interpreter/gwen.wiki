@@ -25,6 +25,7 @@ Gwen FAQ
 - [How do I generate evaluation reports?](#how-do-i-generate-evaluation-reports)
 - [Can I generate JUnit-XML reports?](#can-i-generate-junit-xml-reports)
 - [Can I generate JSON reports?](#can-i-generate-json-reports)
+- [Can I generate more than one type of report?](#can-i-generate-more-than-one-type-of-report)
 - [How can I feed CSV data to my features?](#how-can-i-feed-csv-data-to-my-features)
 - [Can I configure runtime settings?](#can-i-configure-runtime-settings)
 - [Can I define user settings?](#can-i-define-user-settings)
@@ -164,31 +165,35 @@ bin/gwen --report reports
 The above will generate a HTML report in the `reports/html` directory and an index page at `reports/index.html`
 
 ### Can I generate JUnit-XML reports?
-### Can I generate JSON reports?
 
-Yes, specify the `-f` or `--format` option in addition to the `-r` or `--report` option.
-
-To generate only JUnit-XML reports: 
+Yes, to generate only JUnit-XML reports, specify the `-f` or `--format` option as follows in addition to the `-r` or `--report` option: 
 ```
 bin/gwen -r reports -f junit
 bin/gwen --report reports --format junit
 ```
+- JUnit reports will be written to `reports/junit/TEST-*.xml`
 
-To generate cucumber compliant JSON reports:
+### Can I generate JSON reports?
+
+Yes, to generate cucumber compliant JSON reports, specify the `-f` or `--format` option as follows in addition to the `-r` or `--report` option: 
 ```
 bin/gwen -r reports -f json
 bin/gwen --report reports --format json
 ```
 
-To generate JUnit, JSON, and HTML reports:
+- JSON reports will be written to `reports/json/*.json`
+
+### Can I generate more than one type of report?
+
+Yes, To generate JUnit, JSON, and HTML reports:
 ```
 bin/gwen -r reports -f "junit,json,html"
 bin/gwen --report reports --format "junit,json,html"
 ```
 
 - JUnit reports will be written to `reports/junit/TEST-*.xml`
-- HTML reports will be written to the `reports/html` directory with an index page at `reports/index.html`
 - JSON reports will be written to `reports/json/*.json`
+- HTML reports will be written to the `reports/html` directory with an index page at `reports/index.html`
 
 ### How can I feed CSV data to my features?
 

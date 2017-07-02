@@ -7,6 +7,8 @@ In addition to standard Gherkin features, Gwen also supports and introduces meta
 Composable Step Definitions
 ---------------------------
 
+### @StepDef Scenarios
+
 Composable step definitions allow you to declaratively compose custom steps in terms of other steps to create what are effectively callable procedures that can optionally accept parameters. They are declared exactly like scenarios but are annotated with the `@StepDef` tag and bind a sequence of steps to an expression that serves as the callable name. StepDefs can be defined in both standard features and meta features and are cached in the interpreter when loaded. They must be declared before any scenarios that use them, and are evaluated only when referenced by name in those scenarios or other StepDefs at runtime.
 
 ### StepDefs and Meta

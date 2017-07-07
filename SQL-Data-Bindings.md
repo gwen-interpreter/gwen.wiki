@@ -21,8 +21,8 @@ Before you can bind to any data in a database, you need to first configure the d
 - A `gwen.db.<dbName>.driver`[setting](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings) must be set to the name of the JDBC driver implementation class
 - A `gwen.db.<dbName>.url` [setting](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings) must be set to the JDBC URL of the database. This vendor dependant URL should include all required connection properties including credentials. See the JDBC documentation for your database. Here are some example URL structures:
   - MySQL: 
-    - `jdbc:mysql://host/database?user=myUser&password=myPassword` (default port: 3306)
-    - `jdbc:mysql://host:port/database?user=myUser&password=myPassword` (explicit port)
+    - `jdbc:mysql://host/database?user=myUser&password=myPassword` (port: 3306)
+    - `jdbc:mysql://host:port/database?user=myUser&password=myPassword`
   - Oracle: 
     - `jdbc:oracle:thin:user/password@host:port:sid` (SID)
     - `jdbc:oracle:thin:user/password@host:port/serviceName` (Service name)

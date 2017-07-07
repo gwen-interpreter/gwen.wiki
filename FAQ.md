@@ -33,6 +33,7 @@ Gwen FAQ
 - [How do I configure logging?](#how-do-i-configure-logging)
 - [Can I access and work with database data?](#can-i-access-and-work-with-database-data)
 - [Are scenario outlines supported?](#are-scenario-outlines-supported)
+- [Are data tables supported?](#are-data-tables-supported)
 
 > See also:
 - The [Gwen-Web FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
@@ -239,3 +240,6 @@ Yes, see [SQL data bindings](https://github.com/gwen-interpreter/gwen/wiki/SQL-D
 
 ### Are scenario outlines supported?
 Yes, see [Gwen Gets Scenario Outlines](https://gweninterpreter.wordpress.com/2017/03/13/gwen-gets-scenario-outlines/)
+
+### Are data tables supported?
+Yes, see [Data Tables](Data-Tables)

@@ -98,7 +98,7 @@ This example has 3 rows and 3 columns of data and a left header. The first verti
 ```
 
 ### In meta..
-We specify the `@DataTable` tag on the StepDef with the `header` attribute set to `left` to assign the names in the left header record to the elements in each data record. We then reference the data using `data[recordNo][name]` to access any explicit record (where `recordNo` of 1st record is 1, 2nd is 2, and so on) or `data[name]` to access the current record in a 'for each' step.
+We specify the `@DataTable` tag on the StepDef with the `header` attribute set to `left` to assign the names in the left header record to the elements in each data record. We then reference the data using `data[recordNo][name]` to access any explicit record (where `recordNo` of 1st record is 1, 2nd is 2, and so on), or `data[name]` to access the current record in a 'for each' step.
 ```gherkin
   @StepDef
   @DataTable(header="left")

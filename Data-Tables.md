@@ -29,15 +29,12 @@ We specify the `@DataTable` tag on the StepDef with the `header` attribute set t
       Given name[1] should be "number"
         And name[2] should be "square"
         And name[3] should be "cube"
-        And data[number] should be "1"
         And data[1][number] should be "1"
         And data[2][number] should be "2"
         And data[3][number] should be "3"
-        And data[square] should be "1"
         And data[1][square] should be "1"
         And data[2][square] should be "4"
         And data[3][square] should be "9"
-        And data[cube] should be "1"
         And data[1][cube] should be "1"
         And data[2][cube] should be "8"
         And data[3][cube] should be "27"
@@ -71,11 +68,9 @@ We specify the `@DataTable` tag on the StepDef with the `horizontal` attribute s
   Scenario: each row contains a number in decimal and binary form
       Given name[1] should be "decimal"
         And name[2] should be "binary"
-        And data[decimal] should be "1"
         And data[1][decimal] should be "1"
         And data[2][decimal] should be "2"
         And data[3][decimal] should be "3"
-        And data[binary] should be "1"
         And data[1][binary] should be "1"
         And data[2][binary] should be "10"
         And data[3][binary] should be "11"
@@ -111,15 +106,12 @@ We specify the `@DataTable` tag on the StepDef with the `header` attribute set t
       Given name[1] should be "number"
         And name[2] should be "square"
         And name[3] should be "cube"
-        And data[number] should be "1"
         And data[1][number] should be "1"
         And data[2][number] should be "2"
         And data[3][number] should be "3"
-        And data[square] should be "1"
         And data[1][square] should be "1"
         And data[2][square] should be "4"
         And data[3][square] should be "9"
-        And data[cube] should be "1"
         And data[1][cube] should be "1"
         And data[2][cube] should be "8"
         And data[3][cube] should be "27"
@@ -151,11 +143,9 @@ We specify the `@DataTable` tag on the StepDef with the `vertical` attribute set
   Scenario: each column contains a number in decimal and binary form
       Given name[1] should be "decimal"
         And name[2] should be "binary"
-        And data[decimal] should be "4"
         And data[1][decimal] should be "4"
         And data[2][decimal] should be "5"
         And data[3][decimal] should be "6"
-        And data[binary] should be "100"
         And data[1][binary] should be "100"
         And data[2][binary] should be "101"
         And data[3][binary] should be "110"
@@ -224,9 +214,9 @@ We specify the `@DataTable` tag on the StepDef with the `type` attribute set to 
 
 ### Compact
 
-<img width="638" alt="tables-compact" src="https://user-images.githubusercontent.com/1369994/27796966-39595bc4-604f-11e7-92db-7700eaa40633.png">
+<img width="642" alt="compact" src="https://user-images.githubusercontent.com/1369994/27995147-d3ad05a6-650c-11e7-940f-cd6a2c858818.png">
 
 ### Expanded
 
-<img width="642" alt="tables-expanded" src="https://user-images.githubusercontent.com/1369994/27839812-a386bb8e-6137-11e7-9a1b-1a19e87e75c9.png">
+<img width="659" alt="expanded" src="https://user-images.githubusercontent.com/1369994/27995148-dabaf628-650c-11e7-9c15-e313eeb084fb.png">
 

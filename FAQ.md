@@ -242,4 +242,6 @@ Yes, see [SQL data bindings](https://github.com/gwen-interpreter/gwen/wiki/SQL-D
 Yes, see [Gwen Gets Scenario Outlines](https://gweninterpreter.wordpress.com/2017/03/13/gwen-gets-scenario-outlines/)
 
 ### Are data tables supported?
-Yes, see [Data Tables](Data-Tables)
+Yes, see:
+- [Data Tables](Data-Tables)
+- [Using Data Tables](https://gweninterpreter.wordpress.com/2017/07/10/gwen-automation-with-data-tables/)

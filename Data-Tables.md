@@ -2,6 +2,9 @@
 
 Data Tables
 ===========
+
+> See also: [Our blog entry on data tables](https://gweninterpreter.wordpress.com/2017/07/10/gwen-automation-with-data-tables/)
+
 If a step contains a data table, then a `@StepDef` scenario must be declared for it and be annotated with a `@DataTable` tag to make the contained data accessible as shown in the examples below.
 
 # Horizontal Data Tables

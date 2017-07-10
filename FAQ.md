@@ -244,4 +244,4 @@ Yes, see [Gwen Gets Scenario Outlines](https://gweninterpreter.wordpress.com/201
 ### Are data tables supported?
 Yes, see:
 - [Data Tables](Data-Tables)
-- [Using Data Tables](https://gweninterpreter.wordpress.com/2017/07/10/gwen-automation-with-data-tables/)
+- [Blog entry on Data Tables](https://gweninterpreter.wordpress.com/2017/07/10/gwen-automation-with-data-tables/)

@@ -21,8 +21,12 @@ For interpolation purposes, a named value can be any one of the following:
   - A property in a properties file passed to Gwen through the `-p` or `--properties` [launch option](Command-Line-Interface#launch-options)
 - A bound attribute
   - An attribute bound in the local, global, or current [data scope](Evaluation-Engines#data-scopes)
-  - For example, the `my ???` attributes in the samples below are all bound attributes
+ 
+## Examples
 
+In the examples below..
+- `my.property` is a property setting
+- `my mechanism` is an attribute assigned to a literal
 
 ### Interpolation by Substitution
 

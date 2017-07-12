@@ -25,7 +25,7 @@ For interpolation purposes, a named value can be any one of the following:
 ## Examples
 
 In the examples below..
-- `my.property` is a property setting
+- `my.property` is a property
 - `my mechanism` is an attribute assigned to a literal
 
 ### Interpolation by Substitution

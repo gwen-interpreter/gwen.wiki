@@ -46,6 +46,9 @@ env [switch] ["filter"]
       -f : to list all attributes in the feature (global) scope
     filter : literal string or regex filter expression
 
+:paste|paste
+   Enters paste mode (for evaluating multiline steps)
+
 history
   Lists all previously entered commands
 
@@ -60,8 +63,65 @@ Given|When|Then|And|But <step>
 exit|quit|bye
   Closes the REPL session and exits
 
+ctrl-D
+   If in past mode: exits paste mode and interprets provided steps
+   Otherwise: Closes REPL session and exits
+
 <tab>
   Press tab key at any time for tab completion
+```
+
+### Paste Mode
+
+The REPL console evaluates a steps when you type them in and press enter. This works well for single-line steps, but what about multi-line steps that contain [Data Tables](Data-Tables) or [Doc Strings](Doc-Strings) like this one for example?
+
+```
+Given I have the following active items
+      | Walk the dog |
+      | Get the milk |
+      | Feed the cat |
+```
+
+If you type the above into the REPL, you will find that the first line will evaluate (and fail) as soon as you press the Enter key before giving you a chance to start typing in the second line. To address this, we have introduced a 'paste' mode. 
+
+To use paste mode, type ':paste' into the REPL prompt. The following will appear..
+
+```
+gwen> :paste
+
+REPL Console (paste mode)
+
+Enter or paste steps and press ctrl-D to evaluate..
+
+```
+
+Enter or paste multiple lines containing the step (or many steps) you wish to evaluate..
+
+```
+Given I have the following active items
+      | Walk the dog |
+      | Get the milk |
+      | Feed the cat |
+
+```
+
+On an empty line at the end, press `cntl-D`. The REPL will evaluate everything you entered and return to the standard prompt.
+
+```
+Exiting paste mode, interpreting now..
+
+gwen> Given I have the following active items
+            | Walk the dog |
+            | Get the milk |
+            | Feed the cat |
+
+INFO - Evaluating Step: Given I have the following active items
+...
+REPL Console
+
+Enter steps to evaluate or type exit to quit..
+
+gwen>
 ```
 
 ### Tab Completion

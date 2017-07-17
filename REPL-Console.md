@@ -71,6 +71,10 @@ ctrl-D
   Press tab key at any time for tab completion
 ```
 
+### Tab Completion
+
+You can press the `tab` key at any time to see all the available commands and the supported DSL in your [installed engine](Evaluation-Engines#available-engines). Tab completion is also available on any custom [`@StepDef`s](Meta-Features#composable-step-definitions) that you may have loaded. Use the `tab` key to narrow down and auto complete as you type.
+
 ### Paste Mode
 
 The REPL console evaluates a steps when you type them in and press enter. This works well for single-line steps, but what about multi-line steps that contain [Data Tables](Data-Tables) or [Doc Strings](Doc-Strings) like this one for example?
@@ -123,7 +127,3 @@ Enter steps to evaluate or type exit to quit..
 
 gwen>
 ```
-
-### Tab Completion
-
-You can press the `tab` key at any time to see all the available commands and the supported DSL in your [installed engine](Evaluation-Engines#available-engines). Tab completion is also available on any custom [`@StepDef`s](Meta-Features#composable-step-definitions) that you may have loaded. Use the `tab` key to narrow down and auto complete as you type.

@@ -77,7 +77,7 @@ You can press the `tab` key at any time to see all the available commands and th
 
 ### Paste Mode
 
-The REPL console evaluates a steps when you type them in and press enter. This works well for single-line steps, but what about multi-line steps that contain [Data Tables](Data-Tables) or [Doc Strings](Doc-Strings) like this one for example?
+The REPL console evaluates steps as you type them in and press enter. This works well for single-line steps, but what about multi-line steps that contain [Data Tables](Data-Tables) or [Doc Strings](Doc-Strings) like this one for example?
 
 ```
 Given I have the following active items

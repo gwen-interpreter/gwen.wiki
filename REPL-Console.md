@@ -88,7 +88,7 @@ Given I have the following active items
 
 If you type the above into the REPL, you will find that the first line will evaluate (and fail) as soon as you press the Enter key before giving you a chance to start typing in the second line. To address this, we have introduced a 'paste' mode. 
 
-To use paste mode, type ':paste' into the REPL prompt. The following will appear..
+To use paste mode, just type `:paste` into the REPL prompt. The following will appear..
 
 ```
 gwen> :paste

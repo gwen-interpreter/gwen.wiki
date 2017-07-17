@@ -34,6 +34,7 @@ Gwen FAQ
 - [Can I access and work with database data?](#can-i-access-and-work-with-database-data)
 - [Are scenario outlines supported?](#are-scenario-outlines-supported)
 - [Are data tables supported?](#are-data-tables-supported)
+- [Can I use Doc Strings?](#can-i-use-doc-strings)
 
 > See also:
 - The [Gwen-Web FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
@@ -245,3 +246,6 @@ Yes, see [Gwen Gets Scenario Outlines](https://gweninterpreter.wordpress.com/201
 Yes, see:
 - [Data Tables](Data-Tables)
 - [Blog entry on Data Tables](https://gweninterpreter.wordpress.com/2017/07/10/gwen-automation-with-data-tables/)
+
+### Can i use Doc Strings?
+Yes, see [Doc Strings](Doc-Strings)

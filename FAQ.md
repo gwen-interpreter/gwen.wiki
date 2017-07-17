@@ -247,5 +247,5 @@ Yes, see:
 - [Data Tables](Data-Tables)
 - [Blog entry on Data Tables](https://gweninterpreter.wordpress.com/2017/07/10/gwen-automation-with-data-tables/)
 
-### Can i use Doc Strings?
+### Can I use Doc Strings?
 Yes, see [Doc Strings](Doc-Strings)

@@ -99,7 +99,7 @@ Enter or paste steps and press ctrl-D to evaluate..
 
 ```
 
-Enter or paste multiple lines containing the step (or many steps) you wish to evaluate..
+Enter or paste multiple lines containing the step (or steps) you wish to evaluate..
 
 ```
 Given I have the following active items
@@ -127,3 +127,5 @@ Enter steps to evaluate or type exit to quit..
 
 gwen>
 ```
+
+You can exit the paste mode at any time by pressing `cntl-D` on the last empty line. If you never entered or pasted any steps, then nothing will execute. But if you did they will.

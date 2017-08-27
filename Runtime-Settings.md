@@ -15,7 +15,7 @@ Once a setting has been set by one of the above, it cannot be overridden.
 
 ### Supported Settings
 
-The following settings are common to all [engines](Evaluation-Engines#available-engines) (See also: [web engine settings](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings)):
+The following settings are common to all [gwen engines](Evaluation-Engines#available-engines) (See also: [gwen-web settings](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings)):
 
 | `gwen.feature.failfast` |
 | :--- |

@@ -13,7 +13,7 @@ Gwen provides several settings that you can configure to control certain runtime
 
 Once a setting has been set by one of the above, it cannot be overridden.
 
-### Supported Settings
+### Gwen Settings
 
 > For web engine settings see: [gwen-web settings](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwen-web-settings)
 

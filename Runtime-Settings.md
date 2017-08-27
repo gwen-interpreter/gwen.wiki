@@ -17,25 +17,25 @@ Once a setting has been set by one of the above, it cannot be overridden.
 
 The following settings are common to all [engines](Evaluation-Engines#available-engines):
 
-| `gwen.feature.failfast` | |
-| :--- | :--- |
-| Enables or disables fail fast mode at the feature level. If enabled, will fail a feature as soon as the first scenario in that feature fails before resuming with the next feature (if provided). | `true` to enable, `false` to disable. Default value is `true` |
+| `gwen.feature.failfast` |
+| :--- |
+| Enables or disables fail fast mode at the feature level. If enabled, will fail a feature as soon as the first scenario in that feature fails before resuming with the next feature (if provided). <br/> - `true` to enable <br/> - `false` to disable <br/> - Default value is `true` |
 
-| `gwen.feature.failfast` | |
-| :--- | :--- |
-| Enables or disables fail fast mode at the feature level. If enabled, will fail a feature as soon as the first scenario in that feature fails before resuming with the next feature (if provided). | `true` to enable, `false` to disable. Default value is `true` |
+| `gwen.feature.failfast` |
+| :--- |
+| Enables or disables fail fast mode at the feature level. If enabled, will fail a feature as soon as the first scenario in that feature fails before resuming with the next feature (if provided). <br/> - `true` to enable <br/> - `false` to disable <br/> - Default value is `true` |
 
-| `gwen.feature.failfast.exit` | |
-| :--- | :--- |
-| If enabled, will exit execution as soon as any step in a feature fails. | `true` to enable, `false` to disable. Default value is `false` |
+| `gwen.feature.failfast.exit` |
+| :--- |
+| If enabled, will exit execution as soon as any step in a feature fails. <br/> - `true` to enable <br/> - `false` to disable <br/> - Default value is `false` |
 
-| `gwen.report.overwrite` | |
-| :--- | :--- |
-| Overwrites any previously generated [report](Evaluation-Reports) if enabled or creates a timestamped backup otherwise. | `true` to overwrite. `false` to create backup. Default value is `false` |
+| `gwen.report.overwrite` |
+| :--- |
+| Overwrites any previously generated [report](Evaluation-Reports) if enabled or creates a timestamped backup otherwise. <br/> - `true` to overwrite <br/> - `false` to create backup <br/> - Default value is `false` |
 
-| `gwen.report.slideshow.framespersecond` | |
-| :--- | :--- |
-| The default number of frames per second (speed) to select in the generated report slideshow. This setting is only applicable to engines that can take screenshots (like the [Gwen-web](https://github.com/gwen-interpreter/gwen-web/wiki) engine for example) because slideshows cannot be generated without them. | Default value is `1` |
+| `gwen.report.slideshow.framespersecond` |
+| :--- |
+| The default number of frames per second (speed) to select in the generated report slideshow. This setting is only applicable to engines that can take screenshots (like the [Gwen-web](https://github.com/gwen-interpreter/gwen-web/wiki) engine for example) because slideshows cannot be generated without them. <br/> - Default value is `1` |
 
 | `log4j.configuration` |
 | :--- |
@@ -45,9 +45,9 @@ The following settings are common to all [engines](Evaluation-Engines#available-
 | :--- |
 | Sets the ramp up interval (in seconds) for staggered parallel execution. This setting is only applicable for parallel execution mode. If it is not set or is set to zero, then no staggering will occur (as per default behavior). |
 
-| `gwen.report.suppress.meta` | |
-| :--- | :--- |
-| Controls whether or not meta reports should be generated with HTML reports. If you have a lot of meta, suppressing the meta reports can save a lot of disk space. Enabling this setting does not suppress the hyperlinked stepdefs in feature reports (they will always be rendered). | `true` to suppress meta reports. `false` to enable meta reports. Default value is `false` |
+| `gwen.report.suppress.meta` |
+| :--- |
+| Controls whether or not meta reports should be generated with HTML reports. If you have a lot of meta, suppressing the meta reports can save a lot of disk space. Enabling this setting does not suppress the hyperlinked stepdefs in feature reports (they will always be rendered). <br/> - `true` to suppress meta reports <br/> - `false` to enable meta reports <br/> - Default value is `false` |
 
 ### Environment Variables
 

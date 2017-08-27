@@ -19,63 +19,65 @@ Once a setting has been set by one of the above, it cannot be overridden.
 
 The following settings are common to all [gwen engines](Evaluation-Engines#available-engines):
 
+---
 ##### `gwen.feature.failfast`
 - Enables or disables fail fast mode at the feature level. If enabled, will fail a feature as soon as the first scenario in that feature fails before resuming with the next feature (if provided).
   - `true` to enable (default)
   - `false` to disable
-
+---
 ##### `gwen.feature.failfast.exit`
 - If enabled, will exit execution as soon as any feature step fails.
   - `true` to enable
   - `false` to disable (default)
-
+---
 ##### `gwen.report.slideshow.framespersecond`
 - The default number of frames per second (speed) in generated slideshow
   - default is `1`
-
+---
 ##### `gwen.report.overwrite`
 - Overwrites any previously generated report if enabled or creates a timestamped backup otherwise
   - `true` to overwrite (default)
   - `false` to create backup
-
+---
 ##### `log4j.configuration`
 - URL to log4j configuration file
   - Example: `file:/path-to-log4j-config-file`
   - If not specified, then the log4j.properties bundled in the binary is used (default)
-
+---
 ##### `gwen.rampup.interval.seconds`
 - Sets the ramp up interval (in seconds) for staggered parallel execution (supported for parallel execution mode only).
   - If it is not set or is set to zero, then no staggering will occur (default). 
   - See also: Add ramp up interval for [staggered parallel execution](https://github.com/gwen-interpreter/gwen/wiki/FAQ#can-i-set-a-ramp-up-interval-for-staggered-parallel-execution)
-
+---
 ##### `gwen.report.suppress.meta`
 - Controls whether or not meta reports should be suppressed when generating HTML reports.
   - `true` to suppress meta reporting
   - `false` enable it (default)
-
+---
 ##### `gwen.auto.discover.meta`
 - Controls whether or not to enable or disable automatic discovery of meta files. Disabling this will prevent Gwen from automatically discovering and loading meta files in the path of an executing feature, forcing the user to control explicitly through the `-m/--meta` command line option which meta files to load.
   - `true` to enable (default)
   - `false` to disable 
-
+---
 ##### `gwen.auto.discover.data.csv`
 - Controls whether or not to enable or disable automatic discovery of CSV data files. Disabling this will prevent Gwen from automatically discovering and loading CSV files in the path of an executing feature, forcing the user to control explicitly through the `-i/--import` command line option which CSV files to load.
 - `true` to enable (default)
 - `false` to disable 
+---
 
 ### Environment Variables
 
 In addition to the above settings, Gwen also supports the following environment variables:
 
+---
 ##### `JAVA_HOME`
 - By default, Gwen will run on the [Java](FAQ#what-version-of-java-do-i-need) version that is set on the system `PATH` of your environment. If you want to leave that as the default on your system and run Gwen on a different version of Java, then you can set the `JAVA_HOME` environment variable to point to that version. Note that if you set this variable, it must point to the root Java installation directory and not the `bin` directory that resides in it.
-
+---
 ##### `JAVA_OPTS`
 - Use this to set the default Java options for every Gwen invocation.
-
+---
 ##### `GWEN_CLASSPATH`
 - Use this to add external Java libraries (JARs) to the Gwen classpath.  For example, if you are using [SQL data bindings](SQL-Data-Bindings), then you will need to include the JDBC driver JAR for your database in this variable. Multiple entires can be separated using the standard classpath delimiter for your platform (`;` for Windows, `:` for Unix).
-
 ---
 
 The settings and system variables described in this page are common to all Gwen [engine](Evaluation-Engines#available-engines) implementations.  Each engine can also provide its own additional settings and variables.

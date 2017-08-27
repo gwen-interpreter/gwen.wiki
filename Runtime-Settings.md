@@ -15,39 +15,51 @@ Once a setting has been set by one of the above, it cannot be overridden.
 
 ### Supported Settings
 
-The following settings are common to all [gwen engines](Evaluation-Engines#available-engines) (See also: [gwen-web settings](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings)):
+The following settings are common to all [gwen engines](Evaluation-Engines#available-engines) (See also: [gwen-web settings](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwen-web-settings)):
 
-| `gwen.feature.failfast` |
-| :--- |
-| Enables or disables fail fast mode at the feature level. If enabled, will fail a feature as soon as the first scenario in that feature fails before resuming with the next feature (if provided). <br/> - `true` to enable <br/> - `false` to disable <br/> - Default value is `true` |
+##### `gwen.feature.failfast`
+- Enables or disables fail fast mode at the feature level. If enabled, will fail a feature as soon as the first scenario in that feature fails before resuming with the next feature (if provided).
+  - `true` to enable (default)
+  - `false` to disable
 
-| `gwen.feature.failfast` |
-| :--- |
-| Enables or disables fail fast mode at the feature level. If enabled, will fail a feature as soon as the first scenario in that feature fails before resuming with the next feature (if provided). <br/> - `true` to enable <br/> - `false` to disable <br/> - Default value is `true` |
+##### `gwen.feature.failfast.exit`
+- If enabled, will exit execution as soon as any feature step fails.
+  - `true` to enable
+  - `false` to disable (default)
 
-| `gwen.feature.failfast.exit` |
-| :--- |
-| If enabled, will exit execution as soon as any step in a feature fails. <br/> - `true` to enable <br/> - `false` to disable <br/> - Default value is `false` |
+##### `gwen.report.slideshow.framespersecond`
+- The default number of frames per second (speed) in generated slideshow
+  - default is `1`
 
-| `gwen.report.overwrite` |
-| :--- |
-| Overwrites any previously generated [report](Evaluation-Reports) if enabled or creates a timestamped backup otherwise. <br/> - `true` to overwrite <br/> - `false` to create backup <br/> - Default value is `false` |
+##### `gwen.report.overwrite`
+- Overwrites any previously generated report if enabled or creates a timestamped backup otherwise
+  - `true` to overwrite (default)
+  - `false` to create backup
 
-| `gwen.report.slideshow.framespersecond` |
-| :--- |
-| The default number of frames per second (speed) to select in the generated report slideshow. This setting is only applicable to engines that can take screenshots (like the [Gwen-web](https://github.com/gwen-interpreter/gwen-web/wiki) engine for example) because slideshows cannot be generated without them. <br/> - Default value is `1` |
+##### `log4j.configuration`
+- URL to log4j configuration file
+  - Example: `file:/path-to-log4j-config-file`
+  - If not specified, then the log4j.properties bundled in the binary is used (default)
 
-| `log4j.configuration` |
-| :--- |
-| See: [How do I configure logging](FAQ#how-do-i-configure-logging) |
+##### `gwen.rampup.interval.seconds`
+- Sets the ramp up interval (in seconds) for staggered parallel execution (supported for parallel execution mode only).
+  - If it is not set or is set to zero, then no staggering will occur (default). 
+  - See also: Add ramp up interval for [staggered parallel execution](https://github.com/gwen-interpreter/gwen/wiki/FAQ#can-i-set-a-ramp-up-interval-for-staggered-parallel-execution)
 
-| `gwen.rampup.interval.seconds` |
-| :--- |
-| Sets the ramp up interval (in seconds) for staggered parallel execution. This setting is only applicable for parallel execution mode. If it is not set or is set to zero, then no staggering will occur (as per default behavior). |
+##### `gwen.report.suppress.meta`
+- Controls whether or not meta reports should be suppressed when generating HTML reports.
+  - `true` to suppress meta reporting
+  - `false` enable it (default)
 
-| `gwen.report.suppress.meta` |
-| :--- |
-| Controls whether or not meta reports should be generated with HTML reports. If you have a lot of meta, suppressing the meta reports can save a lot of disk space. Enabling this setting does not suppress the hyperlinked stepdefs in feature reports (they will always be rendered). <br/> - `true` to suppress meta reports <br/> - `false` to enable meta reports <br/> - Default value is `false` |
+##### `gwen.auto.discover.meta`
+- Controls whether or not to enable or disable automatic discovery of meta files. Disabling this will prevent Gwen from automatically discovering and loading meta files in the path of an executing feature, forcing the user to control explicitly through the `-m/--meta` command line option which meta files to load.
+  - `true` to enable (default)
+  - `false` to disable 
+
+##### `gwen.auto.discover.data.csv`
+- Controls whether or not to enable or disable automatic discovery of CSV data files. Disabling this will prevent Gwen from automatically discovering and loading CSV files in the path of an executing feature, forcing the user to control explicitly through the `-i/--import` command line option which CSV files to load.
+- `true` to enable (default)
+- `false` to disable 
 
 ### Environment Variables
 

@@ -61,8 +61,8 @@ The following settings are common to all [gwen engines](Evaluation-Engines#avail
 ---
 ##### `gwen.auto.discover.data.csv`
 - Controls whether or not to enable or disable automatic discovery of CSV data files. Disabling this will prevent Gwen from automatically discovering and loading CSV files in the path of an executing feature, forcing the user to control explicitly through the `-i/--import` command line option which CSV files to load.
-- `true` to enable (default)
-- `false` to disable 
+  - `true` to enable (default)
+  - `false` to disable 
 ---
 
 ### Environment Variables

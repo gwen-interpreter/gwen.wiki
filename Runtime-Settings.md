@@ -15,7 +15,7 @@ Once a setting has been set by one of the above, it cannot be overridden.
 
 ### Supported Settings
 
-The following settings are common to all [gwen engines](Evaluation-Engines#available-engines) (See also: [gwen-web settings](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwen-web-settings)):
+The following settings are common to all [gwen engines](Evaluation-Engines#available-engines) (For web engine settings, see: [gwen-web settings](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwen-web-settings)):
 
 ##### `gwen.feature.failfast`
 - Enables or disables fail fast mode at the feature level. If enabled, will fail a feature as soon as the first scenario in that feature fails before resuming with the next feature (if provided).

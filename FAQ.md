@@ -35,6 +35,7 @@ Gwen FAQ
 - [Are scenario outlines supported?](#are-scenario-outlines-supported)
 - [Are data tables supported?](#are-data-tables-supported)
 - [Can I use Doc Strings?](#can-i-use-doc-strings)
+- [Can I pass parameters to StepDefs](#can-i-pass-parameters-to-stepdefs)
 
 > See also:
 - The [Gwen-Web FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
@@ -249,3 +250,6 @@ Yes, see:
 
 ### Can I use Doc Strings?
 Yes, see [Doc Strings](Doc-Strings)
+
+### Can I pass parameters to StepDefs?
+Yes, see [StepDefs with parameters](https://github.com/gwen-interpreter/gwen/wiki/Meta-Features#stepdefs-with-parameters)

@@ -95,7 +95,7 @@ Scenario: submit user details
      Then the alert msg should be "User ${my first name} saved"
 ```
 
-> The current CSV record number (starting at 1) is implicitly available as `data record number` and can be accessed by reference or [interpolation](https://github.com/gwen-interpreter/gwen/wiki/String-Interpolation).
+> The current CSV record number (starting at 1) is available as an implicit attribute named `data record number` and can be accessed by reference or [interpolation](https://github.com/gwen-interpreter/gwen/wiki/String-Interpolation).
 
 You can now execute this feature for all users in the CSV file by issuing the following Gwen command.  Gwen will auto discover the CSV file if it is in the same directory or somewhere in the path of the feature file.
 

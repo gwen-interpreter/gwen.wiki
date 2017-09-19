@@ -47,6 +47,7 @@ Key Features
 - [User settings](wiki/User-Settings)
 - [String interpolation](wiki/String-Interpolation)
 - [SQL data bindings](wiki/SQL-Data-Bindings)
+- [Implicit attributes](wiki/Implicit-Attributes)
 
 Links and Resources
 -------------------

@@ -44,6 +44,8 @@ The following example configures a MySQL database connection, adds the MySQL JDB
     - `Given my email is defined by sql "select email from subscribers where name='gweninterpreter'" in the feedback database`
     - `Then my email should be "gweninterpreter@gmail.com"`
 
+## SQL Update Operations
+
 As of [2.10.0](https://github.com/gwen-interpreter/gwen/releases/tag/v2.10.0), SQL inserts, updates, and deletes are supported through the following DSL:
 - [`I update the <dbName> database by sql "<updateSmt>"`](https://github.com/gwen-interpreter/gwen-web/wiki/Supported-DSL#i-update-the-dbname-database-by-sql-updatesmt)
 ---

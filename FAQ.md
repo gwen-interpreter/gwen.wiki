@@ -43,11 +43,11 @@ Gwen FAQ
 
 ### What is Gwen?
 
-[Gwen](https://github.com/gwen-interpreter/gwen/wiki) is an interpreter that accepts plain text [features](https://github.com/cucumber/cucumber/wiki/Feature-Introduction) as input and produces automation instructions as output.
+[Gwen](https://github.com/gwen-interpreter/gwen/wiki) is a [behavior driven automation](https://gweninterpreter.wordpress.com/2018/02/08/gwen-for-behavior-driven-automation-bda/) tool. It is a [Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin) interpreter that accepts behavioral specifications as input and produces automation instructions as output.
 
 ### What does Gwen do?
 
-Gwen automates things like [the web](https://github.com/gwen-interpreter/gwen-web/wiki/Why-Gwen-Web) and [more](Evaluation-Engines#many-other-engines-can-be-built).
+Gwen automates things like repetitive [web interactions](https://github.com/gwen-interpreter/gwen-web/wiki/Why-Gwen-Web), robotic processes and [more](Evaluation-Engines#many-other-engines-can-be-built).
 
 ### What is an evaluation engine?
 

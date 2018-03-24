@@ -48,6 +48,8 @@ Key Features
 - [String interpolation](wiki/String-Interpolation)
 - [SQL data bindings](wiki/SQL-Data-Bindings)
 - [Implicit attributes](wiki/Implicit-Attributes)
+- [Workspaces](https://gweninterpreter.wordpress.com/2017/12/18/gwen-workspaces/)
+- [Template matching](wiki/Template-Matching)
 
 Links and Resources
 -------------------

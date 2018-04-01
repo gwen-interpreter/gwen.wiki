@@ -24,6 +24,8 @@ project.
 
 ### Install the Scala IDE and sbt build tool
 
+> Todo: Update instructions for IntelliJ (instead of Scala IDE)
+
 - Download and install the [Scala IDE](http://scala-ide.org/) for Scala 2.11.x
 - Download and install the latest [sbt](http://www.scala-sbt.org/) version 
 

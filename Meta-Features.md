@@ -4,6 +4,11 @@ Meta Features
 
 In addition to standard Gherkin features, Gwen also supports and introduces meta features. These are also defined in Gherkin and can provide powerful capabilities for eliminating redundancy. They also provide a clean separation  between evaluation and configuration. Meta features are loaded into the interpreter on startup and can be used to initialise and configure the environment context for engines at load time.
 
+See also:
+- [Gwen Meta = Gherkin Automation Bindings
+](https://gweninterpreter.wordpress.com/2018/02/11/gwen-meta-gherkin-automation-bindings/)
+- [Automation by Meta](https://gweninterpreter.wordpress.com/2015/01/12/automation-by-meta/)
+
 Composable Step Definitions
 ---------------------------
 

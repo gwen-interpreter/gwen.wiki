@@ -52,7 +52,7 @@ Gwen FAQ
 Gwen automates things like repetitive [web interactions](https://github.com/gwen-interpreter/gwen-web/wiki/Why-Gwen-Web), robotic processes and [more](Evaluation-Engines#many-other-engines-can-be-built).
 
 ### Is Gwen codeless?
-Gwen is mostly codeless but it does however allow you to craft and execute JavaScript for those unique and special cases that entirely codeless solutions miss and don't cater for. And there are always such cases in automation.
+Gwen is mostly codeless but it does however allow you to craft and execute JavaScript for those unique and special cases that fully codeless solutions miss and don't cater for. And there are always such cases in automation.
 
 ### What is an evaluation engine?
 

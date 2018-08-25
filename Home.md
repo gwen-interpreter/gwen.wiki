@@ -50,6 +50,7 @@ Key Features
 - [Implicit attributes](wiki/Implicit-Attributes)
 - [Workspaces](https://gweninterpreter.wordpress.com/2017/12/18/gwen-workspaces/)
 - [Template matching](wiki/Template-Matching)
+- [Synchronized StepDef execution](wiki/Synchronized-StepDefs)
 
 Links and Resources
 -------------------

@@ -97,6 +97,9 @@ With the above file structure, Gwen will find the feature and auto discover the 
 gwen top-dir
 ```
 
+See also:
+- [Synchronized StepDef execution](https://github.com/gwen-interpreter/gwen/wiki/Synchronized-StepDefs)
+
 ### Meta Imports
 
 You can also explicitly import meta files into your feature files.  This is useful for cases where you have many meta files and it is not practical to load all of them for every feature file. It is also useful for cases where the auto-meta-discovery and `-m` command line mechanisms are insufficient for controlling exactly what meta you want to load. 

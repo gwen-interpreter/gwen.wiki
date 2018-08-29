@@ -12,3 +12,5 @@ Scenario: I run in a single feature thread
      When step 2
      Then step 3
 ```
+
+The `@Synchronized` annotation is ignored when features are executed in serial (non parallel) mode.

@@ -3,7 +3,7 @@
 Doc Strings
 =========
 
-Every step in the Gwen DSL that includes a string literal parameter surrounded by quotes at the end of the step expression can now accept a [Doc String](https://cucumber.io/docs/reference#doc-strings) value.
+Every step in the Gwen DSL that includes a string literal parameter surrounded by quotes at the end of the step expression can now accept a [Doc String](https://docs.cucumber.io/gherkin/reference/#doc-strings) value.
 
 This is handy when you want to specify a multiline string literal as the last parameter to a step.
 

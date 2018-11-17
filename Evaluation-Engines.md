@@ -2,7 +2,7 @@
 Evaluation Engines
 ==================
 
-Gwen delegates all processing to evaluation engines that map Gherkin [steps](https://github.com/cucumber/cucumber/wiki/Given-When-Then) to operations that interact with target systems. Automation is achieved by:  
+Gwen delegates all processing to evaluation engines that map Gherkin [steps](https://docs.cucumber.io/gherkin/reference/#steps) to operations that interact with target systems. Automation is achieved by:  
 
 - Creating conditions (_Givens_)
 - Performing actions (_Whens_)

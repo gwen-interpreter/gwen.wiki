@@ -64,6 +64,15 @@ The following settings are common to all [gwen engines](Evaluation-Engines#avail
   - `true` to enable (default)
   - `false` to disable 
 ---
+#### *Since v2.18.0*
+---
+##### `gwen.assertions.soft`
+- Determines whether or not failed assertions are treated as warnings that permit normal execution to continue instead of errors which otherwise halt normal execution.
+
+  - `true` to enable
+  - `false` to disable (default)
+---
+
 
 ### Environment Variables
 

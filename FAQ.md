@@ -264,4 +264,4 @@ Yes, see [StepDefs with parameters](https://github.com/gwen-interpreter/gwen/wik
 Yes, see [Template Matching](https://github.com/gwen-interpreter/gwen/wiki/Template-Matching)
 
 ### Are soft assertions supported?
-Yes, see [Assertion Modes)(https://github.com/gwen-interpreter/gwen/wiki/AssertionModes)
+Yes, see [Assertion Modes](https://github.com/gwen-interpreter/gwen/wiki/AssertionModes)

@@ -36,8 +36,9 @@ Gwen FAQ
 - [Are scenario outlines supported?](#are-scenario-outlines-supported)
 - [Are data tables supported?](#are-data-tables-supported)
 - [Can I use Doc Strings?](#can-i-use-doc-strings)
-- [Can I pass parameters to StepDefs](#can-i-pass-parameters-to-stepdefs)
-- [Can I compare or match content using templates](#can-i-compare-or-match-content-using-templates)
+- [Can I pass parameters to StepDefs?](#can-i-pass-parameters-to-stepdefs)
+- [Can I compare or match content using templates?](#can-i-compare-or-match-content-using-templates)
+- [Are soft assertions supported?](#are-soft-assertions-supported)
 
 > See also:
 - The [Gwen-Web FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
@@ -259,5 +260,8 @@ Yes, see [Doc Strings](Doc-Strings)
 ### Can I pass parameters to StepDefs?
 Yes, see [StepDefs with parameters](https://github.com/gwen-interpreter/gwen/wiki/Meta-Features#stepdefs-with-parameters)
 
-### Can I compare or match content using templates]
+### Can I compare or match content using templates?
 Yes, see [Template Matching](https://github.com/gwen-interpreter/gwen/wiki/Template-Matching)
+
+### Are soft assertions supported?
+Yes, see [Assertion Modes)(https://github.com/gwen-interpreter/gwen/wiki/AssertionModes)

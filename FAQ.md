@@ -3,6 +3,7 @@ Gwen FAQ
 ========
 
 - [What is Gwen?](#what-is-gwen)
+- [Can I get support?](#can-i-get-support)
 - [What does Gwen do?](#what-does-gwen-do)
 - [Is Gwen codeless?](#is-gwen-codeless)
 - [What is an evaluation engine?](#what-is-an-evaluation-engine)
@@ -39,7 +40,6 @@ Gwen FAQ
 - [Can I pass parameters to StepDefs?](#can-i-pass-parameters-to-stepdefs)
 - [Can I compare or match content using templates?](#can-i-compare-or-match-content-using-templates)
 - [Are soft assertions supported?](#are-soft-assertions-supported)
-- [Can I get support?](#can-i-get-support)
 
 > See also:
 - The [Gwen-Web FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
@@ -48,6 +48,9 @@ Gwen FAQ
 ### What is Gwen?
 
 [Gwen](https://github.com/gwen-interpreter/gwen/wiki) is a [behavior driven automation](https://gweninterpreter.wordpress.com/2018/02/08/gwen-for-behavior-driven-automation-bda/) tool. It is a [Gherkin](https://docs.cucumber.io/gherkin/reference/) interpreter that accepts behavioral specifications as input and produces automation instructions as output.
+
+### Can I get support?
+Join our [Gwen user network](https://www.gwenify.com/) to get access to news, release broadcasts, tips, discussions and support from the Gwen maintainers.
 
 ### What does Gwen do?
 
@@ -266,6 +269,3 @@ Yes, see [Template Matching](https://github.com/gwen-interpreter/gwen/wiki/Templ
 
 ### Are soft assertions supported?
 Yes, see [Assertion Modes](https://github.com/gwen-interpreter/gwen/wiki/Assertion-Modes)
-
-### Can I get support?
-Join our [Gwen user network](https://www.gwenify.com/) to get access to news, release broadcasts, tips, discussions and support from the Gwen maintainers.

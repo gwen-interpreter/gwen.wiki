@@ -4,11 +4,6 @@ Gwen FAQ
 
 - [What is Gwen?](#what-is-gwen)
 - [Can I get support?](#can-i-get-support)
-- [What does Gwen do?](#what-does-gwen-do)
-- [Is Gwen codeless?](#is-gwen-codeless)
-- [What is an evaluation engine?](#what-is-an-evaluation-engine)
-- [What engines are available?](#what-engines-are-available)
-- [How do I develop a new engine?](#how-do-i-develop-a-new-engine)
 - [Why would I use Gwen over other tools?](#why-would-i-use-gwen-over-other-tools)
 - [What version of Java do I need?](#what-version-of-java-do-i-need)
 - [Does Gwen have a GUI interface?](#does-gwen-have-a-gui-interface)
@@ -51,25 +46,6 @@ Gwen FAQ
 
 ### Can I get support?
 Join our [Gwen user network](https://www.gwenify.com/) to get access to news, release broadcasts, tips, discussions and support from the Gwen maintainers.
-
-### What does Gwen do?
-
-Gwen automates things like repetitive [web interactions](https://github.com/gwen-interpreter/gwen-web/wiki/Why-Gwen-Web), robotic processes and [more](Evaluation-Engines#many-other-engines-can-be-built).
-
-### Is Gwen codeless?
-Gwen is mostly codeless but it does however allow you to craft and execute JavaScript for those unique and special cases that fully codeless solutions miss and don't cater for. And there are always such cases in automation.
-
-### What is an evaluation engine?
-
-An [evaluation engine](Evaluation-Engines) defines the DSL used to execute [features](https://github.com/cucumber/cucumber/wiki/Given-When-Then) and drive automation.
-
-### What engines are available?
-
-Currently, the [Gwen-web](https://github.com/gwen-interpreter/gwen-web/wiki) engine is available. We intend to build and share more engines.
-
-### How do I develop a new engine?
-
-See our [development guide](Development-Guide) for a quick introduction and tutorial on building new engines.
 
 ### Why would I use Gwen over other tools?
 

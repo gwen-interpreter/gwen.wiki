@@ -39,7 +39,7 @@ Gwen FAQ
 - [Can I pass parameters to StepDefs?](#can-i-pass-parameters-to-stepdefs)
 - [Can I compare or match content using templates?](#can-i-compare-or-match-content-using-templates)
 - [Are soft assertions supported?](#are-soft-assertions-supported)
-- [Can I get support?](#can-i-get-gwen-support)
+- [Can I get support?](#can-i-get-support)
 
 > See also:
 - The [Gwen-Web FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)

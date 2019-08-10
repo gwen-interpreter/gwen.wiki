@@ -1,6 +1,6 @@
 [![Gwen logo](img/gwen-attractor.png)](The-Gwen-Logo)
-Gwen FAQ
-========
+Gwen Interpreter FAQ
+====================
 
 - [What is Gwen?](#what-is-gwen)
 - [Can I get support?](#can-i-get-support)
@@ -37,7 +37,7 @@ Gwen FAQ
 - [Are soft assertions supported?](#are-soft-assertions-supported)
 
 > See also:
-- The [Gwen-Web FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
+- The [Gwen Web FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
 - The [Gwen blog](https://gweninterpreter.wordpress.com/)
 
 ### What is Gwen?

@@ -8,4 +8,4 @@ steps into automation instructions and executes them for you so you don't have t
 
 > [Get Started](https://github.com/gwen-interpreter/gwen-web/wiki/Getting-Started) with our web automation engine
 
-See our main [GitHub Project page](https://github.com/gwen-interpreter/gwen) or the side links here for more information.
+See our main [GitHub Project page](https://github.com/gwen-interpreter/gwen) or side links here for more information.

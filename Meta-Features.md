@@ -114,8 +114,8 @@ If you have the meta and feature files in a directory structure such as the foll
 ```
 top-dir
 top-dir/Google.meta
-top-dir/search/Search1.feature
-top-dir/search/Search2.feature
+top-dir/search/Search-1.feature
+top-dir/search/Search-2.feature
 ```
 
 .. and you invoke Gwen on the top level directory ..
@@ -131,8 +131,8 @@ top-dir/search/Search2.feature
 
 .. Gwen will:
 
-1. Load the `top-dir/Google.meta` before executing the `top-dir/search/Search1.feature`
-2. Reset and then load the `top-dir/Google.meta` before executing the `top-dir/search/Search2.feature`
+1. Load the `top-dir/Google.meta` before executing the `top-dir/search/Search-1.feature`
+2. Reset and then load the `top-dir/Google.meta` before executing the `top-dir/search/Search-2.feature`
 
 ---
 
@@ -143,8 +143,8 @@ top-dir
 top-dir/Google.meta
 top-dir/Google.feature
 top-dir/search/Search.meta
-top-dir/search/Search1.feature
-top-dir/search/subsearch/Search2.feature
+top-dir/search/Search-1.feature
+top-dir/search/sub-dir/Search-2.feature
 top-dir/result/Result.meta
 top-dir/result/Result.feature
 ```
@@ -163,10 +163,9 @@ top-dir/result/Result.feature
 .. Gwen will:
 
 1. Load the `top-dir/Google.meta` before executing the `top-dir/Google`.feature`
-2. Reset and then load the `top-dir/Google.meta` followed by the `top-dir/search/Search.meta` before executing the `top-dir/search/Search1.feature`
-3. Reset and then load the `top-dir/Google.meta` followed by the `top-dir/search/Search.meta` before executing the `top-dir/search/subsearch/Search2.feature`
+2. Reset and then load the `top-dir/Google.meta` followed by the `top-dir/search/Search.meta` before executing the `top-dir/search/Search-1.feature`
+3. Reset and then load the `top-dir/Google.meta` followed by the `top-dir/search/Search.meta` before executing the `top-dir/search/sub-dir/Search-2.feature`
 4. Reset and then the `top-dir/Google.meta` followed by the `top-dir/result/Result.meta` before executing the `top-dir/result/Result.feature`
-5. Exit
 
 But if you invoke ..
 
@@ -182,9 +181,8 @@ But if you invoke ..
 .. then Gwen will auto-discover, load and execute only the meta and features from `top-dir/search` down since that is all it will have visibility to. In this case it will:
 
 1. Load the `top-dir/Google.meta` before executing the `top-dir/Google`.feature`
-2. Reset and then load the `top-dir/Google.meta` followed by the `top-dir/search/Search.meta` before executing the `top-dir/search/Search1.feature`
-3. Reset and then load the `top-dir/Google.meta` followed by the `top-dir/search/Search.meta` before executing the `top-dir/search/subsearch/Search2.feature`
-4. Exit
+2. Reset and then load the `top-dir/Google.meta` followed by the `top-dir/search/Search.meta` before executing the `top-dir/search/Search-1.feature`
+3. Reset and then load the `top-dir/Google.meta` followed by the `top-dir/search/Search.meta` before executing the `top-dir/search/sub-dir/Search-2.feature`
 
 Meta loaded through the default strategy get 1st precedence and their contents therefore cannot be overridden by any of the other supported strategies described below.
 
@@ -230,42 +228,42 @@ This approach can help avoid redundant meta loads and can also greatly improve p
 For example, say you have many meta files in a directory:
 
 ```
-metadir/module1.meta
-metadir/module2.meta
-metadir/module3.meta
+meta-dir/module-1.meta
+meta-dir/module-2.meta
+meta-dir/module-3.meta
 ..
-metadir/moduleN.meta
+meta-dir/module-N.meta
 ```
 
 To load only one of them when executing a feature with the external meta strategy, you would have to explicitly specify which one to load using the `-m` command line option as follows:
 
 - Linux/Mac/PowerShell:
     ```
-    ./gwen -m metadir/module1.meta test1.feature
+    ./gwen -m meta-dir/module-1.meta test-1.feature
     ```
 - Windows DOS:
     ```
-    gwen -m metadir/module1.meta test1.feature
+    gwen -m meta-dir/module-1.meta test-1.feature
     ```
 
 And to load all of them:
 
 - Linux/Mac/PowerShell:
     ```
-    ./gwen -m metadir test1.feature
+    ./gwen -m meta-dir test-1.feature
     ```
 - Windows DOS:
     ```
-    gwen -m metadir test1.feature
+    gwen -m meta-dir test-1.feature
     ```
 
 Remembering exactly which meta to load for which features is impractical, and blindly loading all meta files to execute a feature that only uses one or some of them is wasteful and can degrade performance.
 
 With meta imports, we can solve this problem do away with having to use the `-m` option altogether by adding the following annotation to the `Feature` declaration in each feature file. For example, we can declare precisely what meta the `test.feature` file should load by specifying an import annotation in that feature file itself as follows:
 
-Feature file: `test1.feature`:
+Feature file: `test-1.feature`:
 ```gherkin
- @Import("metadir/module1.meta")
+ @Import("meta-dir/module-1.meta")
  Feature: test 1 feature
 
 Scenario: scenario 1
@@ -277,21 +275,21 @@ Now we can simply just specify the feature on the command line as follows ..
 
 - Linux/Mac/PowerShell:
     ```
-    ./gwen test1.feature
+    ./gwen test-1.feature
     ```
 - Windows DOS:
     ```
-    gwen test1.feature
+    gwen test-1.feature
     ```
 
 .. Gwen will then load the meta file specified in the import only before executing the the feature.
 
 You can add any number of meta imports to a feature. The following example imports two meta files.
 
-Feature file: `test2.feature`:
+Feature file: `test-2.feature`:
 ```gherkin
- @Import("metadir/module1.meta")
- @Import("metadir/module2.meta")
+ @Import("meta-dir/module-1.meta")
+ @Import("meta-dir/module-2.meta")
  Feature: test 2 feature
 
 Scenario: scenario 1
@@ -299,11 +297,11 @@ Scenario: scenario 1
     ..
 ```
 
-You can also chain (or link together) meta imports across meta files. For example, if the `module2.meta` will always require `module1.meta`, then you can import the latter into the former:
+You can also chain (or link together) meta imports across meta files. For example, if the `module-2.meta` will always require `module-1.meta`, then you can import the latter into the former:
 
-Meta file: `metadir/module2.meta`:
+Meta file: `meta-dir/module-2.meta`:
 ```gherkin
- @Import("metadir/module1.meta")
+ @Import("meta-dir/module-1.meta")
  Feature: module 2 meta
 
 @StepDef
@@ -312,11 +310,11 @@ Scenario: ..
     ..
 ```
 
-Now any feature that imports `module2.meta` will also implicitly import `module1.meta`. In the following example ..
+Now any feature that imports `module-2.meta` will also implicitly import `module-1.meta`. In the following example ..
 
 Feature file: `test3.feature`:
 ```gherkin
- @Import("metadir/module2.meta")
+ @Import("meta-dir/module-2.meta")
  Feature: test 3 feature
 
 Scenario: scenario 1
@@ -335,7 +333,7 @@ Scenario: scenario 1
     gwen test3.feature
     ```
 
- .. then both `metadir/module1.meta` and `metadir/module2.meta` only will be loaded (in that order) by Gwen before executing `test3.feature` without you having to specify any meta locations on the command line.
+ .. then both `meta-dir/module-1.meta` and `meta-dir/module-2.meta` only will be loaded (in that order) by Gwen before executing `test3.feature` without you having to specify any meta locations on the command line.
 
 
 The path to the meta file in all import annotations is relative to the workspace directory where Gwen workspace directory where Gwen is invoked.

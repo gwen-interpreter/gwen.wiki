@@ -95,7 +95,7 @@ samples/google/Google.feature
 samples/google/Google.meta
 ```
 
-.. then Gwen will auto discover and load the meta files. You can then launch the feature to perform the google search as follows:
+.. then Gwen will auto discover and load the meta file when you launch the `Google.feature` file as follows:
 
 ```
 ./gwen samples/google/Google.feature`
@@ -110,13 +110,14 @@ top-dir
 top-dir/Google.meta
 top-dir/search/GoogleSearch.feature
 ```
+
 .. and you invoke Gwen on the top level directory ..
 
 ```
 ./gwen top-dir
 ```
 
-..then Gwen will auto-discover and load the meta (since it exists in the path to the feature) before executing the `top-dir/search/GoogleSearch.feature` feature.
+..then Gwen will still auto-discover and load the meta file (since it exists in the path to the feature) before executing the `top-dir/search/GoogleSearch.feature` file.
 
 ---
 
@@ -127,8 +128,8 @@ top-dir
 top-dir/Google.meta
 top-dir/search/Search.meta
 top-dir/search/GoogleSearch.feature
-top-dir/results/Results.meta
-top-dir/results/GoogleResults.feature
+top-dir/result/Result.meta
+top-dir/result/GoogleResult.feature
 ```
 
 .. then when you invoke ..
@@ -141,9 +142,9 @@ top-dir/results/GoogleResults.feature
 - `topdir/Google.meta`
 - `topdir/search/Search.meta` 
 
-.. and only the following meta in the order specified before executing the `topdir/results/GoogleResult.feature`:
+.. and only the following meta in the order specified before executing the `topdir/result/GoogleResult.feature`:
 - `topdir/Google.meta`
-- `topdir/result/Results.meta` 
+- `topdir/result/Result.meta` 
 
 But if you invoke ..
 

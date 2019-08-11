@@ -86,7 +86,8 @@ Meta Strategies
 
 ### Default Meta Strategy
 
-> The default Meta strategy is to put one meta file per directory within the structure of folders where your features reside. How you name your meta file does not matter, as long as it has a `.meta` extension and there is only one per directory.
+> The default Meta strategy is to put one meta file per directory within the structure of folders where your features reside.
+- How you name your meta file does not matter, as long as it has a `.meta` extension and there is only one per directory.
 
 If your meta and feature files are in the same directory ..
 

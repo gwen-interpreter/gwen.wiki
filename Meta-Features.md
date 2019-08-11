@@ -98,7 +98,7 @@ samples/google/Google.meta
 .. then Gwen will auto discover and load the meta file when you launch the `Google.feature` file as follows:
 
 ```
-./gwen samples/google/Google.feature`
+./gwen samples/google/Google.feature
 ```
 
 ---

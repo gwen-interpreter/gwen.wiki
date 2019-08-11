@@ -259,7 +259,7 @@ And to load all of them:
 
 Remembering exactly which meta to load for which features is impractical, and blindly loading all meta files to execute a feature that only uses one or some of them is wasteful and can degrade performance.
 
-With meta imports, we can solve this problem do away with having to use the `-m` option altogether by adding the following annotation to the `Feature` declaration in each feature file. For example, we can declare precisely what meta the `test.feature` file should load by specifying an import annotation in that feature file itself as follows:
+With meta imports, we can solve this problem do away with having to use the `-m` option altogether by adding the following annotation to the `Feature` declaration in each feature file. For example, we can declare precisely what meta the `test-1.feature` file should load by specifying an import annotation in that feature file itself as follows:
 
 Feature file: `test-1.feature`:
 ```gherkin

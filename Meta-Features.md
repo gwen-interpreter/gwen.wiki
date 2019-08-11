@@ -27,105 +27,141 @@ Composable step definitions and meta features are powerful capabilities that are
 ### StepDefs with Parameters
 Parameters can be declared in StepDefs using the `<name>` syntax and dereferenced with `$<name>`.
 
-For example, you can define a step definition in a meta file as follows (here we borrow a [practical example](https://github.com/gwen-interpreter/gwen-web/tree/master/features/google) from the [Gwen-Web](https://github.com/gwen-interpreter/gwen-web/wiki) engine): 
+Here we borrow an example from the [Gwen-Web](https://github.com/gwen-interpreter/gwen-web#why-gwen) project to to show how the query string used in a Google search can be parameterised (this example will be included in your Gwen workspace if you [install](https://github.com/gwen-interpreter/gwen-web/wiki/Getting-Started#install-instructions) Gwen-Web on your computer).
 
-File: [features/Google.meta](https://github.com/gwen-interpreter/gwen-web/blob/master/features/google/Google.meta)
+Feature File: `samples/google/Google.feature
 ```gherkin
-   Feature: Google meta
+ Feature: Google search
 
-  @StepDef
-  Scenario: I do a google search for "<query>"
-
-            This is a custom step definition that accepts a query string as 
-            input and performs a google search on it and checks for a returned 
-            match. It is not immediately executed but rather loaded into 
-            memory and executed only when referenced in another step by name.
-
-      Given I navigate to "http://www.google.com"
-        And the search field can be located by name "q"
-       When I enter "$<query>" in the search field
-       Then the page title should start with "$<query>"
-        And the first match can be located by class name "r"
-        And the first result can be located by tag name "a" in the first match
+Scenario: Perform a google search
+    Given I have Google in my browser
+     When I do a search for "Gwen automation"
+     Then ..
 ```
 
-You can then use this step definition in any other feature to 
-perform a google search. 
-
-File: [features/GoogleSearch.feature](https://github.com/gwen-interpreter/gwen-web/blob/master/features/google/GoogleSearch.feature)
+Meta File: `samples/google/Google.meta
 ```gherkin
+ # Gwen meta features are defined in Gherkin too. They define locators 
+ # and step definitions that are matched against steps in features to
+ # find elements and perform browser operations. They are loaded into 
+ # memory before feature execution commences.
 
-   Feature: Google feature
+ Feature: Google search meta
 
-  Scenario: Perform a google search
-            
-            This scenario calls the a step definition defined in the Goolge.meta
-            file to perform a google search for "gwen-web". It then clicks the 
-            first link in the returned results and checks the title and URL of 
-            the page that is loaded.
-            
-      Given I do a google search for "gwen-web"
-       When I click the first result
-       Then the page title should contain "gwen-interpreter/gwen-web"
-        And the current URL should be "https://github.com/gwen-interpreter/gwen-web"
+        # @StepDef annotated Scenarios are step definitions in Gwen. The
+        # name of the Scenario becomes the name of the step def. Steps
+        # in features that match this name are executed by Gwen by 
+        # evaluating the sequence of steps defined in that step def.
+
+@StepDef
+Scenario: I have Google in my browser
+
+          Gwen will match the name of this step def to the first step
+          in the feature above and evaluate the steps that follow. These
+          steps are matched against predefined steps in the Gwen Web DSL
+          to perform browser operations for you at runtime.
+
+    Given I start a new browser
+     When I navigate to "http://www.google.com"
+     Then the page title should be "Google"
+
+@StepDef
+Scenario: I do a search for "<query>"
+
+          Gwen will match the name of this step def to the seconond
+          step in the feature above and assign the <query> parameter to the
+          value provided at the matching location. Gwen will then evaluate the
+          steps below and resolve any $<query> references to that value.
+
+    Given the search field can be located by name "q"
+     When I enter "$<query>" in the search field
+     Then the page title should be "$<query> - Google Search"
 ```
 
-If the meta and feature files are in the same directory, then Gwen will auto discover the meta. You can then launch the feature to perform the google search as follows (assuming you have [Gwen-web installed](https://github.com/gwen-interpreter/gwen-web/wiki/Installation) and the `bin` directory is in your system path):
+This meta and the step definitions in it can be reused by any other feature to perform a google search. 
+
+Meta Strategies
+---------------
+
+### Default Meta Strategy
+
+> The default strategy is to put meta files alongside features files or within in the path of features.
+
+If your meta and feature files are in the same directory ..
 
 ```
-gwen features/GoogleSearch.feature`
+samples/google/Google.feature
+samples/google/Google.meta
 ```
 
-If the meta resides in a different directory, then you can use the `-m` or `--meta` option to specify its location.
+.. then Gwen will auto discover and load the meta files. You can then launch the feature to perform the google search as follows:
 
 ```
-gwen features/GoogleSearch.feature -m other-dir/Google.meta
-gwen features/GoogleSearch --meta other-dir/Google.meta
+./gwen samples/google/Google.feature`
 ```
 
-If you have the meta and feature files in a directory structure such as the following and invoke Gwen on the top level directory, then it will find and execute the feature and also auto-discover the meta (since it exists in the path to the feature file). In this case, you don't have to specify the `-m/--meta` option.
+If you have the meta and feature files in a directory structure such as the following and invoke Gwen on the top level directory, then it will find and execute the feature and also auto-discover the meta (since it exists in the path to the feature file).
 
 ```
 top-dir
 top-dir/Google.meta
-top-dir/features/GoogleSearch.feature
+top-dir/search/GoogleSearch.feature
 ```
 
-With the above file structure, Gwen will find the feature and auto discover the meta if you launch it on the top level directory.
+With the above file structure, Gwen will find the feature and auto discover the meta (since it exists within the path to the feature) if you launch it on the `top-dir` directory.
 
 ```
-gwen top-dir
+./gwen top-dir
+```
+### External Meta Strategy
+
+> For when you want to manage your meta and feature files in separate directories instead of alongside each other, or when you want all your common and reusable meta to be maintained in and loaded from a single directory
+
+If the meta resides in a different directory, then you can use the `-m` or `--meta` option to specify the location of the meta explicitly or the folder containing the meta. In the latter case, all meta files in the specified directory and all its subdirectories will be recursively found and loaded.
+
+```
+./gwen features/GoogleSearch.feature -m external-dir/Google.meta
+./gwen features/GoogleSearch -meta external-dir
 ```
 
-See also:
-- [Synchronized StepDef execution](https://github.com/gwen-interpreter/gwen/wiki/Synchronized-StepDefs)
+### Meta Import Strategy
 
-### Meta Imports
+> For when you want fine grained control over exactly what meta is loaded when
 
 You can also explicitly import meta files into your feature files.  This is useful for cases where you have many meta files and it is not practical to load all of them for every feature file. It is also useful for cases where the auto-meta-discovery and `-m` command line mechanisms are insufficient for controlling exactly what meta you want to load. 
 
 You can manage and control exactly what meta will be loaded by your features without ever having to specify it on the command line. This can help avoid redundant meta loads and also greatly improve performance and usability when you have a lot of meta spread across many files.
 
-For example, say you have 10 meta files in a directory and you only want to load one of them when executing a feature. Previously, you could do this through the `-m` command line switch as follows:
+For example, say you have many meta files in a directory:
 
 ```
-gwen -m metadir/module1.meta test.feature
+metadir/module1.meta
+metadir/module2.meta
+metadir/module3.meta
+..
+metadir/moduleN.meta
 ```
 
-You could also load all 10 meta files as follows:
+To load only one of them when executing a feature with the external meta strategy, you would have to explicitly specify which one to load using the `-m` command line switch as follows:
 
 ```
-gwen -m metadir test.feature
+./gwen -m metadir/module1.meta test1.feature
+```
+
+And to load all of them:
+
+```
+./gwen -m metadir test1.feature
 ```
 
 Remembering exactly which meta to load for which features is impractical, and blindly loading all meta files to execute a feature that only uses one or some of them is wasteful.
 
 With meta imports, we can do away with having to use the `-m` option altogether by adding the following annotation to the `Feature` declaration in each feature file. For example, we can declare what meta the `test.feature` file should load by specifying an import annotation in the feature file itself as follows:
 
-_test.feature file_:
+Feature file: `test1.feature`:
 ```
  @Import("metadir/module1.meta")
- Feature: test feature
+ Feature: test 1 feature
 
 Scenario: scenario 1
     Given I want ..
@@ -135,27 +171,27 @@ Scenario: scenario 1
 Now we can simply just specify the feature on the command line as follows:
 
 ```
-gwen test.feature
+./gwen test1.feature
 ```
 
 Gwen will then load the meta file specified in the import before executing the steps in the feature.
 
 You can add any number of meta imports to a feature. The following imports two meta files.
 
-_test.feature file_:
+Feature file: `test2.feature`:
 ```
  @Import("metadir/module1.meta")
  @Import("metadir/module2.meta")
- Feature: test feature
+ Feature: test 2 feature
 
 Scenario: scenario 1
     Given I want ..
     ..
 ```
 
-You can also chain (or string together) meta imports across meta files. For example, if the `module2.meta` always requires `module1.meta`, then you can import the latter into the former:
+You can also chain (or string together) meta imports across meta files. For example, if the `module2.meta` will always require `module1.meta`, then you can import the latter into the former:
 
- _metadir/module2.meta file_:
+Meta file: `metadir/module2.meta`:
 ```
  @Import("metadir/module1.meta")
  Feature: module 2 meta
@@ -166,12 +202,12 @@ Scenario: ..
     ..
 ```
 
-Now any feature that imports `module2.meta` will also implicitly import `module1.meta`. For example, if we declare `test.feature` to import `module2.meta` as follows:
+Now any feature that imports `module2.meta` will also implicitly import `module1.meta`. For example, if we declare `test3.feature` to import `module2.meta` as follows:
 
-_test.feature file_:
+Feature file: `test3.feature`:
 ```
  @Import("metadir/module2.meta")
- Feature: test feature
+ Feature: test 3 feature
 
 Scenario: scenario 1
     Given I want ..
@@ -181,11 +217,11 @@ Scenario: scenario 1
  ..Then both `module1.meta` and `module2.meta` will be loaded (in that order) when the feature is executed without you having to specify any meta on the command line:
 
 ```
-gwen test.feature
+./gwen test3.feature
 ```
 
-The path to the meta file in all import annotations is relative to the working directory where Gwen is invoked.
+The path to the meta file in all import annotations is relative to the workspace directory where Gwen is installed and invoked from.
 
-If a recursive (or cyclic) import is detected in an import chain, Gwen will report it by throwing an exception with a message specifying which import annotation was the culprit and the file it was declared in.
+If a recursive (or cyclic) import is detected in an import chain, Gwen will report it by throwing an exception with a message specifying which import annotation was the offending culprit and the file it was declared in.
 
-Meta imports are always loaded before any auto discovered meta files or `-m` command line meta files are loaded, and therefore have the least precedence so their contents can be shadowed.
+Meta imports are always loaded before any auto discovered meta files or `-m` command line meta files are loaded, and therefore have the least precedence so their contents can be overriden.

@@ -125,15 +125,27 @@ top-dir/results/Results.meta
 top-dir/results/GoogleResults.feature
 ```
 
-.. then when you invoke `./gwen top-dir`, Gwen will load only the following meta in the order specified before executing `topdir/search/GoogleSearch.feature`:
+.. then when you invoke ..
+
+```
+./gwen top-dir
+```
+
+.. Gwen will load only the following meta in the order specified before executing the`topdir/search/GoogleSearch.feature`:
 - `topdir/Google.meta`
 - `topdir/search/Search.meta` 
 
-.. and only the following meta in the order specified before executing `topdir/results/GoogleResult.feature`:
+.. and only the following meta in the order specified before executing the `topdir/results/GoogleResult.feature`:
 - `topdir/Google.meta`
 - `topdir/result/Results.meta` 
 
-But if you invoke `./gwen top-dir/search`, then Gwen will load and execute only the meta and features from `topdir/search` down since that is all it will have visibility to. In this instance it will load the following meta in the order specified before executing `topdir/search/GoogleSearch.feature` only:
+But if you invoke ..
+
+```
+./gwen top-dir/search
+```
+
+.. then Gwen will load and execute only the meta and features from `topdir/search` down since that is all it will have visibility to. In this instance it will load the following meta in the order specified before executing `topdir/search/GoogleSearch.feature` only:
 - `topdir/Google.meta`
 - `topdir/search/Search.meta`
 

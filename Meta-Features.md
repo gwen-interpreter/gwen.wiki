@@ -162,7 +162,7 @@ top-dir/result/Result.feature
 
 .. Gwen will:
 
-1. Load `top-dir/Google.meta` before executing `top-dir/Google`.feature`
+1. Load `top-dir/Google.meta` before executing `top-dir/Google.feature`
 2. Reset and then load `top-dir/Google.meta` followed by the `top-dir/search/Search.meta` before executing `top-dir/search/Search-1.feature`
 3. Reset and then load `top-dir/Google.meta` followed by the `top-dir/search/Search.meta` before executing `top-dir/search/sub-dir/Search-2.feature`
 4. Reset and then the `top-dir/Google.meta` followed by the `top-dir/result/Result.meta` before executing `top-dir/result/Result.feature`
@@ -180,7 +180,7 @@ But if you invoke ..
 
 .. then Gwen will auto-discover, load and execute only the meta and features from `top-dir/search` down since that is all it will have visibility to. In this case it will:
 
-1. Load `top-dir/Google.meta` before executing `top-dir/Google`.feature`
+1. Load `top-dir/Google.meta` before executing `top-dir/Google.feature`
 2. Reset and then load `top-dir/Google.meta` followed by the `top-dir/search/Search.meta` before executing `top-dir/search/Search-1.feature`
 3. Reset and then load `top-dir/Google.meta` followed by the `top-dir/search/Search.meta` before executing `top-dir/search/sub-dir/Search-2.feature`
 

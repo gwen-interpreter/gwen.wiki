@@ -87,7 +87,7 @@ Meta Strategies
 ### Default Meta Strategy
 
 > The default Meta strategy is to put one meta file per directory within the structure of folders where your features reside.
-- How you name your meta file does not matter, as long as it has a `.meta` extension and there is only one per directory.
+- How you name your meta file does not matter, as long as it has a `.meta` file extension and there is only one per directory.
 
 If your meta and feature files are in the same directory ..
 
@@ -160,8 +160,9 @@ But if you invoke ..
 ### External Meta Strategy
 
 > For when you want to manage your meta and feature files in separate directories instead of alongside each other, or when you want all your common and reusable meta to be maintained and loaded from a single external directory.
+- How you name or how many meta files you have per directory does not matter with this strategy as long as they all have a `.meta` file extension.
 
-If the meta resides in a different directory, then you can use the `-m` or `--meta` option to specify the location of the meta explicitly or the folder containing the meta. In the latter case, all meta files in the specified directory and all its subdirectories will be recursively found and loaded.
+To load one ore more meta files from an external directory, you can use the `-m` or `--meta` option to specify the path to meta file or folder respectively. In the latter case, all meta files in the specified directory and  its subdirectories will be recursively discovered and loaded.
 
 ```
 ./gwen features/GoogleSearch.feature -m external-dir/Google.meta

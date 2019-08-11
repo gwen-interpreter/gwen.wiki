@@ -159,17 +159,29 @@ But if you invoke ..
 
 This applies to any level of nesting.
 
+Meta loaded through the default strategy get 1st precedence and their contents therefore cannot be overridden by any of the other supported strategies described below.
+
 ### External Meta Strategy
 
 > For when you want to manage your meta and feature files in separate directories instead of alongside each other, or when you want all your common and reusable meta to be maintained and loaded from a single external directory.
 - How you name or how many meta files you have per directory does not matter with this strategy as long as they all have a `.meta` file extension.
 
-To load one ore more meta files from an external directory, you can use the `-m` or `--meta` option to specify the path to meta file or folder respectively. In the latter case, all meta files in the specified directory and  its subdirectories will be recursively discovered and loaded.
+To load one meta file from an external directory, you can use the `-m` or `--meta` option to specify the path to meta file:
 
 ```
 ./gwen features/GoogleSearch.feature -m external-dir/Google.meta
+```
+
+To load all meta files from an external directory ..
+
+```
 ./gwen features/GoogleSearch -meta external-dir
 ```
+
+In this instance all meta files in the specified directory and its subdirectories will be recursively auto-discovered and loaded.
+
+Meta loaded through the external strategy gets 2nd precedence and therefore their contents can be overridden by meta loaded through the default strategy.
+
 
 ### Meta Import Strategy
 
@@ -274,4 +286,4 @@ The path to the meta file in all import annotations is relative to the workspace
 
 If a recursive (or cyclic) import is detected in an import chain, Gwen will report it by throwing an exception with a message identifying the offending import and the file that it was declared in.
 
-Meta imports have least precedence and can be overridden by other meta files loaded through the external or default strategy mechanisms.
+Meta loaded through the import strategy have least precedence and therefore can be overridden by meta files loaded through the external or default strategy mechanisms in that order.

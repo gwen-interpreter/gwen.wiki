@@ -21,7 +21,7 @@ Composable step definitions allow you to declaratively compose custom steps in t
 Composable step definitions and meta features are powerful capabilities that are unique to Gwen. It is a good idea to always define step definitions in meta files so that..
  
 - They do not clutter features
-- They can be reused across many features
+- They can be reused across features
 - They are maintained in one place
 - They separate configuration from specification
 
@@ -30,7 +30,7 @@ Parameters can be declared in StepDefs using the `<name>` syntax and dereference
 
 Here we borrow an example from the [Gwen-Web](https://github.com/gwen-interpreter/gwen-web#why-gwen) project to to show how the query string used in a Google search can be parameterised (this example will be included in your Gwen workspace if you [install](https://github.com/gwen-interpreter/gwen-web/wiki/Getting-Started#install-instructions) Gwen-Web on your computer).
 
-Feature File: `samples/google/Google.feature
+Feature File: `samples/google/Google.feature`
 ```gherkin
  Feature: Google search
 
@@ -40,7 +40,7 @@ Scenario: Perform a google search
      Then ..
 ```
 
-Meta File: `samples/google/Google.meta
+Meta File: `samples/google/Google.meta`
 ```gherkin
  # Gwen meta features are defined in Gherkin too. They define locators 
  # and step definitions that are matched against steps in features to

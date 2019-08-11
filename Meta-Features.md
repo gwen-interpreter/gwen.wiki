@@ -96,7 +96,7 @@ samples/google/Google.feature
 samples/google/Google.meta
 ```
 
-.. then Gwen will auto discover and load the meta file when you launch the `Google.feature` file as follows:
+.. then Gwen will auto discover and load the meta file when you launch the `Google.feature` file with the following command:
 
 - Linux/Mac/PowerShell:
     ```
@@ -114,7 +114,8 @@ If you have the meta and feature files in a directory structure such as the foll
 ```
 top-dir
 top-dir/Google.meta
-top-dir/search/Search.feature
+top-dir/search/Search1.feature
+top-dir/search/Search2.feature
 ```
 
 .. and you invoke Gwen on the top level directory ..
@@ -128,7 +129,10 @@ top-dir/search/Search.feature
     gwen top-dir
     ```
 
-..then Gwen will still auto-discover and load `top-dir/Google.meta` (since it exists in the path to the feature) before executing `top-dir/search/Search.feature`.
+.. Gwen will:
+
+1. Load the `top-dir/Google.meta` before executing the `top-dir/search/Search1.feature`
+2. Reset and then load the `top-dir/Google.meta` before executing the `top-dir/search/Search2.feature`
 
 ---
 
@@ -137,13 +141,15 @@ If you have the meta and feature files in a directory structure as follows howev
 ```
 top-dir
 top-dir/Google.meta
+top-dir/Google.feature
 top-dir/search/Search.meta
-top-dir/search/Search.feature
+top-dir/search/Search1.feature
+top-dir/search/subsearch/Search2.feature
 top-dir/result/Result.meta
 top-dir/result/Result.feature
 ```
 
-.. then when you invoke ..
+.. then when you invoke..
 
 - Linux/Mac/PowerShell:
     ```
@@ -154,13 +160,13 @@ top-dir/result/Result.feature
     gwen top-dir
     ```
 
-.. Gwen will auto-discover and load only the following meta in the order specified before executing the`topdir/search/Search.feature`:
-- `topdir/Google.meta`
-- `topdir/search/Search.meta` 
+.. Gwen will:
 
-.. and only the following meta in the order specified before executing the `topdir/result/Result.feature`:
-- `topdir/Google.meta`
-- `topdir/result/Result.meta` 
+1. Load the `top-dir/Google.meta` before executing the `top-dir/Google`.feature`
+2. Reset and then load the `top-dir/Google.meta` followed by the `top-dir/search/Search.meta` before executing the `top-dir/search/Search1.feature`
+3. Reset and then load the `top-dir/Google.meta` followed by the `top-dir/search/Search.meta` before executing the `top-dir/search/subsearch/Search2.feature`
+4. Reset and then the `top-dir/Google.meta` followed by the `top-dir/result/Result.meta` before executing the `top-dir/result/Result.feature`
+5. Exit
 
 But if you invoke ..
 
@@ -173,11 +179,12 @@ But if you invoke ..
     gwen top-dir/search
     ```
 
-.. then Gwen will auto-discover, load and execute only the meta and features from `topdir/search` down since that is all it will have visibility to. In this instance it will load only the following meta in the order specified before executing `topdir/search/Search.feature` only:
-- `topdir/Google.meta`
-- `topdir/search/Search.meta`
+.. then Gwen will auto-discover, load and execute only the meta and features from `top-dir/search` down since that is all it will have visibility to. In this case it will:
 
-This applies to any level of nesting.
+1. Load the `top-dir/Google.meta` before executing the `top-dir/Google`.feature`
+2. Reset and then load the `top-dir/Google.meta` followed by the `top-dir/search/Search.meta` before executing the `top-dir/search/Search1.feature`
+3. Reset and then load the `top-dir/Google.meta` followed by the `top-dir/search/Search.meta` before executing the `top-dir/search/subsearch/Search2.feature`
+4. Exit
 
 Meta loaded through the default strategy get 1st precedence and their contents therefore cannot be overridden by any of the other supported strategies described below.
 
@@ -211,7 +218,6 @@ To load all meta files from an external directory ..
 In this instance all meta files in the specified directory and its subdirectories will be recursively auto-discovered and loaded.
 
 Meta loaded through the external strategy gets 2nd precedence and therefore their contents can be overridden by meta loaded through the default strategy.
-
 
 ### Import Strategy
 

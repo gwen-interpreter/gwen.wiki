@@ -101,6 +101,8 @@ samples/google/Google.meta
 ./gwen samples/google/Google.feature`
 ```
 
+---
+
 If you have the meta and feature files in a directory structure such as the following ..
 
 ```
@@ -108,11 +110,15 @@ top-dir
 top-dir/Google.meta
 top-dir/search/GoogleSearch.feature
 ```
-.. and you invoke Gwen on the top level directory, then it will auto-discover and load the meta (since it exists in the path to the feature file) before executing the feature:
+.. and you invoke Gwen on the top level directory ..
 
 ```
 ./gwen top-dir
 ```
+
+..then Gwen will auto-discover and load the meta (since it exists in the path to the feature) before executing the `top-dir/search/GoogleSearch.feature` feature.
+
+---
 
 If you have the meta and feature files in a directory structure as follows however ..
 
@@ -131,7 +137,7 @@ top-dir/results/GoogleResults.feature
 ./gwen top-dir
 ```
 
-.. Gwen will load only the following meta in the order specified before executing the`topdir/search/GoogleSearch.feature`:
+.. Gwen will auto-discover and load only the following meta in the order specified before executing the`topdir/search/GoogleSearch.feature`:
 - `topdir/Google.meta`
 - `topdir/search/Search.meta` 
 
@@ -145,7 +151,7 @@ But if you invoke ..
 ./gwen top-dir/search
 ```
 
-.. then Gwen will load and execute only the meta and features from `topdir/search` down since that is all it will have visibility to. In this instance it will load the following meta in the order specified before executing `topdir/search/GoogleSearch.feature` only:
+.. then Gwen will auto-discover, load and execute only the meta and features from `topdir/search` down since that is all it will have visibility to. In this instance it will load the following meta in the order specified before executing `topdir/search/GoogleSearch.feature` only:
 - `topdir/Google.meta`
 - `topdir/search/Search.meta`
 

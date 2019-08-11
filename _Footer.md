@@ -1,5 +1,6 @@
 [GitHub Home](https://github.com/gwen-interpreter/gwen)
  | [Project Home](http://gweninterpreter.org)
+ | [Get Started](https://github.com/gwen-interpreter/gwen-web/wiki/Getting-Started)
  | [Blog](https://gweninterpreter.wordpress.com)
  | [Wiki](https://github.com/gwen-interpreter/gwen/wiki)
  | [FAQ](https://github.com/gwen-interpreter/gwen/wiki/FAQ)

@@ -107,14 +107,14 @@ top-dir
 top-dir/Google.meta
 top-dir/search/GoogleSearch.feature
 ```
-.. and you invoke Gwen on the top level directory, then it will auto-discover and load the meta (since it exists in the path to the feature file) before executing the feature.
+.. and you invoke Gwen on the top level directory, then it will auto-discover and load the meta (since it exists in the path to the feature file) before executing the feature:
 
 ```
 ./gwen top-dir
 ```
 ### External Meta Strategy
 
-> For when you want to manage your meta and feature files in separate directories instead of alongside each other, or when you want all your common and reusable meta to be maintained in and loaded from a single directory
+> For when you want to manage your meta and feature files in separate directories instead of alongside each other, or when you want all your common and reusable meta to be maintained and loaded from a single external directory.
 
 If the meta resides in a different directory, then you can use the `-m` or `--meta` option to specify the location of the meta explicitly or the folder containing the meta. In the latter case, all meta files in the specified directory and all its subdirectories will be recursively found and loaded.
 

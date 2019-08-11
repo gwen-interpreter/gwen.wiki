@@ -100,15 +100,14 @@ samples/google/Google.meta
 ./gwen samples/google/Google.feature`
 ```
 
-If you have the meta and feature files in a directory structure such as the following and invoke Gwen on the top level directory, then it will find and execute the feature and also auto-discover the meta (since it exists in the path to the feature file).
+If you have the meta and feature files in a directory structure such as the following ..
 
 ```
 top-dir
 top-dir/Google.meta
 top-dir/search/GoogleSearch.feature
 ```
-
-With the above file structure, Gwen will find the feature and auto discover the meta (since it exists within the path to the feature) if you launch it on the `top-dir` directory.
+.. and you invoke Gwen on the top level directory, then it will auto-discover and load the meta (since it exists in the path to the feature file) before executing the feature.
 
 ```
 ./gwen top-dir

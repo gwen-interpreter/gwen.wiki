@@ -282,7 +282,7 @@ Now we can simply just specify the feature on the command line as follows ..
     gwen test-1.feature
     ```
 
-.. Gwen will then load the meta file specified in the import only before executing the feature.
+.. and Gwen will load the meta file specified in the import only before executing the feature.
 
 You can add any number of meta imports to a feature. The following example imports two meta files.
 

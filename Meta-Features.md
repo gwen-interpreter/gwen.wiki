@@ -157,6 +157,8 @@ But if you invoke ..
 - `topdir/Google.meta`
 - `topdir/search/Search.meta`
 
+This applies to any level of nesting.
+
 ### External Meta Strategy
 
 > For when you want to manage your meta and feature files in separate directories instead of alongside each other, or when you want all your common and reusable meta to be maintained and loaded from a single external directory.
@@ -171,11 +173,11 @@ To load one ore more meta files from an external directory, you can use the `-m`
 
 ### Meta Import Strategy
 
-> For when you want fine grained control over exactly what meta is loaded when
+> For when you want fine grained control over exactly what meta is loaded when.
 
-You can also explicitly import meta files into your feature files.  This is useful for cases where you have many meta files and it is not practical to load all of them for every feature file. It is also useful for cases where the auto-meta-discovery and `-m` command line mechanisms are insufficient for controlling exactly what meta you want to load. 
+This strategy enables you to import meta files into your feature files and have them loaded implicitly without having to specify their locations using `-m/--meta` command line option.  This is useful for cases where you have many meta files and it is not practical to load all of them for every feature file. It is also useful for cases where the default and external strategies are insufficient for governing exactly what meta you want to load. 
 
-You can manage and control exactly what meta will be loaded by your features without ever having to specify it on the command line. This can help avoid redundant meta loads and also greatly improve performance and usability when you have a lot of meta spread across many files.
+This approach can help avoid redundant meta loads and can also greatly improve performance and scalability when you have a many meta files and feature files to load and execute at any one time.
 
 For example, say you have many meta files in a directory:
 
@@ -187,7 +189,7 @@ metadir/module3.meta
 metadir/moduleN.meta
 ```
 
-To load only one of them when executing a feature with the external meta strategy, you would have to explicitly specify which one to load using the `-m` command line switch as follows:
+To load only one of them when executing a feature with the external meta strategy, you would have to explicitly specify which one to load using the `-m` command line option as follows:
 
 ```
 ./gwen -m metadir/module1.meta test1.feature
@@ -199,9 +201,9 @@ And to load all of them:
 ./gwen -m metadir test1.feature
 ```
 
-Remembering exactly which meta to load for which features is impractical, and blindly loading all meta files to execute a feature that only uses one or some of them is wasteful.
+Remembering exactly which meta to load for which features is impractical, and blindly loading all meta files to execute a feature that only uses one or some of them is wasteful and can degrade performance.
 
-With meta imports, we can do away with having to use the `-m` option altogether by adding the following annotation to the `Feature` declaration in each feature file. For example, we can declare what meta the `test.feature` file should load by specifying an import annotation in the feature file itself as follows:
+With meta imports, we can solve this problem do away with having to use the `-m` option altogether by adding the following annotation to the `Feature` declaration in each feature file. For example, we can declare precisely what meta the `test.feature` file should load by specifying an import annotation in that feature file itself as follows:
 
 Feature file: `test1.feature`:
 ```
@@ -213,15 +215,15 @@ Scenario: scenario 1
     ..
 ```
 
-Now we can simply just specify the feature on the command line as follows:
+Now we can simply just specify the feature on the command line as follows ..
 
 ```
 ./gwen test1.feature
 ```
 
-Gwen will then load the meta file specified in the import before executing the steps in the feature.
+.. Gwen will then load the meta file specified in the import only before executing the the feature.
 
-You can add any number of meta imports to a feature. The following imports two meta files.
+You can add any number of meta imports to a feature. The following example imports two meta files.
 
 Feature file: `test2.feature`:
 ```
@@ -234,7 +236,7 @@ Scenario: scenario 1
     ..
 ```
 
-You can also chain (or string together) meta imports across meta files. For example, if the `module2.meta` will always require `module1.meta`, then you can import the latter into the former:
+You can also chain (or link together) meta imports across meta files. For example, if the `module2.meta` will always require `module1.meta`, then you can import the latter into the former:
 
 Meta file: `metadir/module2.meta`:
 ```
@@ -247,7 +249,7 @@ Scenario: ..
     ..
 ```
 
-Now any feature that imports `module2.meta` will also implicitly import `module1.meta`. For example, if we declare `test3.feature` to import `module2.meta` as follows:
+Now any feature that imports `module2.meta` will also implicitly import `module1.meta`. In the following example ..
 
 Feature file: `test3.feature`:
 ```
@@ -259,14 +261,17 @@ Scenario: scenario 1
     ..
 ```
 
- ..Then both `module1.meta` and `module2.meta` will be loaded (in that order) when the feature is executed without you having to specify any meta on the command line:
+.. when you invoke..
 
 ```
 ./gwen test3.feature
 ```
 
-The path to the meta file in all import annotations is relative to the workspace directory where Gwen is installed and invoked from.
+ .. then both `metadir/module1.meta` and `metadir/module2.meta` only will be loaded (in that order) by Gwen before executing `test3.feature` without you having to specify any meta locations on the command line.
 
-If a recursive (or cyclic) import is detected in an import chain, Gwen will report it by throwing an exception with a message specifying which import annotation was the offending culprit and the file it was declared in.
 
-Meta imports are always loaded before any auto discovered meta files or `-m` command line meta files are loaded, and therefore have the least precedence so their contents can be overriden.
+The path to the meta file in all import annotations is relative to the workspace directory where Gwen workspace directory where Gwen is invoked.
+
+If a recursive (or cyclic) import is detected in an import chain, Gwen will report it by throwing an exception with a message identifying the offending import and the file that it was declared in.
+
+Meta imports have least precedence and can be overridden by other meta files loaded through the external or default strategy mechanisms.

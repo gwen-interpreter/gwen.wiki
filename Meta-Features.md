@@ -85,7 +85,7 @@ Meta Strategies
 
 ### Default Meta Strategy
 
-> The default Meta strategy is to put meta files alongside feature files or within in the path of features.
+> The default Meta strategy is to put one meta file per directory anywhere within in the path of your features. How you name your meta file does not matter, as long as it has a `.meta` extension and there is only one meta file per directory.
 
 If your meta and feature files are in the same directory ..
 

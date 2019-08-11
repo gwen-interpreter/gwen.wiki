@@ -30,6 +30,8 @@ In the examples below..
 
 ### Interpolation by Substitution
 
+> This is the recommended interpolation approach
+
 Substitution involves replacing named value placeholders with their values.
 
 ```gherkin

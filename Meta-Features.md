@@ -84,7 +84,7 @@ This meta and the step definitions in it can be reused by any other feature to p
 Meta Strategies
 ---------------
 
-### Default Meta Strategy
+### Default Strategy
 
 > The default Meta strategy is to put one meta file per directory within the structure of folders where your features reside.
 - How you name your meta file does not matter, as long as it has a `.meta` file extension and there is only one per directory.
@@ -181,7 +181,7 @@ This applies to any level of nesting.
 
 Meta loaded through the default strategy get 1st precedence and their contents therefore cannot be overridden by any of the other supported strategies described below.
 
-### External Meta Strategy
+### External Strategy
 
 > For when you want to manage your meta and feature files in separate directories instead of alongside each other, or when you want all your common and reusable meta to be maintained and loaded from a single external directory.
 - How you name or how many meta files you have per directory does not matter with this strategy as long as they all have a `.meta` file extension.
@@ -213,7 +213,7 @@ In this instance all meta files in the specified directory and its subdirectorie
 Meta loaded through the external strategy gets 2nd precedence and therefore their contents can be overridden by meta loaded through the default strategy.
 
 
-### Meta Import Strategy
+### Import Strategy
 
 > For when you want fine grained control over exactly what meta is loaded when.
 
@@ -336,4 +336,4 @@ The path to the meta file in all import annotations is relative to the workspace
 
 If a recursive (or cyclic) import is detected in an import chain, Gwen will report it by throwing an exception with a message identifying the offending import and the file that it was declared in.
 
-Meta loaded through the import strategy have least precedence and therefore can be overridden by meta files loaded through the external or default strategy mechanisms in that order.
+Meta loaded through the import strategy have least precedence and therefore can be overridden by meta files loaded through the external or default strategies in that order.

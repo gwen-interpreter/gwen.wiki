@@ -340,4 +340,4 @@ The path to the meta file in all import annotations is relative to the workspace
 
 If a recursive (or cyclic) import is detected in an import chain, Gwen will report it by throwing an exception with a message identifying the offending import and the file that it was declared in.
 
-Meta loaded through the import strategy have least precedence and therefore can be overridden by meta files loaded through the external or default strategies in that order.
+Meta loaded through the import strategy get last precedence and therefore can be overridden by meta files loaded through the external or default strategies in that order.

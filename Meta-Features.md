@@ -85,7 +85,7 @@ Meta Strategies
 
 ### Default Meta Strategy
 
-> The default strategy is to put meta files alongside features files or within in the path of features.
+> The default Gwen strategy is to put meta files alongside feature files or within in the path of features.
 
 If your meta and feature files are in the same directory ..
 

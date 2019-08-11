@@ -98,9 +98,14 @@ samples/google/Google.meta
 
 .. then Gwen will auto discover and load the meta file when you launch the `Google.feature` file as follows:
 
-```
-./gwen samples/google/Google.feature
-```
+- Linux/Mac/PowerShell:
+    ```
+    ./gwen samples/google/Google.feature
+    ```
+- Windows DOS:
+    ```
+    gwen samples/google/Google.feature
+    ```
 
 ---
 
@@ -114,9 +119,14 @@ top-dir/search/Search.feature
 
 .. and you invoke Gwen on the top level directory ..
 
-```
-./gwen top-dir
-```
+- Linux/Mac/PowerShell:
+    ```
+    ./gwen top-dir
+    ```
+- Windows DOS:
+    ```
+    gwen top-dir
+    ```
 
 ..then Gwen will still auto-discover and load `top-dir/Google.meta` (since it exists in the path to the feature) before executing `top-dir/search/Search.feature`.
 
@@ -135,9 +145,14 @@ top-dir/result/Result.feature
 
 .. then when you invoke ..
 
-```
-./gwen top-dir
-```
+- Linux/Mac/PowerShell:
+    ```
+    ./gwen top-dir
+    ```
+- Windows DOS:
+    ```
+    gwen top-dir
+    ```
 
 .. Gwen will auto-discover and load only the following meta in the order specified before executing the`topdir/search/Search.feature`:
 - `topdir/Google.meta`
@@ -149,9 +164,14 @@ top-dir/result/Result.feature
 
 But if you invoke ..
 
-```
-./gwen top-dir/search
-```
+- Linux/Mac/PowerShell:
+    ```
+    ./gwen top-dir/search
+    ```
+- Windows DOS:
+    ```
+    gwen top-dir/search
+    ```
 
 .. then Gwen will auto-discover, load and execute only the meta and features from `topdir/search` down since that is all it will have visibility to. In this instance it will load only the following meta in the order specified before executing `topdir/search/Search.feature` only:
 - `topdir/Google.meta`
@@ -168,15 +188,25 @@ Meta loaded through the default strategy get 1st precedence and their contents t
 
 To load one meta file from an external directory, you can use the `-m` or `--meta` option to specify the path to meta file:
 
-```
-./gwen features/GoogleSearch.feature -m external-dir/Google.meta
-```
+- Linux/Mac/PowerShell:
+    ```
+    ./gwen features/GoogleSearch.feature -m external-dir/Google.meta
+    ```
+- Windows DOS:
+    ```
+    gwen features/GoogleSearch.feature -m external-dir/Google.meta
+    ```
 
 To load all meta files from an external directory ..
 
-```
-./gwen features/GoogleSearch -meta external-dir
-```
+- Linux/Mac/PowerShell:
+    ```
+    ./gwen features/GoogleSearch -meta external-dir
+    ```
+- Windows DOS:
+    ```
+    gwen features/GoogleSearch -meta external-dir
+    ```
 
 In this instance all meta files in the specified directory and its subdirectories will be recursively auto-discovered and loaded.
 
@@ -203,15 +233,25 @@ metadir/moduleN.meta
 
 To load only one of them when executing a feature with the external meta strategy, you would have to explicitly specify which one to load using the `-m` command line option as follows:
 
-```
-./gwen -m metadir/module1.meta test1.feature
-```
+- Linux/Mac/PowerShell:
+    ```
+    ./gwen -m metadir/module1.meta test1.feature
+    ```
+- Windows DOS:
+    ```
+    gwen -m metadir/module1.meta test1.feature
+    ```
 
 And to load all of them:
 
-```
-./gwen -m metadir test1.feature
-```
+- Linux/Mac/PowerShell:
+    ```
+    ./gwen -m metadir test1.feature
+    ```
+- Windows DOS:
+    ```
+    gwen -m metadir test1.feature
+    ```
 
 Remembering exactly which meta to load for which features is impractical, and blindly loading all meta files to execute a feature that only uses one or some of them is wasteful and can degrade performance.
 
@@ -229,9 +269,14 @@ Scenario: scenario 1
 
 Now we can simply just specify the feature on the command line as follows ..
 
-```
-./gwen test1.feature
-```
+- Linux/Mac/PowerShell:
+    ```
+    ./gwen test1.feature
+    ```
+- Windows DOS:
+    ```
+    gwen test1.feature
+    ```
 
 .. Gwen will then load the meta file specified in the import only before executing the the feature.
 
@@ -275,9 +320,14 @@ Scenario: scenario 1
 
 .. when you invoke..
 
-```
-./gwen test3.feature
-```
+- Linux/Mac/PowerShell:
+    ```
+    ./gwen test3.feature
+    ```
+- Windows DOS:
+    ```
+    gwen test3.feature
+    ```
 
  .. then both `metadir/module1.meta` and `metadir/module2.meta` only will be loaded (in that order) by Gwen before executing `test3.feature` without you having to specify any meta locations on the command line.
 

@@ -258,7 +258,7 @@ Remembering exactly which meta to load for which features is impractical, and bl
 With meta imports, we can solve this problem do away with having to use the `-m` option altogether by adding the following annotation to the `Feature` declaration in each feature file. For example, we can declare precisely what meta the `test.feature` file should load by specifying an import annotation in that feature file itself as follows:
 
 Feature file: `test1.feature`:
-```
+```gherkin
  @Import("metadir/module1.meta")
  Feature: test 1 feature
 
@@ -283,7 +283,7 @@ Now we can simply just specify the feature on the command line as follows ..
 You can add any number of meta imports to a feature. The following example imports two meta files.
 
 Feature file: `test2.feature`:
-```
+```gherkin
  @Import("metadir/module1.meta")
  @Import("metadir/module2.meta")
  Feature: test 2 feature
@@ -296,7 +296,7 @@ Scenario: scenario 1
 You can also chain (or link together) meta imports across meta files. For example, if the `module2.meta` will always require `module1.meta`, then you can import the latter into the former:
 
 Meta file: `metadir/module2.meta`:
-```
+```gherkin
  @Import("metadir/module1.meta")
  Feature: module 2 meta
 
@@ -309,7 +309,7 @@ Scenario: ..
 Now any feature that imports `module2.meta` will also implicitly import `module1.meta`. In the following example ..
 
 Feature file: `test3.feature`:
-```
+```gherkin
  @Import("metadir/module2.meta")
  Feature: test 3 feature
 

@@ -86,7 +86,7 @@ Meta Strategies
 
 ### Default Meta Strategy
 
-> The default Meta strategy is to put one meta file per directory anywhere within in the path of your features. How you name your meta file does not matter, as long as it has a `.meta` extension and there is only one meta file per directory.
+> The default Meta strategy is to put one meta file per directory within the structure of folders where your features reside. How you name your meta file does not matter, as long as it has a `.meta` extension and there is only one per directory.
 
 If your meta and feature files are in the same directory ..
 
@@ -113,6 +113,30 @@ top-dir/search/GoogleSearch.feature
 ```
 ./gwen top-dir
 ```
+
+If you have the meta and feature files in a directory structure as follows however ..
+
+```
+top-dir
+top-dir/Google.meta
+top-dir/search/Search.meta
+top-dir/search/GoogleSearch.feature
+top-dir/results/Results.meta
+top-dir/results/GoogleResults.feature
+```
+
+.. then when you invoke `./gwen top-dir`, Gwen will load only the following meta in the order specified before executing `topdir/search/GoogleSearch.feature`:
+- `topdir/Google.meta`
+- `topdir/search/Search.meta` 
+
+.. and only the following meta in the order specified before executing `topdir/results/GoogleResult.feature`:
+- `topdir/Google.meta`
+- `topdir/result/Results.meta` 
+
+But if you invoke `./gwen top-dir/search`, then Gwen will load and execute only the meta and features from `topdir/search` down since that is all it will have visibility to. In this instance it will load the following meta in the order specified before executing `topdir/search/GoogleSearch.feature` only:
+- `topdir/Google.meta`
+- `topdir/search/Search.meta`
+
 ### External Meta Strategy
 
 > For when you want to manage your meta and feature files in separate directories instead of alongside each other, or when you want all your common and reusable meta to be maintained and loaded from a single external directory.

@@ -312,7 +312,7 @@ Scenario: ..
 
 Now any feature that imports `module-2.meta` will also implicitly import `module-1.meta`. In the following example ..
 
-Feature file: `test3.feature`:
+Feature file: `test-3.feature`:
 ```gherkin
  @Import("meta-dir/module-2.meta")
  Feature: test 3 feature
@@ -326,14 +326,14 @@ Scenario: scenario 1
 
 - Linux/Mac/PowerShell:
     ```
-    ./gwen test3.feature
+    ./gwen test-3.feature
     ```
 - Windows DOS:
     ```
-    gwen test3.feature
+    gwen test-3.feature
     ```
 
- .. then both `meta-dir/module-1.meta` and `meta-dir/module-2.meta` only will be loaded (in that order) by Gwen before executing `test3.feature` without you having to specify any meta locations on the command line.
+ .. then both `meta-dir/module-1.meta` and `meta-dir/module-2.meta` only will be loaded (in that order) by Gwen before executing `test-3.feature` without you having to specify any meta locations on the command line.
 
 
 The path to the meta file in all import annotations is relative to the workspace directory where Gwen workspace directory where Gwen is invoked.

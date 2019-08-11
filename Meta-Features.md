@@ -297,7 +297,7 @@ Scenario: scenario 1
     ..
 ```
 
-You can also chain (or link together) meta imports across meta files. For example, if the `module-2.meta` will always require `module-1.meta`, then you can import the latter into the former:
+You can also chain (or link together) meta imports across meta files. For example, if the `module-2.meta` should always require `module-1.meta`, then you can import the latter into the former:
 
 Meta file: `meta-dir/module-2.meta`:
 ```gherkin

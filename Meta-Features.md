@@ -221,7 +221,9 @@ Meta loaded through the external strategy gets 2nd precedence and therefore thei
 
 > For when you want fine grained control over exactly what meta is loaded when.
 
-This strategy enables you to import meta files into your feature files and have them loaded implicitly without having to specify their locations using `-m/--meta` command line option.  This is useful for cases where you have many meta files and it is not practical to load all of them for every feature file. It is also useful for cases where the default and external strategies are insufficient for governing exactly what meta you want to load. 
+This strategy enables you to import meta files into your feature files and have them loaded implicitly without having to specify their locations using `-m/--meta` command line option. This is useful for cases where you have many meta files and it is not practical to load all of them for every feature file. It is also useful for cases where the default and external strategies are insufficient for governing exactly what meta you want to load. 
+
+> When using this strategy, it is important to ensure that the meta files you want to import are not located in or under any directories containing your features to prevent them from being auto-loaded by the default strategy. Similarly, they should also not reside in any directories containing meta files loaded by the external strategy if you are using that in conjunction with this strategy.
 
 This approach can help avoid redundant meta loads and can also greatly improve performance and scalability when you have a many meta files and feature files to load and execute at any one time.
 

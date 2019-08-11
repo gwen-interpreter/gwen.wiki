@@ -5,3 +5,5 @@
  | [FAQ](https://github.com/gwen-interpreter/gwen/wiki/FAQ)
  | [License](https://github.com/gwen-interpreter/gwen/blob/master/README.md#license)
  | [Support](https://www.gwenify.com/)
+ | [Twitter](https://twitter.com/gweninterpreter)
+

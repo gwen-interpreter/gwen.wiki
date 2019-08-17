@@ -14,3 +14,10 @@ for feeding into other cucumber compliant report generators.
   - [JSON reports](FAQ#can-i-generate-json-reports)
 
 ![Gwen Reports](https://user-images.githubusercontent.com/1369994/63205517-bdc10500-c0e8-11e9-9403-3d4acc6fd28b.png)
+
+Inlined StepDefs
+----------------
+
+StepDefs are also inlined and can be viewed by clicking steps in the report.
+
+![StepDefs in Reports](https://user-images.githubusercontent.com/1369994/63205644-dd592d00-c0ea-11e9-971b-76fd5fd74b2b.png) 

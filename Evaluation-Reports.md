@@ -13,4 +13,4 @@ for feeding into other cucumber compliant report generators.
   - [JUnit reports](FAQ#can-i-generate-junit-xml-reports)
   - [JSON reports](FAQ#can-i-generate-json-reports)
 
-![Gwen Evaluation Report](img/gwen-report.png)  
+![Gwen Reports](https://user-images.githubusercontent.com/1369994/63205517-bdc10500-c0e8-11e9-9403-3d4acc6fd28b.png)

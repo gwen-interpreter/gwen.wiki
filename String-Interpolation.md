@@ -13,6 +13,8 @@ Interpolation occurs in the interpreter on every step in a feature before it is 
 
 For interpolation purposes, a named value can be any one of the following:
 
+- An environment variable (since gwen-web 2.36.0)
+  - example: `${env.USER}` for the `USER` variable
 - A system property
   - Passed to Gwen through a `-D` JVM argument
 - A [user setting](User-Settings)

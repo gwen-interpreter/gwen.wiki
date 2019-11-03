@@ -3,7 +3,7 @@
 Meta Features
 =============
 
-In addition to standard Gherkin features, Gwen also supports and introduces meta features. They provide a clean separation between declarative and imperative specifications and are a powerful mechanism for eliminating redundancy. Meta features are loaded into the interpreter on startup and can be used to initialise and configure the environment context for engines at load time.
+Meta features are the automation glue in Gwen. They provide a clean separation between declarative and imperative specifications and are a powerful mechanism for eliminating redundancy. Meta features are loaded into the interpreter on startup and can be used to initialise and configure the environment context for engines at load time.
 
 See also:
 - [Gwen Meta = Gherkin Automation Bindings

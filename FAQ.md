@@ -36,6 +36,7 @@ Gwen Interpreter FAQ
 - [Can I pass parameters to StepDefs?](#can-i-pass-parameters-to-stepdefs)
 - [Can I compare or match content using templates?](#can-i-compare-or-match-content-using-templates)
 - [Are soft assertions supported?](#are-soft-assertions-supported)
+- [Can I run Gwen in Jira?](#can-i-run-gwen-in-jira)
 
 > See also:
 - The [Gwen Web FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
@@ -246,3 +247,7 @@ Yes, see [Template Matching](https://github.com/gwen-interpreter/gwen/wiki/Templ
 
 ### Are soft assertions supported?
 Yes, see [Assertion Modes](https://github.com/gwen-interpreter/gwen/wiki/Assertion-Modes)
+
+### Can I run Gwen in Jira?
+Yes, you can run your automated Gwen tests for your user stories, requirements and fixes in Jira with Xray.
+- See [Gwen Xray Tutorial](https://confluence.xpand-it.com/plugins/servlet/mobile?contentId=46888636#content/view/46888636)

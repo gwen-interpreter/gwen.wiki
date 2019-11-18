@@ -44,7 +44,7 @@ Gwen Interpreter FAQ
 
 ### What is Gwen?
 
-[Gwen](https://github.com/gwen-interpreter/gwen/wiki) is a [behavior driven automation](https://gweninterpreter.wordpress.com/2018/02/08/gwen-for-behavior-driven-automation-bda/) tool. It is a [Gherkin](https://docs.cucumber.io/gherkin/reference/) interpreter that accepts behavioral specifications as input and produces automation instructions as output.
+[Gwen](https://github.com/gwen-interpreter/gwen/wiki) is a [behavior driven automation](https://www.gweninterpreter.org/) tool. It is a [Gherkin](https://docs.cucumber.io/gherkin/reference/) interpreter that accepts behavioural specifications as input and produces automation instructions as output.
 
 ### Can I get support?
 Join our [Gwen user network](https://www.gwenify.com/) to get access to news, release broadcasts, tips, discussions and support from the Gwen maintainers.

@@ -12,3 +12,5 @@ As of Gwen v[2.10.0](https://github.com/gwen-interpreter/gwen/releases/tag/v2.10
   - The feature name (as specified in Feature clause)
 - `gwen.scenario.name`
   - The current scenario name (as specified in Scenario clause)
+- `gwen.rule.name` (since gwen v2.21.0)
+  - The current rule name (as specified in Rule clause)

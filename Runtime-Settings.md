@@ -72,7 +72,7 @@ The following settings are common to all [gwen engines](Evaluation-Engines#avail
   - `soft` to collect all assertion errors and continue execution whilst reporting them as failures
   - `sustained` to collect all assertion errors and continue execution without reporting them as failures
 ---
-#### *Since v2.22.0*
+#### *Since v2.22.1*
 ---
 ##### `gwen.state.level`
 - Controls if state is maintained at the feature or scenario [level](https://github.com/gwen-interpreter/gwen/wiki/State-Levels) during execution.

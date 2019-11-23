@@ -35,8 +35,10 @@ Usage: gwen [options] [<features>]
         Prints this usage text
   -b | --batch
         Batch/server mode
-  -| | --parallel
-        Parallel batch execution mode)
+  --parallel
+        Run features or scenarios in parallel depending on state level
+  --parallel-features
+        Run features in parallel regardless of state level
   -p <properties files> | --properties <properties files>
         Comma separated list of properties file paths
   -r <report directory> | --report <report directory>

@@ -60,7 +60,6 @@ When your Gwen [state level](https://github.com/gwen-interpreter/gwen/wiki/State
 If you launch Gwen on a quad core machine with the `--parallel` option passing in four feature files (or a single directory containing 4 feature files), then the four features will run in parallel across the four cores. If you instead provide five features, then four of them will execute in parallel and the remaining one will wait until one of them completes and then run on that available core.
 
 - [See it in action](https://www.youtube.com/edit?o=U&video_id=1-CygWcuhC4)
-- [How do I run multiple features in parallel?](FAQ#how-do-i-run-multiple-features-in-parallel)
 - [Can I stagger parallel executions?](FAQ#can-i-set-a-ramp-up-interval-for-staggered-parallel-execution)
 
 #### Parallel scenario execution

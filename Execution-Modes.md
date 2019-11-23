@@ -53,9 +53,13 @@ When your Gwen [state level](https://github.com/gwen-interpreter/gwen/wiki/State
 - `feature` - all features will execute in parallel (one on each core)
 - `scenario` - all scenarios will execute in parallel (cores shared between features and scenarios)
 
+To force features to execute in parallel regardless of the state level setting, specify the `--parallel-features` option when launching Gwen. It will override the above.
+
 #### Parallel feature execution
 
-> Features will run in parallel if you specify the `--parallel` Gwen option and your [state level](https://github.com/gwen-interpreter/gwen/wiki/State-Levels) is set to `feature`
+> Features will run in parallel if you specify:
+> -  the `--parallel` Gwen option and your [state level](https://github.com/gwen-interpreter/gwen/wiki/State-Levels) is set to `feature`
+> - or the `--parallel-features` option (regardless of state level)
 
 If you launch Gwen on a quad core machine with the `--parallel` option passing in four feature files (or a single directory containing 4 feature files), then the four features will run in parallel across the four cores. If you instead provide five features, then four of them will execute in parallel and the remaining one will wait until one of them completes and then run on that available core.
 

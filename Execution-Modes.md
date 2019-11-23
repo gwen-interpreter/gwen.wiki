@@ -47,13 +47,7 @@ If you launch Gwen with a list of features or a directory (suite of features), t
 
 ### Parallel execution
 
-To execute features or scenarios in parallel, simply specify the `--parallel` option when launching Gwen. 
-
-When your Gwen [state level](https://github.com/gwen-interpreter/gwen/wiki/State-Levels) is configured to:
-- `feature` - all features will execute in parallel (one on each core)
-- `scenario` - all scenarios will execute in parallel (cores shared between features and scenarios)
-
-To force features to execute in parallel regardless of the state level setting, specify the `--parallel-features` option when launching Gwen. It will override the above.
+Gwen can execute features and scenarios in parallel.
 
 #### Parallel feature execution
 

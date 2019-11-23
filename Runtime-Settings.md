@@ -75,7 +75,7 @@ The following settings are common to all [gwen engines](Evaluation-Engines#avail
 #### *Since v2.22.0*
 ---
 ##### `gwen.state.level`
-- Controls if state is maintained at the feature or scenario level during execution.
+- Controls if state is maintained at the feature or scenario [level](https://github.com/gwen-interpreter/gwen/wiki/StateLevels) during execution.
   - `feature` to give each feature a state that is shared across scenarios (default)
   - `scenario` to give each scenario a new state that is not shared across scenarios
 

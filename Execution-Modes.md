@@ -55,7 +55,7 @@ When your Gwen [state level](https://github.com/gwen-interpreter/gwen/wiki/State
 
 #### Parallel feature execution
 
->> Features will run in parallel if you specify the `--parallel` Gwen option and your [state level](https://github.com/gwen-interpreter/gwen/wiki/StateLevels) is set to `feature`
+> Features will run in parallel if you specify the `--parallel` Gwen option and your [state level](https://github.com/gwen-interpreter/gwen/wiki/StateLevels) is set to `feature`
 
 If you launch Gwen on a quad core machine with the `--parallel` option passing in four feature files (or a single directory containing 4 feature files), then the four features will run in parallel across the four cores. If you instead provide five features, then four of them will execute in parallel and the remaining one will wait until one of them completes and then run on that available core.
 
@@ -65,7 +65,7 @@ If you launch Gwen on a quad core machine with the `--parallel` option passing i
 
 #### Parallel scenario execution
 
->> Scenarios will run in parallel if you specify the `--parallel` Gwen option and your [state level](https://github.com/gwen-interpreter/gwen/wiki/StateLevels) is set to `scenario`
+> Scenarios will run in parallel if you specify the `--parallel` Gwen option and your [state level](https://github.com/gwen-interpreter/gwen/wiki/StateLevels) is set to `scenario`
 
 If you launch Gwen on a multi core machine with the `--parallel` option passing in many feature files (or a single directory containing many feature files), then Gwen will allocated half the available cores to launching the features and the remaining cores to executing their contained scenarios. How many scenarios run on cores at any one time is unpredictable and dependent on your platform.
 

@@ -16,6 +16,7 @@ Gwen Interpreter FAQ
 - [How do I run multiple features in sequence?](#how-do-i-run-multiple-features-in-sequence)
 - [How do I run multiple features in parallel?](#how-do-i-run-multiple-features-in-parallel)
 - [Can I set a ramp up interval for staggered parallel execution?](#can-i-set-a-ramp-up-interval-for-staggered-parallel-execution)
+- [Can I run scenarios in parallel](#can-i-run-scenarios-in-parallel)
 - [How do I compose step definitions?](#how-do-i-compose-step-definitions)
 - [Can I validate my features?](#can-i-validate-my-features)
 - [Can I ignore (skip over) features and scenarios at execution time?](#can-i-ignore-skip-over-features-and-scenarios-at-execution-time)
@@ -123,6 +124,10 @@ Yes. Configure the `gwen.rampup.interval.seconds` [runtime setting](Runtime-Sett
 |<---------- 10 secs >|<-- feature 3a -->|<-- feature 3b -->|..
 |<--------------- 15 secs >|<-- feature 4a -->|<-- feature 4b -->|..
 ```
+
+### Can I run scenarios in parallel?
+
+Yes, see: [parallel scenario execution](https://github.com/gwen-interpreter/gwen/wiki/Execution-Modes#parallel-scenario-execution)
 
 ### How do I compose step definitions?
 

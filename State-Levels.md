@@ -19,6 +19,8 @@ With scenario level state, each scenario will get a new state during execution. 
 
 ---
 
-See also: How the state level affects [parallel execution](https://github.com/gwen-interpreter/gwen/wiki/Execution-Modes#parallel-execution).
+See also: 
+- How the state level affects [parallel execution](https://github.com/gwen-interpreter/gwen/wiki/Execution-Modes#parallel-execution).
+- [Going from feature to scenario level](https://gweninterpreter.wordpress.com/2019/11/24/going-from-feature-to-scenario-level-state-with-gwen/)
 
 

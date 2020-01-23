@@ -85,8 +85,7 @@ The following settings are common to all [gwen engines](Evaluation-Engines#avail
 ##### `gwen.feature.mode`
 - Controls whether or not to enforce declarative or imperative features.
   - `imperative` to permit imperative steps in features (default)
-  - `declarative` to permit imperative steps in meta only so that features remain clean
-
+  - `declarative` to prohibit imperative steps in features and force them to meta
 
 ### Environment Variables
 

@@ -79,6 +79,14 @@ The following settings are common to all [gwen engines](Evaluation-Engines#avail
   - `feature` to give each feature a state that is shared across scenarios (default)
   - `scenario` to give each scenario a new state that is not shared across scenarios
 
+---
+#### *Since v2.23.0*
+---
+##### `gwen.feature.mode`
+- Controls whether or not to enforce declarative or imperative features.
+  - `imperative` to permit imperative steps in features (default)
+  - `declarative` to permit imperative steps in meta only so that features remain clean
+
 
 ### Environment Variables
 

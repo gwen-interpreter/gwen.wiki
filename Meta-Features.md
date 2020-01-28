@@ -85,13 +85,10 @@ This meta and the step definitions in it can be reused by any other feature to p
 Meta Strategies
 ---------------
 
-See also:
-- [Associative Meta](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings#gwenassociativemeta) which can be enabled in conjunction with each strategy described here.
-
 ### Default Strategy
 
-> The default Meta strategy is to have one meta file per directory within the structure of folders where your features reside.
-- How you name your meta file does not matter, as long as it has a `.meta` file extension and there is only one per directory.
+See also:
+- [Associative Meta](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings#gwenassociativemeta) which can be enabled in conjunction with the default strategy described here.
 
 If your meta and feature files are in the same directory ..
 

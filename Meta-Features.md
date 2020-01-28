@@ -86,8 +86,7 @@ Meta Strategies
 
 ### Default Strategy
 
-See also:
-- [Associative Meta](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings#gwenassociativemeta) which can be enabled in conjunction with the default strategy described here.
+> [Associative Meta](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings#gwenassociativemeta) can be enabled in conjunction with the default strategy described here.
 
 If your meta and feature files are in the same directory ..
 

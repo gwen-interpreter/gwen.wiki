@@ -14,7 +14,7 @@ The Gwen logo is a [Lorenz attractor](http://en.m.wikipedia.org/wiki/Lorenz_attr
        Then a large change will eventually result
 ```
  
-Dynamic systems can be observed to possess chaotic behavior and this is common in software. The smallest of changes to programs and environments can give rise to the most erratic effects. Gwen evaluates software systems by mapping plain text specifications to executable instructions that:
+Dynamic systems can be observed to possess chaotic behavior and this is common in software. The smallest of changes to programs and environments can give rise to the most erratic effects. Gwen evaluates software systems by mapping plain text Gherkin specifications to executable instructions that:
 
 - Create conditions (_Givens_)
 - Perform actions (_Whens_)

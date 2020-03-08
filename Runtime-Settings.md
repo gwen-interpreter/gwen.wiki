@@ -100,6 +100,19 @@ The following settings are common to all [gwen engines](Evaluation-Engines#avail
   - `false` to disable (default)
   - `true` to enable ([`gwen.auto.discover.meta`](#gwenautodiscovermeta) must also be enabled (which it is by default))
 
+---
+#### *Since v2.41.0* (coming soon)
+---
+##### `gwen.behavior.rules`
+- Determines whether strict or lenient rules around *Given-When-Then* usage should be enforced in features. Note 
+  that `gwen.behaviour.rules` is an alias for this setting.
+  - `strict` : enforces the following rules and reports errors if they are violated by features:
+     - Steps in scenarios and backgrounds must satisfy *Given-When-Then* order
+     - *Given* steps must set context
+     - *When* steps must perform actions
+     - *Then* or *But* steps must perform assertions
+  - `lenient` : no such rules are enforced (default)
+
 ### Environment Variables
 
 In addition to the above settings, Gwen also supports the following environment variables:

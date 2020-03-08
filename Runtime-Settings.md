@@ -101,7 +101,7 @@ The following settings are common to all [gwen engines](Evaluation-Engines#avail
   - `true` to enable ([`gwen.auto.discover.meta`](#gwenautodiscovermeta) must also be enabled (which it is by default))
 
 ---
-#### *Since v2.41.0* (coming soon)
+#### *Since v2.25.0* (coming soon)
 ---
 ##### `gwen.behavior.rules`
 - Determines whether strict or lenient rules around *Given-When-Then* usage should be enforced in features. Note 

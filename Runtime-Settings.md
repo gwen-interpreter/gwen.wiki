@@ -110,7 +110,12 @@ The following settings are common to all [gwen engines](Evaluation-Engines#avail
      - Steps in scenarios and backgrounds must satisfy *Given-When-Then* order
      - *Given* steps must set context
      - *When* steps must perform actions
-     - *Then* or *But* steps must perform assertions
+     - *Then* steps must perform assertions
+     - *But* steps must perform assertions (and are permitted after *Then* steps)
+     - `StepDefs` tagged with:
+       - `@Context` : can only be called by *Givens*
+       - `@Action` : can only be called by *Whens*
+       - `@Assertion` : can only be called by *Thens* or *Buts*
   - `lenient` : no such rules are enforced (default)
 
 ### Environment Variables

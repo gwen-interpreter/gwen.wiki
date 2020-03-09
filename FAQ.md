@@ -38,6 +38,7 @@ Gwen Interpreter FAQ
 - [Can I compare or match content using templates?](#can-i-compare-or-match-content-using-templates)
 - [Are soft assertions supported?](#are-soft-assertions-supported)
 - [Can I run Gwen in Jira?](#can-i-run-gwen-in-jira)
+- [Can Gwen help me to write good Gherkin?](can-gwen-help-me-to-write-good-gherkin)
 
 > See also:
 - The [Gwen Web FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
@@ -256,3 +257,7 @@ Yes, see [Assertion Modes](https://github.com/gwen-interpreter/gwen/wiki/Asserti
 ### Can I run Gwen in Jira?
 Yes, you can run your automated Gwen tests for your user stories, requirements and fixes in Jira with Xray.
 - See [Gwen Xray Tutorial](https://confluence.xpand-it.com/plugins/servlet/mobile?contentId=46888636#content/view/46888636)
+
+### Can Gwen help me to write good Gherkin?
+The [gwen.behavior.rules](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenbehaviorrules) setting that when set to `strict` will help you to write [Strictly Good Gherkin](https://gweninterpreter.wordpress.com/2020/03/09/strictly-good-gherkin-with-gwen/).
+

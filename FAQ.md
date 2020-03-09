@@ -38,7 +38,7 @@ Gwen Interpreter FAQ
 - [Can I compare or match content using templates?](#can-i-compare-or-match-content-using-templates)
 - [Are soft assertions supported?](#are-soft-assertions-supported)
 - [Can I run Gwen in Jira?](#can-i-run-gwen-in-jira)
-- [Can Gwen help me to write good Gherkin?](can-gwen-help-me-to-write-good-gherkin)
+- [Can Gwen help me to write good Gherkin?](#can-gwen-help-me-to-write-good-gherkin)
 
 > See also:
 - The [Gwen Web FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)

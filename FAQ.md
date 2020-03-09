@@ -259,5 +259,5 @@ Yes, you can run your automated Gwen tests for your user stories, requirements a
 - See [Gwen Xray Tutorial](https://confluence.xpand-it.com/plugins/servlet/mobile?contentId=46888636#content/view/46888636)
 
 ### Can Gwen help me to write good Gherkin?
-The [gwen.behavior.rules](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenbehaviorrules) setting, when set to `strict`, can help you to write [Strictly Good Gherkin]
+The [gwen.behavior.rules](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenbehaviorrules) setting, when set to `strict`, can help you to write [Strictly Good Gherkin](https://gweninterpreter.wordpress.com/2020/03/09/strictly-good-gherkin-with-gwen/)
 

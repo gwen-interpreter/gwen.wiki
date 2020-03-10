@@ -18,7 +18,7 @@ Composable Step Definitions
 Composable step definitions allow you to declaratively compose custom steps in terms of other steps to create what are effectively callable procedures that can optionally accept parameters. They are declared exactly like scenarios but are annotated with the `@StepDef` tag and bind a sequence of steps to an expression that serves as the callable name. StepDefs can be defined in both standard features and meta features and are cached in the interpreter's memory when loaded. They must be declared before any scenarios that use them, and are evaluated only when referenced by name in those scenarios or other StepDefs at runtime.
 
 ### StepDefs and Meta
-Composable step definitions and meta features are powerful capabilities that are unique to Gwen. It is a good idea to always define step definitions in meta files so that..
+It is a good idea to always define step definitions in meta files so that..
  
 - They do not clutter features
 - They can be reused across features

@@ -8,7 +8,6 @@ Gwen Interpreter FAQ
 - [Why would I use Gwen over other tools?](#why-would-i-use-gwen-over-other-tools)
 - [What version of Java do I need?](#what-version-of-java-do-i-need)
 - [Does Gwen have a GUI interface?](#does-gwen-have-a-gui-interface)
-- [How do I launch Gwen?](#how-do-i-launch-gwen)
 - [What are the batch and REPL modes?](#what-are-the-batch-and-repl-modes)
 - [What are the available REPL commands?](#what-are-the-available-repl-commands)
 - [How do I run a single feature file?](#how-do-i-run-a-single-feature-file)
@@ -65,11 +64,7 @@ Join our Gwen user network at [Gwenify](https://www.gwenify.com/) to get access 
 Java 8 or higher. If you have more than one version of Java installed on your system, you can nominate which one Gwen will run on by setting the `JAVA_HOME` [environment variable](Runtime-Settings#environment-variables).
 
 ### Does Gwen have a GUI interface?
-No. You can do everything on the [command line](Command-Line-Interface) with Gwen.
-
-### How do I launch Gwen?
-
-You launch Gwen using the [command line interface](Command-Line-Interface).
+No. You can do everything on the [command line](Command-Line-Interface) and your favourite IDE or text editor with Gwen.
 
 ### What are the batch and REPL modes?
 

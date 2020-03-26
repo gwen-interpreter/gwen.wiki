@@ -118,6 +118,12 @@ The following settings are common to all [gwen engines](Evaluation-Engines#avail
        - `@Assertion` : can only be called by *Thens* or *Buts*
   - `lenient` : no such rules are enforced (default)
 
+---
+#### *Since v2.26.0*
+---
+##### `gwen.feature.dialect`
+- Sets the default [dialect](https://cucumber.io/docs/gherkin/reference/#gherkin-dialects) for Gherkin keywords in features files and the REPL console. Default is `en`.
+
 ### Environment Variables
 
 In addition to the above settings, Gwen also supports the following environment variables:

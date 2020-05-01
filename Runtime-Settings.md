@@ -40,7 +40,7 @@ The following settings are common to all [gwen engines](Evaluation-Engines#avail
   - `false` to create backup
 ---
 ##### `log4j.configuration`
-- File URL to log4j configuration file. Be sure to use forward slashes instead of backslashes.
+- File path or local file URL to log4j configuration file. Be sure to use forward slashes instead of backslashes.
   - Example: `file:/path-to-log4j-config-file`
   - If not specified, then the log4j.properties bundled in the binary is used (default)
 ---

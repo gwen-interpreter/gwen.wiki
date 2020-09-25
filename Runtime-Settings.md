@@ -123,6 +123,13 @@ The following settings are common to all [gwen engines](Evaluation-Engines#avail
 ---
 ##### `gwen.feature.dialect`
 - Sets the default [dialect](https://cucumber.io/docs/gherkin/reference/#gherkin-dialects) for Gherkin keywords in feature files and the REPL console (so you don't have to set the `# language` header in every feature file). Default is `en`. Note that dialects do not apply to meta files which must use English keywords.
+---
+#### *Since v2.28.0*
+---
+##### `gwen.parallel.maxThreads`
+- Determines the maximum number of concurrent threads used for parallel execution. 
+  - Number integer denoting the max number of threads to use (must be greater than one)
+  - Defaults to the number of available processors on the host platform if not specified or if over specified
 
 ### Environment Variables
 

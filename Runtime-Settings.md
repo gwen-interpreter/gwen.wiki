@@ -128,7 +128,7 @@ The following settings are common to all [gwen engines](Evaluation-Engines#avail
 ---
 ##### `gwen.parallel.maxThreads`
 - Determines the maximum number of concurrent threads used for parallel execution. 
-  - Number integer denoting the max number of threads to use (must be greater than one)
+  - Number denoting the max number of threads to use (must be greater than one)
   - Defaults to the number of available processors on the host platform if not specified or if over specified
 
 ### Environment Variables

@@ -64,7 +64,7 @@ If you launch Gwen on a quad core machine with the `--parallel` option passing i
 > Scenarios will run in parallel if you specify:
 > - the `--parallel` command-line option and your [state level](https://github.com/gwen-interpreter/gwen/wiki/State-Levels) is set to `scenario`
 
-If you launch Gwen on a multi core machine with the `--parallel` option passing in many feature files (or a single directory containing many feature files), then Gwen will allocate half the available cores to launching the features and the remaining cores to executing their contained scenarios. Any cores not utilised by features will be used by scenarios. So you can have up to `n-1` scenarios executing at any one time where `n` is the total number of available cores.
+If you launch Gwen on a quad core machine with the `--parallel` option passing in many feature files (or a single directory containing many feature files), then at most four scenarios will run in parallel across the four cores at any one time. If there are a total of five scenarios, then four of them will execute in parallel and the remaining one will wait until one of them completes and then run on that available core.
 
 #### Dry run execution and validation
 

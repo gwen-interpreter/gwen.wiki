@@ -218,6 +218,42 @@ The following attributes are implicitly available to data records processed in [
 - `record.number` = The record number starting at 1
 - `record.index` = The record index starting at 0 (available since gwen 2.18.2 and gwen-web 2.30.1)
 
+# Simplified ForEach
+
+Consider the following step that accepts a data table:
+
+```gherkin
+ When the following items are added
+      | Get the milk  |
+      | Walk the dog  |
+```
+
+To loop over each record, the following step defs could be defined:
+
+```gherkin
+  @StepDef
+  @DataTable(horizontal="item")
+  Scenario: the following items are added
+       When I add a todo item for each data record
+                                               
+  @StepDef
+  Scenario: I add a todo item
+      Given the todo field can be located by class "new-todo"
+       When I enter data[item] in the todo field
+       Then count should be record.number
+```
+
+
+As of gwen v2.30.0 (and gwen-web v2.47.0), a `@ForEach` annotation has been introduced to simplify the above to:
+```gherkin
+  @StepDef
+  @ForEach
+  @DataTable(horizontal="item")
+  Scenario: the following items are added
+       When I enter data[item] in the todo field
+       Then count should be record.number
+```
+
 ## Sample Reports
 
 ### Compact

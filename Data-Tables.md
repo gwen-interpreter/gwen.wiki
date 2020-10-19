@@ -214,7 +214,7 @@ We specify the `@DataTable` tag on the StepDef with the `type` attribute set to 
 ```
 
 ## Implicit table data attributes
-The following attributes are implicitly available to data records processed by the [for each](https://github.com/gwen-interpreter/gwen-web/wiki/Supported-DSL#step-for-each-data-record):
+The following attributes are implicitly available to data records processed in [for each](https://github.com/gwen-interpreter/gwen-web/wiki/Supported-DSL#step-for-each-data-record) steps:
 - `record.number` = The record number starting at 1
 - `record.index` = The record index starting at 0 (available since gwen 2.18.2 and gwen-web 2.30.1)
 

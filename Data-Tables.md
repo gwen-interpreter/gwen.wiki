@@ -228,7 +228,7 @@ Consider the following step that accepts a data table:
       | Walk the dog  |
 ```
 
-To loop over each record, the following step defs could be defined:
+To loop over each record in earlier versions of Gwen, the following two step defs would need to be defined:
 
 ```gherkin
   @StepDef
@@ -244,7 +244,7 @@ To loop over each record, the following step defs could be defined:
 ```
 
 
-As of gwen v2.30.0 (and gwen-web v2.47.0), a `@ForEach` annotation has been introduced to simplify the above to:
+As of Gwen v2.30.0 (and gwen-web v2.47.0), a `@ForEach` annotation can be used to simplify the above to a single step def:
 ```gherkin
   @StepDef
   @ForEach

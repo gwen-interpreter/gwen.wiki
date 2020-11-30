@@ -1,4 +1,5 @@
 [![Gwen logo](img/gwen-attractor.png)](The-Gwen-Logo)
+
 Configurable Runtime Settings
 =============================
 
@@ -11,7 +12,17 @@ Gwen provides several settings that you can configure to control certain runtime
 - Other properties files
   - Properties files passed into Gwen through the `-p` or `--properties` [launch option](Command-Line-Interface#launch-options). If a list of properties files is passed in, they are loaded in the order specified with the files at the start of the list having precedence over those at the end.
 
-Once a setting has been set by one of the above, it cannot be overridden.
+### Masked Settings
+
+> *Since gwen v2.31.0 and gwen-web v2.48.0*
+
+Private or sensitive settings can be masked so that they remain hidden at all times and appear as ` ●●●●● ` in all logs, reports, traces, and console outputs. To mask a setting, simply append the `:masked` (or `\:masked` in properties files) suffix to the end of it's name. 
+
+For example, to mask the value of a setting named `my.private.value`
+- Define it as `my.private.value\:masked=secret` in your properties file (escape `:` using `\:` in your properties files)
+- Or as `my.private.value:masked=secret` through the JVM `-D` option
+
+The default masking character `●` can be changed by assigning the [`gwen.mask.char`](#gwenmaskchar) setting to a different character if desired.
 
 ### Gwen Settings
 
@@ -130,6 +141,12 @@ The following settings are common to all [gwen engines](Evaluation-Engines#avail
 - Determines the maximum number of concurrent threads used for parallel execution. 
   - Number denoting the max number of threads to use (must be greater than one)
   - Defaults to the number of available processors on the host platform if not specified or if over specified
+---
+#### *Since v2.31.0*
+---
+##### `gwen.mask.char`
+- Sets the masking character to use for hiding [Masked Settings](#masked-settings) from view.
+  - Default value is the `●` character.
 
 ### Environment Variables
 

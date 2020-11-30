@@ -16,9 +16,9 @@ Gwen provides several settings that you can configure to control certain runtime
 
 > *Since gwen v2.31.0 and gwen-web v2.48.0*
 
-Private or sensitive settings can be masked so that they remain hidden at all times and appear as ` ●●●●● ` in all logs, reports, traces, and console outputs. To mask a setting, simply append the `:masked` (or `\:masked` in properties files) suffix to the end of it's name. 
+Private or sensitive settings can be masked so that they remain hidden from view and appear as ` ●●●●● ` in all logs, reports, traces, and console outputs (please let us know if you discover any gaps or issues).
 
-For example, to mask the value of a setting named `my.private.value`
+To mask a setting, simply append the `:masked` (or `\:masked` in properties files) suffix to the end of it's name. For example, to mask the value of a setting named `my.private.value`
 - Define it as `my.private.value\:masked=secret` in your properties file (escape `:` using `\:` in your properties files)
 - Or as `my.private.value:masked=secret` through the JVM `-D` option
 

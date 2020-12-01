@@ -16,7 +16,7 @@ Gwen provides several settings that you can configure to control certain runtime
 
 > *Since gwen v2.31.0 and gwen-web v2.48.0*
 
-Private or sensitive settings can be masked so that they remain hidden from view and appear as `●●●●●` in all logs, reports, error traces, and console outputs.  
+Private or sensitive settings can be masked so that they remain hidden from view and appear as `●●●●●` in all Gwen logs, reports, error traces, and console outputs.  
 
 > **CAUTION:** Avoid using masked settings with any web elements or operations that could potentially expose their values. Use them only in cases where there is minimal or no risk of exposure, for example, when entering passwords into protected fields that also mask or hide the entered value without exposing it on screen.
 

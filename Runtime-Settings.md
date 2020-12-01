@@ -18,7 +18,7 @@ Gwen provides several settings that you can configure to control certain runtime
 
 Private or sensitive settings can be masked so that they remain hidden from view and appear as `●●●●●` in all logs, reports, traces, and console outputs.  
 
-> **CAUTION:** Avoid using masked settings with any web elements or operations that could potentially expose their values. Use them only in cases where there is minimal or no risk of exposure, for example, when entering passwords into protected fields that physically mask or hide the entered value without exposing it on screen.
+> **CAUTION:** Avoid using masked settings with any web elements or operations that could potentially expose their values. Use them only in cases where there is minimal or no risk of exposure, for example, when entering passwords into protected fields that also mask or hide the entered value without exposing it on screen.
 
 To mask a setting, simply append the `:masked` (or `\:masked` in properties files) suffix to the end of it's name. For example, to mask the value of a setting named `my.private.value`
 - Define it as `my.private.value\:masked=secret` in your properties file (escape `:` using `\:` in your properties files)

@@ -48,7 +48,7 @@ Gwen Interpreter FAQ
 Gwen is a [Gherkin](https://docs.cucumber.io/gherkin/reference/) interpreter that converts Given-When-Then statements into code to automate software testing and robotic processing.
 
 ### Can I get support?
-Join our Gwen user network at [Gwenify](https://www.gwenify.com/) to get access to the community and company level chat and support for you workplace.
+Join our Gwen user network at [Gwenify](https://www.gwenify.com/) to get access to the user community and company level support for your workplace.
 
 ### Why would I use Gwen over other tools?
 

@@ -6,7 +6,7 @@ Since gwen-web v2.52.0 (gwen v2.33.0), Gwen provides seamless integration with [
 
 See also:
 - [Blog Article](https://gweninterpreter.wordpress.com/2021/06/22/gwen-report-portal-integration/)
-- [Gwen Report Portal User Guide](assets/docs/gwen-reportportal-userguide.pdf) (PDF) - For more details 
+- [Gwen Report Portal User Guide](https://gweninterpreter.org/assets/docs/gwen-reportportal-userguide.pdf) (PDF) - For more details 
 
 Settings
 --------
@@ -164,6 +164,6 @@ You can use this step anywhere in any meta or feature file and can call it multi
 Resources
 ---------
 
-- [Gwen Report Portal User Guide](assets/docs/gwen-reportportal-userguide.pdf) (PDF)
+- [Gwen Report Portal User Guide](https://gweninterpreter.org/assets/docs/gwen-reportportal-userguide.pdf) (PDF)
   - For more information about each of the report portal settings and configuration options
 

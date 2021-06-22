@@ -161,4 +161,9 @@ Where:
 
 You can use this step anywhere in any meta or feature file and can call it multiple times with different parameters to attach multiple files.
 
+Resources
+---------
+
+- [Gwen Report Portal User Guide](assets/docs/gwen-reportportal-userguide.pdf) (PDF)
+  - For more information on each of the report portal settings and configuration options
 

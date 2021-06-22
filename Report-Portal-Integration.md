@@ -165,5 +165,5 @@ Resources
 ---------
 
 - [Gwen Report Portal User Guide](assets/docs/gwen-reportportal-userguide.pdf) (PDF)
-  - For more information on each of the report portal settings and configuration options
+  - For more information about each of the report portal settings and configuration options
 

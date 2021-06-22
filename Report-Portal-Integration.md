@@ -81,8 +81,8 @@ gwen.rp.testCaseId.keys = nodePath+params
 gwen.rp.debug = false
 ```
 
-Launch
-------
+Launching
+---------
 
 ### To send Gwen results to report portal
 

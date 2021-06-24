@@ -13,6 +13,7 @@ for feeding into other cucumber compliant report generators.
   - [HTML reports](FAQ#how-do-i-generate-evaluation-reports)
   - [JUnit reports](FAQ#can-i-generate-junit-xml-reports)
   - [JSON reports](FAQ#can-i-generate-json-reports)
+  - [Report portal](https://github.com/gwen-interpreter/gwen/wiki/Report-Portal-Integration)
 
 ![Gwen Reports](https://user-images.githubusercontent.com/1369994/63205517-bdc10500-c0e8-11e9-9403-3d4acc6fd28b.png)
 

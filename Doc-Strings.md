@@ -5,7 +5,8 @@ Doc Strings
 
 Every step in the Gwen DSL that includes a string literal parameter surrounded by quotes at the end of the step expression can now accept a [Doc String](https://docs.cucumber.io/gherkin/reference/#doc-strings) value.
 
-> As of gwen-web v2.53.0 (gwen core v2.34.0), Doc strings can also be passed as parameters to StepDef's. If the Doc String contains a multi-line value then it can only be passed to parameters that are in the Doc-string-able position (that is: last parameter in step surrounded by quotes).
+#### Doc Strings as parameters
+> As of gwen-web v2.53.0 (gwen core v2.34.0), Doc strings can also be passed as parameters to DSL steps and StepDefs too. If the Doc String contains a multi-line value then it can only be passed to parameters that are declared in the Doc-string-able position (that is: string parameters surrounded by quotes declared at the end of the step expression).
 
 This is handy when you want to specify a multiline string literal as the last parameter to a step.
 

@@ -4,12 +4,7 @@ Configurable Runtime Settings
 =============================
 
 Gwen provides several settings that you can configure to control certain runtime aspects. All settings are name value pairs. These settings can be configured in the following ways (in the order of precedence shown):
-  *   2. System properties passed through -D Java command line option
-  *   3. ~/gwen.properties (user overrides)
-  *   4. Properties files passed into Gwen through the -p/--properties command line option
-  *      - These are loaded in the order provided so that later ones override earlier ones
-  *   5. ./gwen.properties (working directory)
-  *   
+
 - System properties
   - Java `-D` options passed directly to the Gwen launch script in addition to standard [launch options](Command-Line-Interface#launch-options)
 - User properties

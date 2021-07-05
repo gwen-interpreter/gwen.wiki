@@ -5,16 +5,16 @@ Configurable Runtime Settings
 
 Gwen provides several settings that you can configure to control certain runtime aspects. All settings are name value pairs. These settings can be configured in the following ways (in the order of precedence shown):
 
-- System properties
-  - Java `-D` options passed directly to the Gwen launch script in addition to standard [launch options](Command-Line-Interface#launch-options)
-- User properties
-  - Properties stored in a file called `gwen.properties` in your local user home directory
-- Properties files passed to CLI
-  - Properties files passed into Gwen through the `-p` or `--properties` [launch option](Command-Line-Interface#launch-options). If a list of properties files is passed in, they are loaded in the order specified with the files at the start of the list having precedence over those at the end.
-- Workspace properties
-  - `gwen.properties` file in the root Gwen working directory
-- Global properties
-  - ~/.gwen/gwen.properties (global properties)
+1. System properties
+    - Java `-D` options passed directly to the Gwen launch script in addition to standard [launch options](Command-Line-Interface#launch-options)
+2. User properties
+    - Properties stored in a file called `gwen.properties` in your local user home directory
+3. Properties files passed to CLI
+    - Properties files passed into Gwen through the `-p` or `--properties` [launch option](Command-Line-Interface#launch-options). If a list of properties files is passed in, they are loaded in the order specified with the files at the start of the list having precedence over those at the end.
+4. Workspace properties
+    - `gwen.properties` file in the root Gwen working directory
+5. Global properties
+    - ~/.gwen/gwen.properties (global properties)
 
 ### Masked Settings
 

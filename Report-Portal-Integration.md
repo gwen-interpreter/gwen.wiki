@@ -14,7 +14,8 @@ Settings
 Define the following properties in your Gwen [settings file](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings) (see also: [report portal settings](https://github.com/reportportal/client-java%23jvm-based-clients-configuration)).
 
 ```
-# REQUIRED (minimum required standard report portal settings) rp.endpoint = http://[host]:[port]
+# REQUIRED (minimum required standard report portal settings)
+rp.endpoint = http://[host]:[port]
 rp.uuid = [report-portal-api-key]
 rp.launch = [launch-name]
 rp.project = [project-name]

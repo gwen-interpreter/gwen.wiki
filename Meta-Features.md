@@ -1,9 +1,9 @@
 [![Gwen logo](img/gwen-attractor.png)](The-Gwen-Logo)
 
-Meta Features
-=============
+Meta Specs
+==========
 
-Meta features are the automation glue in Gwen and are used to define step definitions and intended automation behavior in a declarative manner. They are maintained separately to high level features and are dynamically bound to them at runtime to achieve execution and drive automation.
+Meta specs are the automation glue in Gwen and are used to define step definitions and intended automation behavior in a declarative manner. They are maintained separately to high level feature specs and are dynamically bound to them at runtime to achieve execution and drive automation.
 
 See also:
 - [Gwen Meta = Gherkin Automation Bindings
@@ -15,7 +15,7 @@ Composable Step Definitions
 
 ### @StepDef Scenarios
 
-Composable step definitions allow you to declaratively compose custom steps in terms of other steps to create what are effectively callable procedures that can optionally accept parameters. They are declared exactly like scenarios but are annotated with the `@StepDef` tag and bind a sequence of steps to an expression that serves as the callable name. StepDefs can be defined in both standard features and meta features and are cached in the interpreter's memory when loaded. They must be declared before any scenarios that use them, and are evaluated only when referenced by name in those scenarios or other StepDefs at runtime.
+Composable step definitions allow you to declaratively compose custom steps in terms of other steps to create what are effectively callable procedures that can optionally accept parameters. They are declared exactly like scenarios but are annotated with the `@StepDef` tag and bind a sequence of steps to an expression that serves as the callable name. StepDefs are cached in the interpreter's memory when loaded and are evaluated only when referenced by name in those scenarios or other StepDefs at runtime.
 
 ### StepDefs and Meta
 It is a good idea to always define step definitions in meta files so that..
@@ -42,7 +42,7 @@ Scenario: Perform a google search
 
 Meta File: `samples/google/Google.meta`
 ```gherkin
- # Gwen meta features are defined in Gherkin too. They define locators 
+ # Gwen meta specs are defined in Gherkin too. They define locators 
  # and step definitions that are matched against steps in features to
  # find elements and perform browser operations. They are loaded into 
  # memory before feature execution commences.

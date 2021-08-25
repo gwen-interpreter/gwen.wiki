@@ -2,14 +2,6 @@
 The Command Line Interface
 ==========================
 
-Gwen is designed to do everything on the command line. In this way:
-
-- You have direct access to all launch options
-- It is consistent across platforms
-- It is very simple to use
-- A GUI is not necessary
-- Convenience scripts can easily be written
-
 ### Launch Options
 
 The easiest way to see what launch options are available is to open a command prompt and launch Gwen with the `--help` option.

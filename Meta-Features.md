@@ -3,7 +3,7 @@
 Meta Specs
 ==========
 
-Meta specs are the automation glue in Gwen and are used to define step definitions and intended automation behavior in a declarative manner. They are maintained separately to high level feature specs and are dynamically bound to them at runtime to achieve execution and drive automation.
+Meta specs are the automation glue in Gwen and are used to define step definitions and bindings required for execution. They are maintained separately to feature specs and are dynamically bound to them at runtime to achieve execution and drive automation.
 
 See also:
 - [Gwen Meta = Gherkin Automation Bindings

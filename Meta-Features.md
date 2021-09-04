@@ -3,7 +3,7 @@
 Meta Specs
 ==========
 
-Meta specs are the automation glue in Gwen and are used to define step definitions and bindings required for execution. They are maintained separately to feature specs and are dynamically bound to them at runtime to achieve execution and drive automation.
+Meta specs are the automation glue in Gwen and are used to define step definitions and bindings required to make steps in features executable. They are maintained separately but alongside feature specs and bind to them when Gwen is launched to drive automation.
 
 See also:
 - [Gwen Meta = Gherkin Automation Bindings
@@ -15,7 +15,7 @@ Composable Step Definitions
 
 ### @StepDef Scenarios
 
-Composable step definitions allow you to declaratively compose custom steps in terms of other steps to create what are effectively callable procedures that can optionally accept parameters. They are declared exactly like scenarios but are annotated with the `@StepDef` tag and bind a sequence of steps to an expression that serves as the callable name. StepDefs are cached in the interpreter's memory when loaded and are evaluated only when referenced by name in those scenarios or other StepDefs at runtime.
+StepDefs are used to compose custom steps in terms of readily executable DSL steps in Gwen to create what are effectively callable procedures that can optionally accept parameters. They are declared exactly like scenarios but are annotated with the `@StepDef` tag and bind a sequence of steps to an expression that serves as the callable name. StepDefs are cached in the interpreter's memory when loaded and are evaluated only when referenced by name in those scenarios or other StepDefs at runtime.
 
 ### StepDefs and Meta
 It is a good idea to always define step definitions in meta files so that..

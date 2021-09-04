@@ -15,7 +15,7 @@ Composable Step Definitions
 
 ### @StepDef Scenarios
 
-StepDefs are used to compose custom steps in terms of readily executable DSL steps in Gwen to create what are effectively callable procedures that can optionally accept parameters. They are declared exactly like scenarios but are annotated with the `@StepDef` tag and bind to steps in features by name. StepDefs are cached in the interpreter's memory when loaded and are evaluated only when referenced by name in scenarios or other StepDefs at runtime.
+StepDefs are used to compose custom steps in terms of executable DSL steps in Gwen to create what are effectively callable procedures that can optionally accept parameters. They are declared exactly like scenarios but are annotated with the `@StepDef` tag and bind to steps in features by name. StepDefs are cached in the interpreter's memory when loaded and are evaluated only when referenced by name in scenarios or other StepDefs at runtime.
 
 ### StepDefs and Meta
 It is a good idea to always define step definitions in meta files so that..

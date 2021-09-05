@@ -109,7 +109,6 @@ To run multiple feature files or directories of features in sequence:
 To run multiple feature files or directories in parallel, specify the `-|` or `--parallel` option:
 
 ```
-bin/gwen -| <feature-or-dir-1> <feature-or-dir-2> .. <feature-or-dir-N> 
 bin/gwen --parallel <feature-or-dir-1> <feature-or-dir-2> .. <feature-or-dir-N>
 ```
 

@@ -65,7 +65,7 @@ exit|quit|bye
   Closes the REPL session and exits
 
 ctrl-D
-   If in past mode: exits paste mode and interprets provided steps
+   If in paste mode: exits paste mode and interprets provided steps
    Otherwise: Closes REPL session and exits
 
 <tab>

@@ -1,1 +1,1 @@
-This page has been moved to our Gwen project website [here](https://gweninterpreter.org/docs/cli/repl)
+This page has been moved to our Gwen project website here: https://gweninterpreter.org/docs/cli/repl

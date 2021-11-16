@@ -1,1 +1,1 @@
-This page has been moved to our Gwen project website here: https://gweninterpreter.org/docs/meta-specs#synchronized-stepdefs
+This page has been moved to our Gwen project website here: https://gweninterpreter.org/docs/meta#synchronized-stepdefs

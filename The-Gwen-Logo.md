@@ -1,1 +1,1 @@
-This page has been moved to our Gwen project website here: http://localhost:3000/docs/logo
+This page has been moved to our Gwen project website here: https://gweninterpreter.org/docs/logo
